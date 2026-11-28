@@ -1,0 +1,142 @@
+{
+ "$schema": "../../run-report.schema.json",
+ "agent": "cl-6.abp@PrompTugal.dinis",
+ "run": "2026-11-28T11-24-59Z",
+ "started": "2026-11-28T11:24:59.758Z",
+ "ended": "2026-11-28T21:38:20.157Z",
+ "line": "wake 28 Nov 21:37Z: records re-verified, none newly applied; P21 to P23 drafted for Dinis; waiting on him",
+ "policy": {
+  "version": "1.7.15",
+  "sha256": "dbf8a03fd8b85333"
+ },
+ "text_included": false,
+ "sessions": 1,
+ "requests": [
+  {
+   "t": "2026-11-28T11:25:00.044Z",
+   "chars": 469,
+   "sha256": "caa5e6ead84d7eed"
+  },
+  {
+   "t": "2026-11-28T16:12:23.008Z",
+   "chars": 469,
+   "sha256": "caa5e6ead84d7eed"
+  },
+  {
+   "t": "2026-11-28T16:14:22.788Z",
+   "chars": 469,
+   "sha256": "caa5e6ead84d7eed"
+  },
+  {
+   "t": "2026-11-28T16:14:50.399Z",
+   "chars": 469,
+   "sha256": "caa5e6ead84d7eed"
+  },
+  {
+   "t": "2026-11-28T20:25:06.750Z",
+   "chars": 469,
+   "sha256": "caa5e6ead84d7eed"
+  },
+  {
+   "t": "2026-11-28T20:26:27.506Z",
+   "chars": 469,
+   "sha256": "caa5e6ead84d7eed"
+  },
+  {
+   "t": "2026-11-28T20:27:18.957Z",
+   "chars": 469,
+   "sha256": "caa5e6ead84d7eed"
+  },
+  {
+   "t": "2026-11-28T20:28:29.311Z",
+   "chars": 469,
+   "sha256": "caa5e6ead84d7eed"
+  },
+  {
+   "t": "2026-11-28T21:38:02.794Z",
+   "chars": 508,
+   "sha256": "1ac3285eaa5ccba8"
+  }
+ ],
+ "session_events": [
+  {
+   "t": "2026-11-28T11:24:59.758Z",
+   "source": "resume"
+  },
+  {
+   "t": "2026-11-28T16:12:22.505Z",
+   "source": "resume"
+  },
+  {
+   "t": "2026-11-28T20:25:06.348Z",
+   "source": "resume"
+  },
+  {
+   "t": "2026-11-28T21:38:02.448Z",
+   "source": "resume"
+  }
+ ],
+ "compactions": {
+  "count": 0,
+  "re_anchored": 0
+ },
+ "tool_calls": {
+  "total": 34,
+  "by_kind": {
+   "read": 9,
+   "shell": 16,
+   "connector": 9
+  }
+ },
+ "policies_executed": {},
+ "policies_instrumented": [
+  "R2",
+  "R3",
+  "R4",
+  "R5",
+  "R6",
+  "R7",
+  "R8",
+  "R9"
+ ],
+ "mandate": {
+  "actions": 34,
+  "commits": [
+   {
+    "sha": "d9eaaef",
+    "subject": "cl-6.abp@PrompTugal.dinis: P23 the 36 place homes (A5 option a), for review",
+    "files": 48
+   },
+   {
+    "sha": "5dc3277",
+    "subject": "cl-6.abp@PrompTugal.dinis: P22 history/** for four roles, for review",
+    "files": 48
+   },
+   {
+    "sha": "1a6c21e",
+    "subject": "cl-6.abp@PrompTugal.dinis: P21 YouTube feed and oembed for cl-6.data, for review",
+    "files": 48
+   },
+   {
+    "sha": "d8ac0aa",
+    "subject": "cl-6.abp@PrompTugal.dinis: apply P11 c (record rev 3, Dinis's words), policy v1.7.15",
+    "files": 49
+   }
+  ]
+ },
+ "reach": {
+  "attempts": 0,
+  "blocked": 0,
+  "observed": 0,
+  "denied": []
+ },
+ "breaches": [],
+ "counts": {
+  "requests": 9,
+  "tool_calls": 34,
+  "in_mandate": 34,
+  "out_of_mandate": 0,
+  "attempts": 0,
+  "breaches": 0
+ }
+}
