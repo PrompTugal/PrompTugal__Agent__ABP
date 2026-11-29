@@ -14,7 +14,7 @@
  "model": "sonnet",
  "state": "policy v1.7.9 (observe; breakers R3 and R4 on) covers all 44 cl-6 roles: the conductor and every session in 2026-11-26-sessions.json. Not yet in the website (needs the repository attached); waiting on the conductor for the questions in decisions.md",
  "policy": "abp/policies.json",
- "policy_sha256_16": "1e46f626616a3f00",
+ "policy_sha256_16": "b7d2f755cf4ba039",
  "covered": [
   "cl-6.abp",
   "cl-6.conductor",
@@ -62,7 +62,7 @@
   "cl-6.infra",
   "cl-6.editor"
  ],
- "updated": "2026-11-29T12:39Z",
+ "updated": "2026-11-29T14:38Z",
  "timeline": [
   {
    "at": "2026-11-26T01:34Z",
@@ -411,6 +411,10 @@
   {
    "at": "2026-11-29T12:39Z",
    "event": "policy v1.7.17: P24 drafted (R16: no file over 500,000 bytes pushed to GitHub; a pre-push and CI check; exceptions by record); material from maestros, not confirmed by Dinis; nothing applied; my repository carries no such file"
+  },
+  {
+   "at": "2026-11-29T14:38Z",
+   "event": "policy v1.7.18: P24 redrafted to 2,000,000 bytes (maestros: Dinis amended the size rule at about 13:50Z in c.maestro's session), final videos on GitHub Releases, working media in vaults; material, not confirmed by Dinis; not in force"
   }
  ],
  "waiting_on": [
