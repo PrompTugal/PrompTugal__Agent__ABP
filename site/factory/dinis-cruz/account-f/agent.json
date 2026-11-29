@@ -14,7 +14,7 @@
  "model": "sonnet",
  "state": "policy v1.7.9 (observe; breakers R3 and R4 on) covers all 44 cl-6 roles: the conductor and every session in 2026-11-26-sessions.json. Not yet in the website (needs the repository attached); waiting on the conductor for the questions in decisions.md",
  "policy": "abp/policies.json",
- "policy_sha256_16": "dbf8a03fd8b85333",
+ "policy_sha256_16": "45e514bb08c8138b",
  "covered": [
   "cl-6.abp",
   "cl-6.conductor",
@@ -62,7 +62,7 @@
   "cl-6.infra",
   "cl-6.editor"
  ],
- "updated": "2026-11-28T21:38Z",
+ "updated": "2026-11-29T08:55Z",
  "timeline": [
   {
    "at": "2026-11-26T01:34Z",
@@ -399,6 +399,10 @@
   {
    "at": "2026-11-28T21:38Z",
    "event": "wake 21:37Z 28 Nov: records re-verified, nothing new applied; held records expire 2026-11-30; waiting on Dinis for the listed doors and widenings"
+  },
+  {
+   "at": "2026-11-29T08:55Z",
+   "event": "policy v1.7.16: version bump for the three proposals added under v1.7.15 (P21 to P23); rule: every change to policies.json bumps the version"
   }
  ],
  "waiting_on": [
