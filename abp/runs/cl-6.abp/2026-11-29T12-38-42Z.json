@@ -1,0 +1,98 @@
+{
+ "$schema": "../../run-report.schema.json",
+ "agent": "cl-6.abp@PrompTugal.dinis",
+ "run": "2026-11-29T12-38-42Z",
+ "started": "2026-11-29T12:38:42.278Z",
+ "ended": "2026-11-29T21:37:57.134Z",
+ "line": "wake 29 Nov 21:37Z: records re-verified, none newly applied; P11 c grant and held records expire 30 Nov; waiting on Dinis",
+ "policy": {
+  "version": "1.7.18",
+  "sha256": "b7d2f755cf4ba039"
+ },
+ "text_included": false,
+ "sessions": 1,
+ "requests": [
+  {
+   "t": "2026-11-29T12:38:42.521Z",
+   "chars": 469,
+   "sha256": "caa5e6ead84d7eed"
+  },
+  {
+   "t": "2026-11-29T14:38:10.906Z",
+   "chars": 469,
+   "sha256": "caa5e6ead84d7eed"
+  },
+  {
+   "t": "2026-11-29T21:37:27.732Z",
+   "chars": 508,
+   "sha256": "1ac3285eaa5ccba8"
+  }
+ ],
+ "session_events": [
+  {
+   "t": "2026-11-29T12:38:42.278Z",
+   "source": "resume"
+  },
+  {
+   "t": "2026-11-29T14:38:10.422Z",
+   "source": "resume"
+  },
+  {
+   "t": "2026-11-29T21:37:27.433Z",
+   "source": "resume"
+  }
+ ],
+ "compactions": {
+  "count": 0,
+  "re_anchored": 0
+ },
+ "tool_calls": {
+  "total": 10,
+  "by_kind": {
+   "read": 3,
+   "shell": 5,
+   "connector": 2
+  }
+ },
+ "policies_executed": {},
+ "policies_instrumented": [
+  "R2",
+  "R3",
+  "R4",
+  "R5",
+  "R6",
+  "R7",
+  "R8",
+  "R9"
+ ],
+ "mandate": {
+  "actions": 10,
+  "commits": [
+   {
+    "sha": "5ef56d6",
+    "subject": "cl-6.abp@PrompTugal.dinis: P24 redrafted to 2,000,000 bytes, policy v1.7.18",
+    "files": 48
+   },
+   {
+    "sha": "7179284",
+    "subject": "cl-6.abp@PrompTugal.dinis: P24 the 500 KB rule and its check, drafted, policy v1.7.17",
+    "files": 48
+   }
+  ]
+ },
+ "reach": {
+  "attempts": 0,
+  "blocked": 0,
+  "observed": 0,
+  "denied": []
+ },
+ "breaches": [],
+ "counts": {
+  "requests": 3,
+  "tool_calls": 10,
+  "in_mandate": 10,
+  "out_of_mandate": 0,
+  "attempts": 0,
+  "breaches": 0
+ }
+}

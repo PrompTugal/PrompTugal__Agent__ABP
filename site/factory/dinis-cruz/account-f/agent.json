@@ -62,7 +62,7 @@
   "cl-6.infra",
   "cl-6.editor"
  ],
- "updated": "2026-11-29T14:38Z",
+ "updated": "2026-11-29T21:37Z",
  "timeline": [
   {
    "at": "2026-11-26T01:34Z",
@@ -415,6 +415,10 @@
   {
    "at": "2026-11-29T14:38Z",
    "event": "policy v1.7.18: P24 redrafted to 2,000,000 bytes (maestros: Dinis amended the size rule at about 13:50Z in c.maestro's session), final videos on GitHub Releases, working media in vaults; material, not confirmed by Dinis; not in force"
+  },
+  {
+   "at": "2026-11-29T21:37Z",
+   "event": "wake 21:37Z 29 Nov: records re-verified, nothing new applied; P11 c place-sync grant and the held records expire 2026-11-30"
   }
  ],
  "waiting_on": [
