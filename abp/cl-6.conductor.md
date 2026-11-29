@@ -1,6 +1,6 @@
 ---
 title: "ABP: cl-6.conductor@PrompTugal.dinis"
-policy: abp/policies.json v1.7.16 (sha256:45e514bb08c8138b)
+policy: abp/policies.json v1.7.17 (sha256:1e46f626616a3f00)
 generated: by node abp/tools.mjs build; never edited by hand
 ---
 # ABP: cl-6.conductor@PrompTugal.dinis

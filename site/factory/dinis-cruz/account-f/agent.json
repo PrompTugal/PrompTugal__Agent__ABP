@@ -14,7 +14,7 @@
  "model": "sonnet",
  "state": "policy v1.7.9 (observe; breakers R3 and R4 on) covers all 44 cl-6 roles: the conductor and every session in 2026-11-26-sessions.json. Not yet in the website (needs the repository attached); waiting on the conductor for the questions in decisions.md",
  "policy": "abp/policies.json",
- "policy_sha256_16": "45e514bb08c8138b",
+ "policy_sha256_16": "1e46f626616a3f00",
  "covered": [
   "cl-6.abp",
   "cl-6.conductor",
@@ -62,7 +62,7 @@
   "cl-6.infra",
   "cl-6.editor"
  ],
- "updated": "2026-11-29T10:38Z",
+ "updated": "2026-11-29T12:39Z",
  "timeline": [
   {
    "at": "2026-11-26T01:34Z",
@@ -407,6 +407,10 @@
   {
    "at": "2026-11-29T10:38Z",
    "event": "wake 10:37Z 29 Nov: records re-verified, nothing new applied; held records expire 2026-11-30; strikes-site-publish record status in decisions is stale (applied v1.7.11)"
+  },
+  {
+   "at": "2026-11-29T12:39Z",
+   "event": "policy v1.7.17: P24 drafted (R16: no file over 500,000 bytes pushed to GitHub; a pre-push and CI check; exceptions by record); material from maestros, not confirmed by Dinis; nothing applied; my repository carries no such file"
   }
  ],
  "waiting_on": [

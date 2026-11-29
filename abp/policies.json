@@ -1,7 +1,7 @@
 {
  "licence": "Code Apache-2.0, text CC BY 4.0; adapted from the ABP starter kit (https://sovereignwebsite.ai/abp/kit/) and the PrompTugal policy v1.20.1",
  "about": "The Agent Behaviour Policies of Dinis Cruz's cl-6 PrompTugal agents (Claude account 6, account F), as data: deny by default, one grant per agent. Read by .claude/hooks/abp.mjs. Only cl-6.abp edits this file; a relaxation only at Dinis Cruz's word. It sits beside the PrompTugal policy (PrompTugal__News__Website board/abp/policies.json v1.20.1, observe mode), which names no cl-6 agent; the GitHub and AWS side is cl-6.infra's (PrompTugal__IaC policy/abp.json).",
- "version": "1.7.16",
+ "version": "1.7.17",
  "operator": "Dinis Cruz",
  "kept_by": "cl-6.abp",
  "identity": {
@@ -1903,6 +1903,27 @@
     "door": "new repositories attached with push access, ratified after the fact: one-way door in S1: needs Dinis's words in my session (or, once adopted, his signed answer), not a relayed or by-reference line alone",
     "risk": "36 homes written by one session is the breadth that matters: the hourly review checks each commit against the place it names; the hook cannot yet scope a glob to one repository",
     "needs": "cl-6.security's read; Dinis's yes in my session; nothing applied"
+   },
+   {
+    "id": "P24",
+    "since": "2026-11-29",
+    "role": "every agent",
+    "proposal": "a new rule for every ABP and a check: no agent pushes to GitHub a file larger than 500 KB, at all; videos and large images go to vaults, never Git; an exception needs a decision record that names the file and carries Dinis's own sign-off",
+    "rule_text": "R16: Never push a file larger than 500,000 bytes to GitHub: not in a commit, not as a data release, not as an image or a video. Videos and large images go to a vault (sgit), never to Git. An exception exists only for a file a decision record names (path and sha256), signed by Dinis's own words with session and event_uuid. A file that already exists in a repository over this size is reported, never deleted and never removed from history by an agent: that is Dinis's call.",
+    "check_design": [
+     "pre-push, in the hook kit (abp.mjs, the push check): before a git push, list the blobs the push would add (git rev-list --objects against the remote ref, git cat-file --batch-check) and refuse the push if any is over 500,000 bytes and not named by a record in a signed list; a kit change, so a new head for both securities",
+     "CI, per repository: a required status that runs the same check on the pushed range and fails the check; owner cl-6.dev and cl-6.infra (the same place as the abp-pins check, a protected path), not mine to apply to other repositories",
+     "the exceptions list is a protected file (owner cl-6.security), each entry path, sha256, record id",
+     "report: every agent says in its run report any file over the limit it finds in its repositories; cl-6.abp lists them in the hourly review"
+    ],
+    "evidence": "cl-6.maestro, 29 Nov 12:48Z, passing on c.maestro's account (account C) via PrompTugal__News__Website board/team/maestros/from-c.md, entry 12:15Z: Dinis said in c.maestro's session at about 12:05Z: 'no agent should be pushing to GitHub anything bigger than 500K, at all'. Material until Dinis confirms it in my session or maestro's (maestro's own words); I read none of it at the source",
+    "open_points": [
+     "500K: 500,000 bytes or 500 KiB (512,000)? I draft the narrower, 500,000, until he says",
+     "what already carries such files: I checked my own repository, PrompTugal__Agent__ABP: no file over 500,000 bytes at HEAD, none in history (the .git is 15 MB); the other repositories are not attached to me, so I list nothing for them; each agent reports its own",
+     "existing workflows that write larger files (data releases, images): they would be stopped; the agents concerned must name them first",
+     "a limit that sits in every ABP is a tightening, but a check that stops a push changes how every agent releases: that is why it waits for his confirmation, and a kit pass"
+    ],
+    "needs": "Dinis's confirmation in my session (or a record quoting his words); cl-6.security's read of the check; nothing applied; no other repository touched"
    }
   ]
  },
