@@ -14,7 +14,7 @@
  "model": "sonnet",
  "state": "policy v1.7.9 (observe; breakers R3 and R4 on) covers all 44 cl-6 roles: the conductor and every session in 2026-11-26-sessions.json. Not yet in the website (needs the repository attached); waiting on the conductor for the questions in decisions.md",
  "policy": "abp/policies.json",
- "policy_sha256_16": "875b5393ae47adfd",
+ "policy_sha256_16": "cc1c7f2bc920b7e6",
  "covered": [
   "cl-6.abp",
   "cl-6.conductor",
@@ -62,7 +62,7 @@
   "cl-6.infra",
   "cl-6.editor"
  ],
- "updated": "2026-11-30T09:28Z",
+ "updated": "2026-11-30T09:29Z",
  "timeline": [
   {
    "at": "2026-11-26T01:34Z",
@@ -423,6 +423,10 @@
   {
    "at": "2026-11-30T09:28Z",
    "event": "policy v1.7.19: P25 written: one-off GET re-read of feedzai.com for cl-6.ontologist, after rights' ruling; for Dinis; not applied"
+  },
+  {
+   "at": "2026-11-30T09:29Z",
+   "event": "policy v1.7.20: P25 corrected to www.feedzai.com and pinned to sources.json at 6f9dba0"
   }
  ],
  "waiting_on": [

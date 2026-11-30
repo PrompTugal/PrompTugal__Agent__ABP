@@ -1,6 +1,6 @@
 ---
 title: "ABP: cl-6.outreach@PrompTugal.dinis"
-policy: abp/policies.json v1.7.19 (sha256:875b5393ae47adfd)
+policy: abp/policies.json v1.7.20 (sha256:cc1c7f2bc920b7e6)
 generated: by node abp/tools.mjs build; never edited by hand
 ---
 # ABP: cl-6.outreach@PrompTugal.dinis
