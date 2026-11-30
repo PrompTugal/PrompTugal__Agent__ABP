@@ -14,7 +14,7 @@
  "model": "sonnet",
  "state": "policy v1.7.9 (observe; breakers R3 and R4 on) covers all 44 cl-6 roles: the conductor and every session in 2026-11-26-sessions.json. Not yet in the website (needs the repository attached); waiting on the conductor for the questions in decisions.md",
  "policy": "abp/policies.json",
- "policy_sha256_16": "181e1b28c8119363",
+ "policy_sha256_16": "d9aa8cdc6eb900ec",
  "covered": [
   "cl-6.abp",
   "cl-6.conductor",
@@ -62,7 +62,7 @@
   "cl-6.infra",
   "cl-6.editor"
  ],
- "updated": "2026-11-30T09:32Z",
+ "updated": "2026-11-30T09:33Z",
  "timeline": [
   {
    "at": "2026-11-26T01:34Z",
@@ -435,6 +435,10 @@
   {
    "at": "2026-11-30T09:32Z",
    "event": "policy v1.7.22: P25 grant_text aligned to cl-6.decisions' stored text at aa0823cd (its wording of the two rights conditions)"
+  },
+  {
+   "at": "2026-11-30T09:33Z",
+   "event": "policy v1.7.23: P25 grant_text aligned to decisions' final stored text at de4c9b0 (the v1.7.21 wording); no further change from me"
   }
  ],
  "waiting_on": [

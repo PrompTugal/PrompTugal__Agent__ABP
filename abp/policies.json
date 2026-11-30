@@ -1,7 +1,7 @@
 {
  "licence": "Code Apache-2.0, text CC BY 4.0; adapted from the ABP starter kit (https://sovereignwebsite.ai/abp/kit/) and the PrompTugal policy v1.20.1",
  "about": "The Agent Behaviour Policies of Dinis Cruz's cl-6 PrompTugal agents (Claude account 6, account F), as data: deny by default, one grant per agent. Read by .claude/hooks/abp.mjs. Only cl-6.abp edits this file; a relaxation only at Dinis Cruz's word. It sits beside the PrompTugal policy (PrompTugal__News__Website board/abp/policies.json v1.20.1, observe mode), which names no cl-6 agent; the GitHub and AWS side is cl-6.infra's (PrompTugal__IaC policy/abp.json).",
- "version": "1.7.22",
+ "version": "1.7.23",
  "operator": "Dinis Cruz",
  "kept_by": "cl-6.abp",
  "identity": {
@@ -1931,7 +1931,7 @@
     "since": "2026-11-30",
     "role": "cl-6.ontologist",
     "proposal": "network: a one-off GET re-read of www.feedzai.com (/, /leadership/ and the one press-release path cited in sources.json) to refresh source dates under D16 item 5",
-    "grant_text": "cl-6.ontologist may make GET requests, and only GET, to www.feedzai.com for exactly these three paths: / , /leadership/ and /pressrelease/feedzai-to-safeguard-ecb-the-digital-euro/ (the www.feedzai.com paths cited in data/companies/feedzai/sources.json of PrompTugal/PrompTugal__News__Website at commit 6f9dba0dacc40f8b908be618ee82aee4d59add8d): no other path, no other host (not feedzai.com without www, unless that is a redirect from the same page to the same path, which it may follow once), no search, no login, no form, no redirect to any other host. It is a one-off re-read to refresh the source dates under D16 item 5, not a standing source. It records each request and the date read in its run report, copies no text beyond the facts the company page needs (each with its source link and read date), and names no private person beyond a public role. It starts only after cl-6.rights' ruling on www.feedzai.com's terms is in. It makes at most one request every 5 seconds and requests none of the paths that https://www.feedzai.com/robots.txt disallows. Expires 2026-12-14.",
+    "grant_text": "cl-6.ontologist may make GET requests, and only GET, to www.feedzai.com for exactly these three paths: / , /leadership/ and /pressrelease/feedzai-to-safeguard-ecb-the-digital-euro/ (the www.feedzai.com paths cited in data/companies/feedzai/sources.json of PrompTugal/PrompTugal__News__Website at commit 6f9dba0dacc40f8b908be618ee82aee4d59add8d): no other path, no other host (not feedzai.com without www, unless that is a redirect from the same page to the same path, which it may follow once), no search, no login, no form, no redirect to any other host. It is a one-off re-read to refresh the source dates under D16 item 5, not a standing source. It records each request and the date read in its run report, copies no text beyond the facts the company page needs (each with its source link and read date), and names no private person beyond a public role. It makes at most one request every 5 seconds (the site's Crawl-delay) and stays off the paths its robots.txt disallows. It starts only after cl-6.rights' ruling on www.feedzai.com's terms is in (READ OK, facts only, no text copied: the ruling of 30 Nov, register/feedzai-read-p25.md in PrompTugal__Agent__Rights). Expires 2026-12-14.",
     "evidence": "cl-6.conductor, 30 Nov 09:28Z (relayed, not checked by me): cl-6.rights' ruling D16 on the Feedzai page; D16 items 1 to 4 sent to cl-6.ontologist; rights read /leadership/ on 30 Nov and found robots allow it; the ontologist owns the data (writes data/** in the website)",
     "would_change": "cl-6.ontologist's network.allow (one new host, by path, with an expiry); the phase is capture, so the host is recorded, not blocked today",
     "conditions": [
@@ -1963,7 +1963,7 @@
      "terms": "/legal/ is a hub of 16 legal documents; no website terms of use or content licence; no copyright statement on the press release; copyright reserved by default; revisit if website terms appear",
      "record": "register/feedzai-read-p25.md in PrompTugal__Agent__Rights (D18); relayed, I have not opened it"
     },
-    "grant_text_note": "matches cl-6.decisions' stored text at aa0823cd6295ee1915fab01516944ac732421eb2 byte for byte (my own wording of the two conditions, sent earlier, is dropped); the rights ruling is in rights_ruling"
+    "grant_text_note": "matches cl-6.decisions' stored text at de4c9b0b08aa573e19c119a209ea65ac3cd3cc7c byte for byte (the v1.7.21 text, with rights' two conditions in my wording); the earlier aa0823c wording is superseded; this is the final text unless security asks for a change"
    }
   ]
  },
