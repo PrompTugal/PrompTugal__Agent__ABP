@@ -1,7 +1,7 @@
 {
  "licence": "Code Apache-2.0, text CC BY 4.0; adapted from the ABP starter kit (https://sovereignwebsite.ai/abp/kit/) and the PrompTugal policy v1.20.1",
  "about": "The Agent Behaviour Policies of Dinis Cruz's cl-6 PrompTugal agents (Claude account 6, account F), as data: deny by default, one grant per agent. Read by .claude/hooks/abp.mjs. Only cl-6.abp edits this file; a relaxation only at Dinis Cruz's word. It sits beside the PrompTugal policy (PrompTugal__News__Website board/abp/policies.json v1.20.1, observe mode), which names no cl-6 agent; the GitHub and AWS side is cl-6.infra's (PrompTugal__IaC policy/abp.json).",
- "version": "1.7.18",
+ "version": "1.7.19",
  "operator": "Dinis Cruz",
  "kept_by": "cl-6.abp",
  "identity": {
@@ -1925,6 +1925,23 @@
      "a limit in every ABP is a tightening, but a check that stops a push changes how every agent releases: it waits for his confirmation and a kit pass"
     ],
     "needs": "Dinis's confirmation in my session (or maestro's, or a record quoting his words); cl-6.security's read of the check; nothing applied; no other repository touched"
+   },
+   {
+    "id": "P25",
+    "since": "2026-11-30",
+    "role": "cl-6.ontologist",
+    "proposal": "network: a one-off GET re-read of feedzai.com (/, /leadership/ and the source paths already cited on the company page) to refresh source dates under D16 item 5",
+    "grant_text": "cl-6.ontologist may make GET requests, and only GET, to feedzai.com for exactly these paths: / and /leadership/, plus the feedzai.com paths already cited as sources on the company page (the sources of data/companies/feedzai/sources.json at the time of this line): no other path, no search, no login, no form, no redirect to another host. It is a one-off re-read to refresh the source dates under D16 item 5, not a standing source. It records each request and the date read in its run report, copies no text beyond the facts the company page needs (each with its source link and read date), and names no private person beyond a public role. It starts only after cl-6.rights' ruling on feedzai.com's terms is in. Expires 2026-12-14.",
+    "evidence": "cl-6.conductor, 30 Nov 09:28Z (relayed, not checked by me): cl-6.rights' ruling D16 on the Feedzai page; D16 items 1 to 4 sent to cl-6.ontologist; rights read /leadership/ on 30 Nov and found robots allow it; the ontologist owns the data (writes data/** in the website)",
+    "would_change": "cl-6.ontologist's network.allow (one new host, by path, with an expiry); the phase is capture, so the host is recorded, not blocked today",
+    "conditions": [
+     "prerequisite: cl-6.rights' terms ruling for feedzai.com first (READ OK, facts only, or NEEDS DINIS); without READ OK it stays not agreed",
+     "by path: any other path on that host is a finding",
+     "GET only, no key, no login, no form",
+     "one-off with an expiry, not a standing source",
+     "facts with source link and read date; no text copied; no private person named beyond a public role"
+    ],
+    "needs": "cl-6.rights' ruling; cl-6.security's read; Dinis's words by reference to the grant_text at a commit (via cl-6.decisions) or in my session; nothing applied; desks/ left out as asked"
    }
   ]
  },
