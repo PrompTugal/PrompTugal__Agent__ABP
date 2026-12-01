@@ -14,7 +14,7 @@
  "model": "sonnet",
  "state": "policy v1.7.9 (observe; breakers R3 and R4 on) covers all 44 cl-6 roles: the conductor and every session in 2026-11-26-sessions.json. Not yet in the website (needs the repository attached); waiting on the conductor for the questions in decisions.md",
  "policy": "abp/policies.json",
- "policy_sha256_16": "bd055b207eb98266",
+ "policy_sha256_16": "84ddaaa07c90f0cc",
  "covered": [
   "cl-6.abp",
   "cl-6.conductor",
@@ -62,7 +62,7 @@
   "cl-6.infra",
   "cl-6.editor"
  ],
- "updated": "2026-11-30T09:34Z",
+ "updated": "2026-12-01T00:29Z",
  "timeline": [
   {
    "at": "2026-11-26T01:34Z",
@@ -447,6 +447,10 @@
   {
    "at": "2026-11-30T09:34Z",
    "event": "policy v1.7.25: P25 grant_text on decisions' settled text at de4c9b0 (its message 09:33:57Z); the aa0823c line is superseded; no further change from me"
+  },
+  {
+   "at": "2026-12-01T00:29Z",
+   "event": "wakes 30 Nov read at 00:29Z 1 Dec; policy v1.7.26: P11 c grant lapsed and removed; place-london-continue recorded; held records lapsed"
   }
  ],
  "waiting_on": [

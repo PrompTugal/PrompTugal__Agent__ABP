@@ -1,7 +1,7 @@
 {
  "licence": "Code Apache-2.0, text CC BY 4.0; adapted from the ABP starter kit (https://sovereignwebsite.ai/abp/kit/) and the PrompTugal policy v1.20.1",
  "about": "The Agent Behaviour Policies of Dinis Cruz's cl-6 PrompTugal agents (Claude account 6, account F), as data: deny by default, one grant per agent. Read by .claude/hooks/abp.mjs. Only cl-6.abp edits this file; a relaxation only at Dinis Cruz's word. It sits beside the PrompTugal policy (PrompTugal__News__Website board/abp/policies.json v1.20.1, observe mode), which names no cl-6 agent; the GitHub and AWS side is cl-6.infra's (PrompTugal__IaC policy/abp.json).",
- "version": "1.7.25",
+ "version": "1.7.26",
  "operator": "Dinis Cruz",
  "kept_by": "cl-6.abp",
  "identity": {
@@ -547,32 +547,6 @@
     "expires": "2026-11-30T23:59:59Z",
     "used": true,
     "used_note": "26 Nov 2026 18:49Z, reported by cl-6.dev (not verified by me; the website is not attached to me): one signed commit 43e8b32c4 (v0.1.2335), data/by-place/places.json, nine lines, the london entry only; cl-6.security reviewed the diff before the push and post-reviewed it at 18:39Z (per cl-6.dev). The grant is spent: no further write under this record; my hourly review checks the commit when the website is readable"
-   },
-   "repo_writes": {
-    "record": "2026-11-26__abp-p11-c revision 3 (commit 1d297b6, SovereignWebsite/Site__Agent__Decisions); cl-6.security@dinis agreed with conditions (opinion block-2026-11-26-01, 5c9d835)",
-    "authority": "Dinis Cruz, typed in cl-6.dev's own session (session_016CrbJKEPqF3pNfbncgHqvy), event_uuid 8ca6fb3c-c6c1-43b6-ba6f-d99581b0043d, 2026-11-28T11:23:16Z: \"yes to cl-6.dev writing the website's place data ... only by running the signed place sync (newsroom/tools/sync-places.mjs), as in record 2026-11-26__abp-p11-c\" (stored without its two asterisks; the line names the record, whose change lists the exact globs: applied as the record lists them, the narrower reading)",
-    "repository": "PrompTugal/PrompTugal__News__Website",
-    "branch": "dev",
-    "allow": [
-     "data/by-place/*.json",
-     "data/by-place/now/*.json"
-    ],
-    "refuse": [
-     "data/by-place/** (any deeper path)",
-     "data/schemas/**",
-     "newsroom/tools/place-signers.json (protected, owner cl-6.security)",
-     "newsroom/tools/data-signers.json (protected, owner cl-6.security)",
-     "any path written other than by sync-places.mjs"
-    ],
-    "deletes": "none",
-    "conditions": [
-     "dev writes these paths only by running node newsroom/tools/sync-places.mjs; the commit holds only the files it wrote and place-sources.json, and says so",
-     "the hourly review (and a gate check when dev can add it) re-verifies every data/by-place file against place-sources.json; any mismatch is a breach and stops the sync",
-     "withdrawn when the sync moves to CI (cl-6.infra)",
-     "covers the place sync only: not sync-data-now, not the Faro count's two lines, not any other path"
-    ],
-    "not_granted": "sync-data-now and the data-signers.json pin (separate lines for Dinis); in force from 2026-11-28T11:23:16Z; the earlier runs (v0.1.2423, v0.1.2426) stay logged as a gap caused by cl-6.decisions' 07:40Z message",
-    "expires": "2026-11-30T23:59:59Z"
    },
    "subagents": true,
    "never": "changes content or disables a check to make the gate pass, reviews what it wrote without security, or edits the hooks, the policy or the version files",
@@ -2020,6 +1994,22 @@
   }
  ],
  "applied_decisions": [
+  {
+   "record": "2026-11-26__abp-p11-c revision 3 (lapse)",
+   "at": "2026-12-01T00:35Z",
+   "item": "P11 c: cl-6.dev's place-sync write grant lapsed",
+   "change": "roles.cl-6.dev.repo_writes removed: the grant expired at 2026-11-30T23:59:59Z and no extension record arrived (card p11c-extend unanswered in what I can read); a tightening. cl-6.dev writes nothing under data/by-place/ from now; any later run is logged as a gap",
+   "how": "expiry in the record and in the policy; the extension needed Dinis's words and a revised record; none in cl-6.decisions' public repository at ce456ce (25 records)"
+  },
+  {
+   "record": "2026-12-01__place-london-continue",
+   "at": "2026-12-01T00:35Z",
+   "commit_of_record": "ce456ce",
+   "item": "London agents continue",
+   "change": "no change to any role: cl-6.place.london continues exactly as in the policy's roles.cl-6.place.london (v1.7.25 and v1.7.26, same entry), and cl-6.data.london continues as its draft role stood at 2026-11-30T23:59:59Z, i.e. in policy v1.7.25 (sha256 bd055b207eb98266, commit fb6fdfa); the record names no expiry",
+   "how": "signature verified against the root key; Dinis's own words with session and event_uuid e3a35141 (maestro's session, 2026-12-01T00:27:09Z); no widening, so nothing to apply but the naming of the version; the expansion is direction only",
+   "limit": "cl-6.data.london stays a draft role in my policy (it is started by cl-6.maestro); its network list is unchanged and not enforced (phase capture)"
+  },
   {
    "record": "2026-11-26__abp-p11-c revision 3",
    "at": "2026-11-28T11:27Z",

@@ -1,0 +1,221 @@
+{
+ "$schema": "../../run-report.schema.json",
+ "agent": "cl-6.abp@PrompTugal.dinis",
+ "run": "2026-11-30T07-41-10Z",
+ "started": "2026-11-30T07:41:10.618Z",
+ "ended": "2026-12-01T00:29:56.206Z",
+ "line": "wakes 30 Nov (two, read together 1 Dec 00:29Z): London continuation recorded, P11 c grant lapsed and removed (v1.7.26), held records lapsed; waiting on Dinis",
+ "policy": {
+  "version": "1.7.26",
+  "sha256": "84ddaaa07c90f0cc"
+ },
+ "text_included": false,
+ "sessions": 1,
+ "requests": [
+  {
+   "t": "2026-11-30T07:41:10.909Z",
+   "chars": 469,
+   "sha256": "caa5e6ead84d7eed"
+  },
+  {
+   "t": "2026-11-30T09:27:24.933Z",
+   "chars": 469,
+   "sha256": "caa5e6ead84d7eed"
+  },
+  {
+   "t": "2026-11-30T09:28:17.755Z",
+   "chars": 469,
+   "sha256": "caa5e6ead84d7eed"
+  },
+  {
+   "t": "2026-11-30T09:28:57.910Z",
+   "chars": 469,
+   "sha256": "caa5e6ead84d7eed"
+  },
+  {
+   "t": "2026-11-30T09:29:25.111Z",
+   "chars": 469,
+   "sha256": "caa5e6ead84d7eed"
+  },
+  {
+   "t": "2026-11-30T09:30:30.046Z",
+   "chars": 469,
+   "sha256": "caa5e6ead84d7eed"
+  },
+  {
+   "t": "2026-11-30T09:30:50.552Z",
+   "chars": 469,
+   "sha256": "caa5e6ead84d7eed"
+  },
+  {
+   "t": "2026-11-30T09:31:39.202Z",
+   "chars": 469,
+   "sha256": "caa5e6ead84d7eed"
+  },
+  {
+   "t": "2026-11-30T09:32:13.728Z",
+   "chars": 469,
+   "sha256": "caa5e6ead84d7eed"
+  },
+  {
+   "t": "2026-11-30T09:32:39.530Z",
+   "chars": 469,
+   "sha256": "caa5e6ead84d7eed"
+  },
+  {
+   "t": "2026-11-30T09:33:01.302Z",
+   "chars": 469,
+   "sha256": "caa5e6ead84d7eed"
+  },
+  {
+   "t": "2026-11-30T09:33:31.576Z",
+   "chars": 469,
+   "sha256": "caa5e6ead84d7eed"
+  },
+  {
+   "t": "2026-11-30T09:33:58.532Z",
+   "chars": 469,
+   "sha256": "caa5e6ead84d7eed"
+  },
+  {
+   "t": "2026-11-30T09:34:27.185Z",
+   "chars": 469,
+   "sha256": "caa5e6ead84d7eed"
+  },
+  {
+   "t": "2026-11-30T10:37:42.880Z",
+   "chars": 508,
+   "sha256": "1ac3285eaa5ccba8"
+  },
+  {
+   "t": "2026-11-30T10:37:43.685Z",
+   "chars": 508,
+   "sha256": "1ac3285eaa5ccba8"
+  },
+  {
+   "t": "2026-11-30T10:37:44.126Z",
+   "chars": 508,
+   "sha256": "1ac3285eaa5ccba8"
+  },
+  {
+   "t": "2026-11-30T21:37:42.856Z",
+   "chars": 509,
+   "sha256": "d8a2fdf153bb8aba"
+  },
+  {
+   "t": "2026-11-30T21:37:43.646Z",
+   "chars": 509,
+   "sha256": "d8a2fdf153bb8aba"
+  },
+  {
+   "t": "2026-11-30T21:37:44.230Z",
+   "chars": 509,
+   "sha256": "d8a2fdf153bb8aba"
+  },
+  {
+   "t": "2026-12-01T00:28:45.531Z",
+   "chars": 177,
+   "sha256": "6e586d246ffd2212"
+  }
+ ],
+ "session_events": [
+  {
+   "t": "2026-11-30T07:41:10.618Z",
+   "source": "resume"
+  },
+  {
+   "t": "2026-11-30T09:27:24.631Z",
+   "source": "resume"
+  },
+  {
+   "t": "2026-11-30T10:37:42.590Z",
+   "source": "resume"
+  },
+  {
+   "t": "2026-11-30T21:37:42.438Z",
+   "source": "resume"
+  },
+  {
+   "t": "2026-12-01T00:28:45.036Z",
+   "source": "resume"
+  }
+ ],
+ "compactions": {
+  "count": 0,
+  "re_anchored": 0
+ },
+ "tool_calls": {
+  "total": 46,
+  "by_kind": {
+   "read": 15,
+   "connector": 16,
+   "shell": 15
+  }
+ },
+ "policies_executed": {},
+ "policies_instrumented": [
+  "R2",
+  "R3",
+  "R4",
+  "R5",
+  "R6",
+  "R7",
+  "R8",
+  "R9"
+ ],
+ "mandate": {
+  "actions": 46,
+  "commits": [
+   {
+    "sha": "fb6fdfa",
+    "subject": "cl-6.abp@PrompTugal.dinis: P25 grant_text on decisions' settled text at de4c9b0, policy v1.7.25",
+    "files": 48
+   },
+   {
+    "sha": "6ed10bb",
+    "subject": "cl-6.abp@PrompTugal.dinis: P25 grant_text on decisions' final text at aa0823c, policy v1.7.24",
+    "files": 48
+   },
+   {
+    "sha": "66c4571",
+    "subject": "cl-6.abp@PrompTugal.dinis: P25 grant_text aligned to decisions' text at de4c9b0, policy v1.7.23",
+    "files": 48
+   },
+   {
+    "sha": "f49cf90",
+    "subject": "cl-6.abp@PrompTugal.dinis: P25 grant_text aligned to decisions' stored text, policy v1.7.22",
+    "files": 48
+   },
+   {
+    "sha": "8201fd0",
+    "subject": "cl-6.abp@PrompTugal.dinis: P25 carries rights' Feedzai ruling, policy v1.7.21",
+    "files": 48
+   },
+   {
+    "sha": "280dd87",
+    "subject": "cl-6.abp@PrompTugal.dinis: P25 corrected to www.feedzai.com, pinned to sources.json at 6f9dba0, policy v1.7.20",
+    "files": 48
+   },
+   {
+    "sha": "e527c72",
+    "subject": "cl-6.abp@PrompTugal.dinis: P25 feedzai.com one-off read for cl-6.ontologist, policy v1.7.19",
+    "files": 48
+   }
+  ]
+ },
+ "reach": {
+  "attempts": 0,
+  "blocked": 0,
+  "observed": 0,
+  "denied": []
+ },
+ "breaches": [],
+ "counts": {
+  "requests": 21,
+  "tool_calls": 46,
+  "in_mandate": 46,
+  "out_of_mandate": 0,
+  "attempts": 0,
+  "breaches": 0
+ }
+}
