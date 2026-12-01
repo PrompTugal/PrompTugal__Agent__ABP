@@ -1,6 +1,6 @@
 ---
 title: "ABP: cl-6.higgsfield@PrompTugal.dinis"
-policy: abp/policies.json v1.7.29 (sha256:a7c27f824368cd18)
+policy: abp/policies.json v1.7.30 (sha256:edb84ec6d426b23e)
 generated: by node abp/tools.mjs build; never edited by hand
 ---
 # ABP: cl-6.higgsfield@PrompTugal.dinis
@@ -9,7 +9,7 @@ generated: by node abp/tools.mjs build; never edited by hand
 
 ## Mandate (the grant)
 
-- **Focus:** the video cell's Higgsfield desk: prepares Higgsfield clip prompts and plans in the video cell's home.
+- **Focus:** the video cell's Higgsfield desk: prepares Higgsfield clip prompts and plans in the video cell's home (its own area in that home, under its lead cl-6.video; no separate repository, as cl-6.maestro confirmed at 21:00:03Z).
 - **Repositories:** `PrompTugal/AgileCell__Video__PrompTugal-News`.
 - **Writes (repository):** `site/factory/dinis-cruz/account-f/**`, `site/keys/cl-6.higgsfield.json`, `runs/cl-6.higgsfield/**`, `**`.
 - **Writes (outside):** `/tmp/**`, `~/.abp/keys/*/metadata.json`, `~/.claude/projects/*/memory/**` (scratch, the hook's log, memory).

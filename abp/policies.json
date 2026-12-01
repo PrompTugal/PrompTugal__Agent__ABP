@@ -1,7 +1,7 @@
 {
  "licence": "Code Apache-2.0, text CC BY 4.0; adapted from the ABP starter kit (https://sovereignwebsite.ai/abp/kit/) and the PrompTugal policy v1.20.1",
  "about": "The Agent Behaviour Policies of Dinis Cruz's cl-6 PrompTugal agents (Claude account 6, account F), as data: deny by default, one grant per agent. Read by .claude/hooks/abp.mjs. Only cl-6.abp edits this file; a relaxation only at Dinis Cruz's word. It sits beside the PrompTugal policy (PrompTugal__News__Website board/abp/policies.json v1.20.1, observe mode), which names no cl-6 agent; the GitHub and AWS side is cl-6.infra's (PrompTugal__IaC policy/abp.json).",
- "version": "1.7.29",
+ "version": "1.7.30",
  "operator": "Dinis Cruz",
  "kept_by": "cl-6.abp",
  "identity": {
@@ -1541,7 +1541,7 @@
    "never": "uses any connector, posts, comments or sends a message to any outside service (R7), starts a session or a scheduled task, uses a sub-agent, attaches a repository (no add_repo), writes outside its own home (the other cell home, any website file, another agent's desk), writes any workflow or .github file, holds a credential in a file, prints or commits a key or a token, names a private person, publishes data whose licence is unclear, or merges; leads route work to the owning agents by brief and never write in other homes",
    "first_prompt_must_state": "its grant (its abp/<role>.md): its own home only; no connector; no posting; no session, no scheduled task, no sub-agent, no add_repo; its own key published alone in its first commit",
    "started_by": "cl-6.maestro, in its own session on Dinis's word (R4); this entry is the grant, not the start",
-   "authority": "record 2026-12-01__cells-homepage-video-start (f78e579, SovereignWebsite/Site__Agent__Decisions): signature verified against the root key (sha256:2c3824641f5b8470), revoked.json empty; Dinis's own words with session and event_uuid (cdb0e3b6-c800-495a-873a-e412b9678511, cl-6.maestro's session, 2026-12-01T20:57:12Z). It only narrows: its own home only, nothing posted, no connector, no add_repo, no session, no scheduled task."
+   "authority": "record 2026-12-01__cells-homepage-video-start (revision 2 at 0960255, first at f78e579, SovereignWebsite/Site__Agent__Decisions): signature of revision 2 verified against the root key (sha256:2c3824641f5b8470), revoked.json empty; Dinis's own words with session and event_uuid (cdb0e3b6-c800-495a-873a-e412b9678511, cl-6.maestro's session, 2026-12-01T20:57:12Z). It only narrows: its own home only, nothing posted, no connector, no add_repo, no session, no scheduled task."
   },
   "cl-6.video": {
    "focus": "lead of the video cell: plans and makes the news videos in its home, played later in our own built-in player; publishing a video needs cl-6.rights' check first and stays with the website's owners and gates",
@@ -1556,10 +1556,10 @@
    "never": "uses any connector, posts, comments or sends a message to any outside service (R7), starts a session or a scheduled task, uses a sub-agent, attaches a repository (no add_repo), writes outside its own home (the other cell home, any website file, another agent's desk), writes any workflow or .github file, holds a credential in a file, prints or commits a key or a token, names a private person, publishes data whose licence is unclear, or merges; leads route work to the owning agents by brief and never write in other homes",
    "first_prompt_must_state": "its grant (its abp/<role>.md): its own home only; no connector; no posting; no session, no scheduled task, no sub-agent, no add_repo; its own key published alone in its first commit",
    "started_by": "cl-6.maestro, in its own session on Dinis's word (R4); this entry is the grant, not the start",
-   "authority": "record 2026-12-01__cells-homepage-video-start (f78e579, SovereignWebsite/Site__Agent__Decisions): signature verified against the root key (sha256:2c3824641f5b8470), revoked.json empty; Dinis's own words with session and event_uuid (cdb0e3b6-c800-495a-873a-e412b9678511, cl-6.maestro's session, 2026-12-01T20:57:12Z). It only narrows: its own home only, nothing posted, no connector, no add_repo, no session, no scheduled task."
+   "authority": "record 2026-12-01__cells-homepage-video-start (revision 2 at 0960255, first at f78e579, SovereignWebsite/Site__Agent__Decisions): signature of revision 2 verified against the root key (sha256:2c3824641f5b8470), revoked.json empty; Dinis's own words with session and event_uuid (cdb0e3b6-c800-495a-873a-e412b9678511, cl-6.maestro's session, 2026-12-01T20:57:12Z). It only narrows: its own home only, nothing posted, no connector, no add_repo, no session, no scheduled task."
   },
   "cl-6.higgsfield": {
-   "focus": "the video cell's Higgsfield desk: prepares Higgsfield clip prompts and plans in the video cell's home",
+   "focus": "the video cell's Higgsfield desk: prepares Higgsfield clip prompts and plans in the video cell's home (its own area in that home, under its lead cl-6.video; no separate repository, as cl-6.maestro confirmed at 21:00:03Z)",
    "writes": [
     "**"
    ],
@@ -1574,7 +1574,7 @@
    "hosts": "no Higgsfield API host is granted: any such host is cl-6.abp's and cl-6.security's to propose and Dinis's to grant, per host (network design)",
    "first_prompt_must_state": "its grant (its abp/<role>.md): its own home only; no connector; no posting; no session, no scheduled task, no sub-agent, no add_repo; its own key published alone in its first commit",
    "started_by": "cl-6.maestro, in its own session on Dinis's word (R4); this entry is the grant, not the start",
-   "authority": "record 2026-12-01__cells-homepage-video-start (f78e579, SovereignWebsite/Site__Agent__Decisions): signature verified against the root key (sha256:2c3824641f5b8470), revoked.json empty; Dinis's own words with session and event_uuid (cdb0e3b6-c800-495a-873a-e412b9678511, cl-6.maestro's session, 2026-12-01T20:57:12Z). It only narrows: its own home only, nothing posted, no connector, no add_repo, no session, no scheduled task."
+   "authority": "record 2026-12-01__cells-homepage-video-start (revision 2 at 0960255, first at f78e579, SovereignWebsite/Site__Agent__Decisions): signature of revision 2 verified against the root key (sha256:2c3824641f5b8470), revoked.json empty; Dinis's own words with session and event_uuid (cdb0e3b6-c800-495a-873a-e412b9678511, cl-6.maestro's session, 2026-12-01T20:57:12Z). It only narrows: its own home only, nothing posted, no connector, no add_repo, no session, no scheduled task."
   }
  },
  "workers": {
