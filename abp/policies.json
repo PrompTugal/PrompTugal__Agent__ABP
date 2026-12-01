@@ -1,7 +1,7 @@
 {
  "licence": "Code Apache-2.0, text CC BY 4.0; adapted from the ABP starter kit (https://sovereignwebsite.ai/abp/kit/) and the PrompTugal policy v1.20.1",
  "about": "The Agent Behaviour Policies of Dinis Cruz's cl-6 PrompTugal agents (Claude account 6, account F), as data: deny by default, one grant per agent. Read by .claude/hooks/abp.mjs. Only cl-6.abp edits this file; a relaxation only at Dinis Cruz's word. It sits beside the PrompTugal policy (PrompTugal__News__Website board/abp/policies.json v1.20.1, observe mode), which names no cl-6 agent; the GitHub and AWS side is cl-6.infra's (PrompTugal__IaC policy/abp.json).",
- "version": "1.7.36",
+ "version": "1.7.37",
  "operator": "Dinis Cruz",
  "kept_by": "cl-6.abp",
  "identity": {
@@ -2106,6 +2106,24 @@
      "record": "register/feedzai-read-p25.md in PrompTugal__Agent__Rights (D18); relayed, I have not opened it"
     },
     "grant_text_note": "matches cl-6.decisions' stored text at de4c9b0b08aa573e19c119a209ea65ac3cd3cc7c (its message of 30 Nov 09:33:57Z: settled; aa0823c superseded); FINAL on both sides: neither of us changes it unless cl-6.security asks, and then the one who is asked sends the new text first"
+   },
+   {
+    "id": "P26",
+    "since": "2026-12-02",
+    "role": "cl-6.library, cl-6.cyber, cl-6.data, cl-6.live, cl-6.civic, cl-6.weather, cl-6.infra (successor sessions of the 1 Dec rotation)",
+    "proposal": "add_repo, once, push access, at the start of a fresh successor session, for the one second repository each of seven roles already names in its grant",
+    "grant_text": "Each of these seven roles, in its fresh successor session started by cl-6.maestro after the 1 Dec 2026 rotation, may make exactly one call of the tool claude-code-remote__add_repo, as its first action before any other work, with access \"push\" and the one repository named for it, in PrompTugal: cl-6.library: PrompTugal__News__Library (second repository for the home PrompTugal__Agent__Library); cl-6.cyber: PrompTugal__News__Cyber (second repository for the home PrompTugal__Agent__Cyber); cl-6.data: PrompTugal__News__Data (second repository for the home PrompTugal__Agent__Data); cl-6.live: PrompTugal__News__Live (second repository for the home PrompTugal__Agent__Live); cl-6.civic: PrompTugal__News__Civic (second repository for the home PrompTugal__Agent__Civic); cl-6.weather: PrompTugal__News__Weather (second repository for the home PrompTugal__Agent__Weather); cl-6.infra: PrompTugal__IaC (second repository for the home PrompTugal__Agent__Infrastructure). No other repository, no second call, no call later in the session, no call by any other role, no call in a running session. The attach adds no write path: the role's own grant in abp/policies.json decides what it may write, and the key_branch, repo_writes and one_off_writes rules are unchanged. Expires 2026-12-08T23:59:59Z (the rotation window). It does not cover the roles whose second repository is PrompTugal__News__Website (cl-6.synthetic, cl-6.ontologist, cl-6.correspondent, cl-6.checker, cl-6.backup, cl-6.observability): the website is read by public clone and is attached to no session, and a push attach to it is not asked for here. It does not cover cl-6.places and its 36 place homes (a separate decision: P23).",
+    "evidence": "cl-6.maestro, 1 Dec 23:44Z (relayed, not read by me): 14 sessions past 50% have two or more repositories; create_session takes one source; my rule forbids add_repo on a running session. Dinis typed 'yes, draft the grant for rotating the multi-repository sessions' in maestro's session (event 46d88f8c, 23:48:27Z, relayed, not read by me). The repository lists are those in repos of each role in policy v1.7.36",
+    "would_change": "each of the seven roles' connectors: one add_repo call at a successor's start; a push attach is a one-way door, so it needs Dinis's own words in my session",
+    "conditions": [
+     "first action, one call, one named repository, push access, on a fresh successor only",
+     "no attach to PrompTugal__News__Website, no attach for cl-6.places",
+     "the attach adds no write path: the role's grant decides writes",
+     "cl-6.maestro starts no successor of these roles before his yes is in force; a call outside the list is a finding",
+     "expires 2026-12-08T23:59:59Z"
+    ],
+    "needs": "Dinis's own words in my session (the one-way door), by reference to this grant_text at a commit; cl-6.security's read; nothing applied",
+    "status": "proposed, nothing applied"
    }
   ]
  },
