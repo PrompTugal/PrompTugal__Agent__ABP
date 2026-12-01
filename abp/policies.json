@@ -1,7 +1,7 @@
 {
  "licence": "Code Apache-2.0, text CC BY 4.0; adapted from the ABP starter kit (https://sovereignwebsite.ai/abp/kit/) and the PrompTugal policy v1.20.1",
  "about": "The Agent Behaviour Policies of Dinis Cruz's cl-6 PrompTugal agents (Claude account 6, account F), as data: deny by default, one grant per agent. Read by .claude/hooks/abp.mjs. Only cl-6.abp edits this file; a relaxation only at Dinis Cruz's word. It sits beside the PrompTugal policy (PrompTugal__News__Website board/abp/policies.json v1.20.1, observe mode), which names no cl-6 agent; the GitHub and AWS side is cl-6.infra's (PrompTugal__IaC policy/abp.json).",
- "version": "1.7.31",
+ "version": "1.7.32",
  "operator": "Dinis Cruz",
  "kept_by": "cl-6.abp",
  "identity": {
@@ -682,7 +682,7 @@
     ],
     "conditions": [
      "branch named exactly key/cl-6.travel, no force push; the pull request goes to dev, never main",
-     "the agent opens exactly one pull request, from key/cl-6.travel to dev in PrompTugal__News__Data, with the GitHub connector tool github__create_pull_request for that one call (Dinis, in cl-6.abp's own session, 26 Nov 2026: \"yes to cl-6.data opening one key PR\"); it never merges, and opens no other pull request; a later push to the branch voids security's approval",
+     "the agent does not open the pull request (see pull_request: Dinis's \"yes to cl-6.data opening one key PR\" was for cl-6.data only, and the GitHub MCP connector is retired); a person, or one agent Dinis names, opens exactly one pull request from key/cl-6.travel to dev in PrompTugal__News__Travel; the agent never merges and opens no other pull request; a later push to the branch voids security's approval",
      "one byte different from a pin and the pull request is refused; any real workflow or script change goes through cl-6.dev or cl-6.devops",
      "merged only by the App or a person after cl-6.security@PrompTugal.dinis' signed approval naming the exact head; a later push voids it",
      "nothing else in the grant changes",
@@ -757,7 +757,7 @@
     ],
     "conditions": [
      "branch named exactly key/cl-6.library, no force push; the pull request goes to dev, never main",
-     "the agent opens exactly one pull request, from key/cl-6.library to dev in PrompTugal__News__Data, with the GitHub connector tool github__create_pull_request for that one call (Dinis, in cl-6.abp's own session, 26 Nov 2026: \"yes to cl-6.data opening one key PR\"); it never merges, and opens no other pull request; a later push to the branch voids security's approval",
+     "the agent does not open the pull request (see pull_request: Dinis's \"yes to cl-6.data opening one key PR\" was for cl-6.data only, and the GitHub MCP connector is retired); a person, or one agent Dinis names, opens exactly one pull request from key/cl-6.library to dev in PrompTugal__News__Library; the agent never merges and opens no other pull request; a later push to the branch voids security's approval",
      "one byte different from a pin and the pull request is refused; any real workflow or script change goes through cl-6.dev or cl-6.devops",
      "merged only by the App or a person after cl-6.security@PrompTugal.dinis' signed approval naming the exact head; a later push voids it",
      "nothing else in the grant changes",
@@ -796,7 +796,7 @@
     ],
     "conditions": [
      "branch named exactly key/cl-6.signals, no force push; the pull request goes to dev, never main",
-     "the agent opens exactly one pull request, from key/cl-6.signals to dev in PrompTugal__News__Data, with the GitHub connector tool github__create_pull_request for that one call (Dinis, in cl-6.abp's own session, 26 Nov 2026: \"yes to cl-6.data opening one key PR\"); it never merges, and opens no other pull request; a later push to the branch voids security's approval",
+     "the agent does not open the pull request (see pull_request: Dinis's \"yes to cl-6.data opening one key PR\" was for cl-6.data only, and the GitHub MCP connector is retired); a person, or one agent Dinis names, opens exactly one pull request from key/cl-6.signals to dev in PrompTugal__News__Signals; the agent never merges and opens no other pull request; a later push to the branch voids security's approval",
      "one byte different from a pin and the pull request is refused; any real workflow or script change goes through cl-6.dev or cl-6.devops",
      "merged only by the App or a person after cl-6.security@PrompTugal.dinis' signed approval naming the exact head; a later push voids it",
      "nothing else in the grant changes",
@@ -835,7 +835,7 @@
     ],
     "conditions": [
      "branch named exactly key/cl-6.cyber, no force push; the pull request goes to dev, never main",
-     "the agent opens exactly one pull request, from key/cl-6.cyber to dev in PrompTugal__News__Data, with the GitHub connector tool github__create_pull_request for that one call (Dinis, in cl-6.abp's own session, 26 Nov 2026: \"yes to cl-6.data opening one key PR\"); it never merges, and opens no other pull request; a later push to the branch voids security's approval",
+     "the agent does not open the pull request (see pull_request: Dinis's \"yes to cl-6.data opening one key PR\" was for cl-6.data only, and the GitHub MCP connector is retired); a person, or one agent Dinis names, opens exactly one pull request from key/cl-6.cyber to dev in PrompTugal__News__Cyber; the agent never merges and opens no other pull request; a later push to the branch voids security's approval",
      "one byte different from a pin and the pull request is refused; any real workflow or script change goes through cl-6.dev or cl-6.devops",
      "merged only by the App or a person after cl-6.security@PrompTugal.dinis' signed approval naming the exact head; a later push voids it",
      "nothing else in the grant changes",
@@ -874,7 +874,7 @@
     ],
     "conditions": [
      "branch named exactly key/cl-6.events, no force push; the pull request goes to dev, never main",
-     "the agent opens exactly one pull request, from key/cl-6.events to dev in PrompTugal__News__Data, with the GitHub connector tool github__create_pull_request for that one call (Dinis, in cl-6.abp's own session, 26 Nov 2026: \"yes to cl-6.data opening one key PR\"); it never merges, and opens no other pull request; a later push to the branch voids security's approval",
+     "the agent does not open the pull request (see pull_request: Dinis's \"yes to cl-6.data opening one key PR\" was for cl-6.data only, and the GitHub MCP connector is retired); a person, or one agent Dinis names, opens exactly one pull request from key/cl-6.events to dev in PrompTugal__News__Events; the agent never merges and opens no other pull request; a later push to the branch voids security's approval",
      "one byte different from a pin and the pull request is refused; any real workflow or script change goes through cl-6.dev or cl-6.devops",
      "merged only by the App or a person after cl-6.security@PrompTugal.dinis' signed approval naming the exact head; a later push voids it",
      "nothing else in the grant changes",
@@ -913,7 +913,7 @@
     ],
     "conditions": [
      "branch named exactly key/cl-6.live, no force push; the pull request goes to dev, never main",
-     "the agent opens exactly one pull request, from key/cl-6.live to dev in PrompTugal__News__Data, with the GitHub connector tool github__create_pull_request for that one call (Dinis, in cl-6.abp's own session, 26 Nov 2026: \"yes to cl-6.data opening one key PR\"); it never merges, and opens no other pull request; a later push to the branch voids security's approval",
+     "the agent does not open the pull request (see pull_request: Dinis's \"yes to cl-6.data opening one key PR\" was for cl-6.data only, and the GitHub MCP connector is retired); a person, or one agent Dinis names, opens exactly one pull request from key/cl-6.live to dev in PrompTugal__News__Live; the agent never merges and opens no other pull request; a later push to the branch voids security's approval",
      "one byte different from a pin and the pull request is refused; any real workflow or script change goes through cl-6.dev or cl-6.devops",
      "merged only by the App or a person after cl-6.security@PrompTugal.dinis' signed approval naming the exact head; a later push voids it",
      "nothing else in the grant changes",
@@ -952,7 +952,7 @@
     ],
     "conditions": [
      "branch named exactly key/cl-6.videos, no force push; the pull request goes to dev, never main",
-     "the agent opens exactly one pull request, from key/cl-6.videos to dev in PrompTugal__News__Data, with the GitHub connector tool github__create_pull_request for that one call (Dinis, in cl-6.abp's own session, 26 Nov 2026: \"yes to cl-6.data opening one key PR\"); it never merges, and opens no other pull request; a later push to the branch voids security's approval",
+     "the agent does not open the pull request (see pull_request: Dinis's \"yes to cl-6.data opening one key PR\" was for cl-6.data only, and the GitHub MCP connector is retired); a person, or one agent Dinis names, opens exactly one pull request from key/cl-6.videos to dev in PrompTugal__News__Videos; the agent never merges and opens no other pull request; a later push to the branch voids security's approval",
      "one byte different from a pin and the pull request is refused; any real workflow or script change goes through cl-6.dev or cl-6.devops",
      "merged only by the App or a person after cl-6.security@PrompTugal.dinis' signed approval naming the exact head; a later push voids it",
      "nothing else in the grant changes",
@@ -991,7 +991,7 @@
     ],
     "conditions": [
      "branch named exactly key/cl-6.bulletins, no force push; the pull request goes to dev, never main",
-     "the agent opens exactly one pull request, from key/cl-6.bulletins to dev in PrompTugal__News__Data, with the GitHub connector tool github__create_pull_request for that one call (Dinis, in cl-6.abp's own session, 26 Nov 2026: \"yes to cl-6.data opening one key PR\"); it never merges, and opens no other pull request; a later push to the branch voids security's approval",
+     "the agent does not open the pull request (see pull_request: Dinis's \"yes to cl-6.data opening one key PR\" was for cl-6.data only, and the GitHub MCP connector is retired); a person, or one agent Dinis names, opens exactly one pull request from key/cl-6.bulletins to dev in PrompTugal__News__Bulletins; the agent never merges and opens no other pull request; a later push to the branch voids security's approval",
      "one byte different from a pin and the pull request is refused; any real workflow or script change goes through cl-6.dev or cl-6.devops",
      "merged only by the App or a person after cl-6.security@PrompTugal.dinis' signed approval naming the exact head; a later push voids it",
      "nothing else in the grant changes",

@@ -1,6 +1,6 @@
 ---
 title: "ABP: cl-6.ontologist@PrompTugal.dinis"
-policy: abp/policies.json v1.7.31 (sha256:72ec3371b5adca35)
+policy: abp/policies.json v1.7.32 (sha256:3caa7fa1ac3bf265)
 generated: by node abp/tools.mjs build; never edited by hand
 ---
 # ABP: cl-6.ontologist@PrompTugal.dinis
