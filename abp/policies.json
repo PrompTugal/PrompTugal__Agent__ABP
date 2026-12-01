@@ -1,7 +1,7 @@
 {
  "licence": "Code Apache-2.0, text CC BY 4.0; adapted from the ABP starter kit (https://sovereignwebsite.ai/abp/kit/) and the PrompTugal policy v1.20.1",
  "about": "The Agent Behaviour Policies of Dinis Cruz's cl-6 PrompTugal agents (Claude account 6, account F), as data: deny by default, one grant per agent. Read by .claude/hooks/abp.mjs. Only cl-6.abp edits this file; a relaxation only at Dinis Cruz's word. It sits beside the PrompTugal policy (PrompTugal__News__Website board/abp/policies.json v1.20.1, observe mode), which names no cl-6 agent; the GitHub and AWS side is cl-6.infra's (PrompTugal__IaC policy/abp.json).",
- "version": "1.7.27",
+ "version": "1.7.28",
  "operator": "Dinis Cruz",
  "kept_by": "cl-6.abp",
  "identity": {
@@ -1448,7 +1448,7 @@
    "authority": "record 2026-11-27__dinis-four-actions (d708bd4, part 4), quoting Dinis's own words (cl-6.conductor's session, event 0b4e152c, 2026-11-27T10:33:58Z: a top level editor, senior to the correspondent, accountable for the content); the narrow shape chosen by cl-6.decisions (10:37Z); cl-6.security passed it at 5aa8daf (10:55Z, read by me in its message)"
   },
   "cl-6.social": {
-   "focus": "a drafting agent for social posts and video scripts: it drafts the script, storyboard and captions; a person posts (record 2026-11-26__social-start, commit d14b5df). Nothing is published, rendered or sent by it; content: no private person named, no session id, key fingerprint, account name, transcript text or session screenshot beyond the re-drawn exchange. Its drafts live in drafts/** of its own home, apart from its run state in site/factory/**",
+   "focus": "a drafting agent for social posts and video scripts: it drafts the script, storyboard and captions; a person posts (record 2026-12-01__social-promptugal-start, commit 63d32cc; the earlier draft's record 2026-11-26__social-start, d14b5df, is superseded). Nothing is published, rendered or sent by it; content: no private person named, no session id, key fingerprint, account name, transcript text or session screenshot beyond the re-drawn exchange. Its drafts live in drafts/** of its own home, apart from its run state in site/factory/**",
    "writes": [
     "drafts/**"
    ],

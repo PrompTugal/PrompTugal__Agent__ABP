@@ -1,6 +1,6 @@
 ---
 title: "ABP: cl-6.social@PrompTugal.dinis"
-policy: abp/policies.json v1.7.27 (sha256:d66dfbca9f98941e)
+policy: abp/policies.json v1.7.28 (sha256:214d9f52aa90f4dc)
 generated: by node abp/tools.mjs build; never edited by hand
 ---
 # ABP: cl-6.social@PrompTugal.dinis
@@ -9,7 +9,7 @@ generated: by node abp/tools.mjs build; never edited by hand
 
 ## Mandate (the grant)
 
-- **Focus:** a drafting agent for social posts and video scripts: it drafts the script, storyboard and captions; a person posts (record 2026-11-26__social-start, commit d14b5df). Nothing is published, rendered or sent by it; content: no private person named, no session id, key fingerprint, account name, transcript text or session screenshot beyond the re-drawn exchange. Its drafts live in drafts/** of its own home, apart from its run state in site/factory/**.
+- **Focus:** a drafting agent for social posts and video scripts: it drafts the script, storyboard and captions; a person posts (record 2026-12-01__social-promptugal-start, commit 63d32cc; the earlier draft's record 2026-11-26__social-start, d14b5df, is superseded). Nothing is published, rendered or sent by it; content: no private person named, no session id, key fingerprint, account name, transcript text or session screenshot beyond the re-drawn exchange. Its drafts live in drafts/** of its own home, apart from its run state in site/factory/**.
 - **Repositories:** `PrompTugal/PrompTugal__Agent__Social`.
 - **Writes (repository):** `site/factory/dinis-cruz/account-f/**`, `site/keys/cl-6.social.json`, `runs/cl-6.social/**`, `drafts/**`.
 - **Writes (outside):** `/tmp/**`, `~/.abp/keys/*/metadata.json`, `~/.claude/projects/*/memory/**` (scratch, the hook's log, memory).
