@@ -1,6 +1,6 @@
 ---
 title: "ABP: cl-6.infra@PrompTugal.dinis"
-policy: abp/policies.json v1.7.37 (sha256:6bd6e0f30451c489)
+policy: abp/policies.json v1.7.38 (sha256:6bfb6f732ab427ea)
 generated: by node abp/tools.mjs build; never edited by hand
 ---
 # ABP: cl-6.infra@PrompTugal.dinis
@@ -15,6 +15,8 @@ generated: by node abp/tools.mjs build; never edited by hand
 - **Writes (outside):** `/tmp/**`, `~/.abp/keys/*/metadata.json`, `~/.claude/projects/*/memory/**` (scratch, the hook's log, memory).
 - **Sends to:** none.
 - **Pushes to:** `dev` on `origin` only; a dotted worker of this role pushes `work/<name>` and its work is reviewed.
+- **One attach (P26 (policies.json at bf3e37dfe8ce3cb657b41abc3e560be8977308b4): Dinis Cruz, typed in cl-6.abp's own session, 1 Dec 2026, about 23:50Z: "yes to P26 as written in policies.json at commit bf3e37dfe8ce3cb657b41abc3e560be8977308b4"; the grant_text at that commit is the one in force, unchanged):** at the start of a fresh successor session, as its first action and before any other work, exactly one call of claude-code-remote__add_repo, access push, for `PrompTugal/PrompTugal__IaC` only; no other repository, no second call, no call later or in a running session; it adds no write path (this grant decides writes). Expires 2026-12-08T23:59:59Z.
+- **Also granted:** connector tools `claude-code-remote__add_repo`.
 - **Never:** dispatches, approves or runs an apply workflow, changes AWS or GitHub App privileges (one-way doors), reads or prints a key, a token or a credential, attaches a repository, starts a session or a scheduled task, uses a connector, writes in a repository other than its two; and, until Dinis decides P14, pushes anywhere but dev or opens a pull request.
 
 ## Network (default deny; phase capture)

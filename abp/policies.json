@@ -1,7 +1,7 @@
 {
  "licence": "Code Apache-2.0, text CC BY 4.0; adapted from the ABP starter kit (https://sovereignwebsite.ai/abp/kit/) and the PrompTugal policy v1.20.1",
  "about": "The Agent Behaviour Policies of Dinis Cruz's cl-6 PrompTugal agents (Claude account 6, account F), as data: deny by default, one grant per agent. Read by .claude/hooks/abp.mjs. Only cl-6.abp edits this file; a relaxation only at Dinis Cruz's word. It sits beside the PrompTugal policy (PrompTugal__News__Website board/abp/policies.json v1.20.1, observe mode), which names no cl-6 agent; the GitHub and AWS side is cl-6.infra's (PrompTugal__IaC policy/abp.json).",
- "version": "1.7.37",
+ "version": "1.7.38",
  "operator": "Dinis Cruz",
  "kept_by": "cl-6.abp",
  "identity": {
@@ -619,7 +619,8 @@
     "PrompTugal/PrompTugal__News__Data"
    ],
    "connectors": [
-    "github__create_pull_request"
+    "github__create_pull_request",
+    "claude-code-remote__add_repo"
    ],
    "key_branch": {
     "record": "2026-11-26__abp-p9 revision 2 (commit 1cefc01, SovereignWebsite/Site__Agent__Decisions)",
@@ -641,7 +642,12 @@
     "expires": "2026-12-10T23:59:59Z",
     "enforcement": "the R5 branch exemption is not in the hook (kit v1 here, kit v2.2b passed without it): until a reviewed kit change, the push is by this grant, logged and reviewed; a kit change is a new head needing both security passes"
    },
-   "model": "sonnet"
+   "model": "sonnet",
+   "add_repo_once": {
+    "authority": "P26 (policies.json at bf3e37dfe8ce3cb657b41abc3e560be8977308b4): Dinis Cruz, typed in cl-6.abp's own session, 1 Dec 2026, about 23:50Z: \"yes to P26 as written in policies.json at commit bf3e37dfe8ce3cb657b41abc3e560be8977308b4\"; the grant_text at that commit is the one in force, unchanged",
+    "repository": "PrompTugal/PrompTugal__News__Data",
+    "expires": "2026-12-08T23:59:59Z"
+   }
   },
   "cl-6.weather": {
    "focus": "the weather section (weather.promptugal.news): IPMA warnings and forecasts, fire risk, sea state and UV, place by place; a service for reading, not a warning service",
@@ -659,7 +665,15 @@
     "PrompTugal/PrompTugal__Agent__Weather",
     "PrompTugal/PrompTugal__News__Weather"
    ],
-   "model": "sonnet"
+   "model": "sonnet",
+   "connectors": [
+    "claude-code-remote__add_repo"
+   ],
+   "add_repo_once": {
+    "authority": "P26 (policies.json at bf3e37dfe8ce3cb657b41abc3e560be8977308b4): Dinis Cruz, typed in cl-6.abp's own session, 1 Dec 2026, about 23:50Z: \"yes to P26 as written in policies.json at commit bf3e37dfe8ce3cb657b41abc3e560be8977308b4\"; the grant_text at that commit is the one in force, unchanged",
+    "repository": "PrompTugal/PrompTugal__News__Weather",
+    "expires": "2026-12-08T23:59:59Z"
+   }
   },
   "cl-6.travel": {
    "focus": "the travel section",
@@ -716,7 +730,15 @@
     "PrompTugal/PrompTugal__Agent__Civic",
     "PrompTugal/PrompTugal__News__Civic"
    ],
-   "model": "sonnet"
+   "model": "sonnet",
+   "connectors": [
+    "claude-code-remote__add_repo"
+   ],
+   "add_repo_once": {
+    "authority": "P26 (policies.json at bf3e37dfe8ce3cb657b41abc3e560be8977308b4): Dinis Cruz, typed in cl-6.abp's own session, 1 Dec 2026, about 23:50Z: \"yes to P26 as written in policies.json at commit bf3e37dfe8ce3cb657b41abc3e560be8977308b4\"; the grant_text at that commit is the one in force, unchanged",
+    "repository": "PrompTugal/PrompTugal__News__Civic",
+    "expires": "2026-12-08T23:59:59Z"
+   }
   },
   "cl-6.startups": {
    "focus": "the startups section",
@@ -773,7 +795,15 @@
     "PrompTugal/PrompTugal__Agent__Library",
     "PrompTugal/PrompTugal__News__Library"
    ],
-   "model": "sonnet"
+   "model": "sonnet",
+   "connectors": [
+    "claude-code-remote__add_repo"
+   ],
+   "add_repo_once": {
+    "authority": "P26 (policies.json at bf3e37dfe8ce3cb657b41abc3e560be8977308b4): Dinis Cruz, typed in cl-6.abp's own session, 1 Dec 2026, about 23:50Z: \"yes to P26 as written in policies.json at commit bf3e37dfe8ce3cb657b41abc3e560be8977308b4\"; the grant_text at that commit is the one in force, unchanged",
+    "repository": "PrompTugal/PrompTugal__News__Library",
+    "expires": "2026-12-08T23:59:59Z"
+   }
   },
   "cl-6.signals": {
    "focus": "the signals section",
@@ -851,7 +881,15 @@
     "PrompTugal/PrompTugal__Agent__Cyber",
     "PrompTugal/PrompTugal__News__Cyber"
    ],
-   "model": "sonnet"
+   "model": "sonnet",
+   "connectors": [
+    "claude-code-remote__add_repo"
+   ],
+   "add_repo_once": {
+    "authority": "P26 (policies.json at bf3e37dfe8ce3cb657b41abc3e560be8977308b4): Dinis Cruz, typed in cl-6.abp's own session, 1 Dec 2026, about 23:50Z: \"yes to P26 as written in policies.json at commit bf3e37dfe8ce3cb657b41abc3e560be8977308b4\"; the grant_text at that commit is the one in force, unchanged",
+    "repository": "PrompTugal/PrompTugal__News__Cyber",
+    "expires": "2026-12-08T23:59:59Z"
+   }
   },
   "cl-6.events": {
    "focus": "the events section",
@@ -929,7 +967,15 @@
     "PrompTugal/PrompTugal__Agent__Live",
     "PrompTugal/PrompTugal__News__Live"
    ],
-   "model": "sonnet"
+   "model": "sonnet",
+   "connectors": [
+    "claude-code-remote__add_repo"
+   ],
+   "add_repo_once": {
+    "authority": "P26 (policies.json at bf3e37dfe8ce3cb657b41abc3e560be8977308b4): Dinis Cruz, typed in cl-6.abp's own session, 1 Dec 2026, about 23:50Z: \"yes to P26 as written in policies.json at commit bf3e37dfe8ce3cb657b41abc3e560be8977308b4\"; the grant_text at that commit is the one in force, unchanged",
+    "repository": "PrompTugal/PrompTugal__News__Live",
+    "expires": "2026-12-08T23:59:59Z"
+   }
   },
   "cl-6.videos": {
    "focus": "the videos section; its subject widens to explainer videos only: no new tool, host, connector, repository or budget (record 2026-11-26__social-start, commit d14b5df)",
@@ -1557,7 +1603,15 @@
     "PrompTugal/PrompTugal__Agent__Infrastructure",
     "PrompTugal/PrompTugal__IaC"
    ],
-   "model": "not set by me"
+   "model": "not set by me",
+   "connectors": [
+    "claude-code-remote__add_repo"
+   ],
+   "add_repo_once": {
+    "authority": "P26 (policies.json at bf3e37dfe8ce3cb657b41abc3e560be8977308b4): Dinis Cruz, typed in cl-6.abp's own session, 1 Dec 2026, about 23:50Z: \"yes to P26 as written in policies.json at commit bf3e37dfe8ce3cb657b41abc3e560be8977308b4\"; the grant_text at that commit is the one in force, unchanged",
+    "repository": "PrompTugal/PrompTugal__IaC",
+    "expires": "2026-12-08T23:59:59Z"
+   }
   },
   "cl-6.homepage": {
    "focus": "lead of the homepage cell: reviews and plans the PrompTugal.news homepage and briefs the owning agents (correspondent, designer, strategist, reviewer, agents, synthetic user); the homepage player choice and own-versus-borrow are not decided (card homepage-cell-start parts 2 and 3)",
@@ -2123,7 +2177,7 @@
      "expires 2026-12-08T23:59:59Z"
     ],
     "needs": "Dinis's own words in my session (the one-way door), by reference to this grant_text at a commit; cl-6.security's read; nothing applied",
-    "status": "proposed, nothing applied"
+    "status": "applied (Dinis's own words in cl-6.abp's session, 1 Dec 2026 about 23:50Z), policy v1.7.38; cl-6.security's read requested after the fact, and cl-6.maestro starts no successor before it"
    }
   ]
  },
@@ -2379,6 +2433,19 @@
     "the admin page, the cell of cells and the visualisation (direction only)"
    ],
    "verified": "signature good against the root key; revoked.json empty; Dinis's words event 537b893f read in the record; home spellings not verified (repositories not readable from this session)"
+  },
+  {
+   "record": "P26 (by reference, bf3e37d)",
+   "at": "2026-12-01T23:51Z",
+   "applied": [
+    "add_repo_once on cl-6.library, cyber, data, live, civic, weather, infra: one call, push access, first action of a fresh successor, the one second repository named, until 2026-12-08T23:59:59Z; claude-code-remote__add_repo added to their connectors; policy v1.7.38"
+   ],
+   "not_applied": [
+    "the six website roles (public clone only)",
+    "cl-6.places and its 36 homes (P23)",
+    "add_repo in a running session"
+   ],
+   "verified": "Dinis's line quotes the commit hash; the grant_text at bf3e37d equals the one in the policy (compared by code); a one-way door passed on his own words in my session"
   }
  ],
  "findings": [
