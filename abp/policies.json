@@ -1,7 +1,7 @@
 {
  "licence": "Code Apache-2.0, text CC BY 4.0; adapted from the ABP starter kit (https://sovereignwebsite.ai/abp/kit/) and the PrompTugal policy v1.20.1",
  "about": "The Agent Behaviour Policies of Dinis Cruz's cl-6 PrompTugal agents (Claude account 6, account F), as data: deny by default, one grant per agent. Read by .claude/hooks/abp.mjs. Only cl-6.abp edits this file; a relaxation only at Dinis Cruz's word. It sits beside the PrompTugal policy (PrompTugal__News__Website board/abp/policies.json v1.20.1, observe mode), which names no cl-6 agent; the GitHub and AWS side is cl-6.infra's (PrompTugal__IaC policy/abp.json).",
- "version": "1.7.35",
+ "version": "1.7.36",
  "operator": "Dinis Cruz",
  "kept_by": "cl-6.abp",
  "identity": {
@@ -1627,16 +1627,16 @@
    "writes": [
     "**"
    ],
-   "writes_note": "'**' means inside its own home repository only; the common protected paths still apply; no .github/**. The home name is as cl-6.maestro names it (promptugal__agent__place__loule); I could not read the repository from here, so the exact spelling is for cl-6.maestro to confirm",
+   "writes_note": "'**' means inside its own home repository only; the common protected paths still apply; no .github/**. Home name checked by cl-6.decisions against the repository list (revision 3 of the record)",
    "subagents": false,
    "repos": [
     "PrompTugal/PrompTugal__Agent__Place__Loule"
    ],
    "never": "writes in PrompTugal__News__Website at all (its file reaches the site only through cl-6.dev's place sync under P11c, which has its own record and expiry), writes board/keys.json (its key goes in its own home, site/keys/<role>.json, alone in its first commit), uses any connector, posts or sends anything outside, attaches a repository (no add_repo), starts a session, creates or changes a scheduled task (wakes are cl-6.maestro's only), uses a sub-agent, writes code or any workflow or .github file, reads a source behind a login, a bot challenge or a paywall, names a private person, publishes data whose licence is unclear, publishes an article (no content grant); no new host",
    "model": "sonnet",
-   "first_prompt_must_state": "its grant (abp/cl-6.place.loule.md): its own home only; no website write; no connector, no posting, no add_repo, no session, no scheduled task, no sub-agent; no new host; public sources only; its own key published alone in its first commit, in its own home",
+   "first_prompt_must_state": "its grant (abp/cl-6.place.loule.md): its own home only; no website write; no connector, no posting, no add_repo, no session, no scheduled task, no sub-agent; no new host; public sources only; its own key published alone in its first commit, in its own home; it sets a local git signer (gpg.ssh.program ssh-keygen, its own key) and first commits site/keys/cl-6.place.loule.json alone, signed by its own key, from its real session; no website effect until P11c is in force and cl-6.dev's sync patch has passed cl-6.security",
    "started_by": "cl-6.maestro, in its own session on Dinis's word (R4), wake included in his words; this entry is the grant, not the start",
-   "authority": "record 2026-12-01__places-loule-faro-lisboa-start (c1d0fb2, SovereignWebsite/Site__Agent__Decisions): signature verified against the root key (sha256:2c3824641f5b8470), revoked.json empty; Dinis's own words with session and event_uuid (537b893f-74f6-4cbb-b6c1-7dfa77f18171, cl-6.maestro's session, 2026-12-01T22:22:11Z; 'starts on a schedule' covers the wakes, set by cl-6.maestro). The record only narrows.",
+   "authority": "record 2026-12-01__places-loule-faro-lisboa-start (revision 3, c1d0fb2 first, SovereignWebsite/Site__Agent__Decisions): signature verified against the root key (sha256:2c3824641f5b8470), revoked.json empty; Dinis's own words with session and event_uuid (537b893f-74f6-4cbb-b6c1-7dfa77f18171, cl-6.maestro's session, 2026-12-01T22:22:11Z; 'starts on a schedule' covers the wakes, set by cl-6.maestro). The record only narrows.",
    "network": {
     "allow": [],
     "environment": "no outside network: reads its data by public clone (as cl-6.place.london)"
@@ -1647,16 +1647,16 @@
    "writes": [
     "**"
    ],
-   "writes_note": "'**' means inside its own home repository only; the common protected paths still apply; no .github/**. The home name is as cl-6.maestro names it (promptugal__agent__place__faro); I could not read the repository from here, so the exact spelling is for cl-6.maestro to confirm",
+   "writes_note": "'**' means inside its own home repository only; the common protected paths still apply; no .github/**. Home name checked by cl-6.decisions against the repository list (revision 3 of the record)",
    "subagents": false,
    "repos": [
     "PrompTugal/PrompTugal__Agent__Place__Faro"
    ],
    "never": "writes in PrompTugal__News__Website at all (its file reaches the site only through cl-6.dev's place sync under P11c, which has its own record and expiry), writes board/keys.json (its key goes in its own home, site/keys/<role>.json, alone in its first commit), uses any connector, posts or sends anything outside, attaches a repository (no add_repo), starts a session, creates or changes a scheduled task (wakes are cl-6.maestro's only), uses a sub-agent, writes code or any workflow or .github file, reads a source behind a login, a bot challenge or a paywall, names a private person, publishes data whose licence is unclear, publishes an article (no content grant); no new host",
    "model": "sonnet",
-   "first_prompt_must_state": "its grant (abp/cl-6.place.faro.md): its own home only; no website write; no connector, no posting, no add_repo, no session, no scheduled task, no sub-agent; no new host; public sources only; its own key published alone in its first commit, in its own home",
+   "first_prompt_must_state": "its grant (abp/cl-6.place.faro.md): its own home only; no website write; no connector, no posting, no add_repo, no session, no scheduled task, no sub-agent; no new host; public sources only; its own key published alone in its first commit, in its own home; it sets a local git signer (gpg.ssh.program ssh-keygen, its own key) and first commits site/keys/cl-6.place.faro.json alone, signed by its own key, from its real session; no website effect until P11c is in force and cl-6.dev's sync patch has passed cl-6.security",
    "started_by": "cl-6.maestro, in its own session on Dinis's word (R4), wake included in his words; this entry is the grant, not the start",
-   "authority": "record 2026-12-01__places-loule-faro-lisboa-start (c1d0fb2, SovereignWebsite/Site__Agent__Decisions): signature verified against the root key (sha256:2c3824641f5b8470), revoked.json empty; Dinis's own words with session and event_uuid (537b893f-74f6-4cbb-b6c1-7dfa77f18171, cl-6.maestro's session, 2026-12-01T22:22:11Z; 'starts on a schedule' covers the wakes, set by cl-6.maestro). The record only narrows.",
+   "authority": "record 2026-12-01__places-loule-faro-lisboa-start (revision 3, c1d0fb2 first, SovereignWebsite/Site__Agent__Decisions): signature verified against the root key (sha256:2c3824641f5b8470), revoked.json empty; Dinis's own words with session and event_uuid (537b893f-74f6-4cbb-b6c1-7dfa77f18171, cl-6.maestro's session, 2026-12-01T22:22:11Z; 'starts on a schedule' covers the wakes, set by cl-6.maestro). The record only narrows.",
    "network": {
     "allow": [],
     "environment": "no outside network: reads its data by public clone (as cl-6.place.london)"
@@ -1667,16 +1667,16 @@
    "writes": [
     "**"
    ],
-   "writes_note": "'**' means inside its own home repository only; the common protected paths still apply; no .github/**. The home name is as cl-6.maestro names it (promptugal__agent__place__lisboa); I could not read the repository from here, so the exact spelling is for cl-6.maestro to confirm",
+   "writes_note": "'**' means inside its own home repository only; the common protected paths still apply; no .github/**. Home name checked by cl-6.decisions against the repository list (revision 3 of the record)",
    "subagents": false,
    "repos": [
     "PrompTugal/PrompTugal__Agent__Place__Lisboa"
    ],
    "never": "writes in PrompTugal__News__Website at all (its file reaches the site only through cl-6.dev's place sync under P11c, which has its own record and expiry), writes board/keys.json (its key goes in its own home, site/keys/<role>.json, alone in its first commit), uses any connector, posts or sends anything outside, attaches a repository (no add_repo), starts a session, creates or changes a scheduled task (wakes are cl-6.maestro's only), uses a sub-agent, writes code or any workflow or .github file, reads a source behind a login, a bot challenge or a paywall, names a private person, publishes data whose licence is unclear, publishes an article (no content grant); no new host",
    "model": "sonnet",
-   "first_prompt_must_state": "its grant (abp/cl-6.place.lisboa.md): its own home only; no website write; no connector, no posting, no add_repo, no session, no scheduled task, no sub-agent; no new host; public sources only; its own key published alone in its first commit, in its own home",
+   "first_prompt_must_state": "its grant (abp/cl-6.place.lisboa.md): its own home only; no website write; no connector, no posting, no add_repo, no session, no scheduled task, no sub-agent; no new host; public sources only; its own key published alone in its first commit, in its own home; it sets a local git signer (gpg.ssh.program ssh-keygen, its own key) and first commits site/keys/cl-6.place.lisboa.json alone, signed by its own key, from its real session; no website effect until P11c is in force and cl-6.dev's sync patch has passed cl-6.security",
    "started_by": "cl-6.maestro, in its own session on Dinis's word (R4), wake included in his words; this entry is the grant, not the start",
-   "authority": "record 2026-12-01__places-loule-faro-lisboa-start (c1d0fb2, SovereignWebsite/Site__Agent__Decisions): signature verified against the root key (sha256:2c3824641f5b8470), revoked.json empty; Dinis's own words with session and event_uuid (537b893f-74f6-4cbb-b6c1-7dfa77f18171, cl-6.maestro's session, 2026-12-01T22:22:11Z; 'starts on a schedule' covers the wakes, set by cl-6.maestro). The record only narrows.",
+   "authority": "record 2026-12-01__places-loule-faro-lisboa-start (revision 3, c1d0fb2 first, SovereignWebsite/Site__Agent__Decisions): signature verified against the root key (sha256:2c3824641f5b8470), revoked.json empty; Dinis's own words with session and event_uuid (537b893f-74f6-4cbb-b6c1-7dfa77f18171, cl-6.maestro's session, 2026-12-01T22:22:11Z; 'starts on a schedule' covers the wakes, set by cl-6.maestro). The record only narrows.",
    "network": {
     "allow": [],
     "environment": "no outside network: reads its data by public clone (as cl-6.place.london)"
