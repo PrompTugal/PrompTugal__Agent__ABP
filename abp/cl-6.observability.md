@@ -1,6 +1,6 @@
 ---
 title: "ABP: cl-6.observability@PrompTugal.dinis"
-policy: abp/policies.json v1.7.28 (sha256:214d9f52aa90f4dc)
+policy: abp/policies.json v1.7.29 (sha256:a7c27f824368cd18)
 generated: by node abp/tools.mjs build; never edited by hand
 ---
 # ABP: cl-6.observability@PrompTugal.dinis

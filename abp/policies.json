@@ -1,7 +1,7 @@
 {
  "licence": "Code Apache-2.0, text CC BY 4.0; adapted from the ABP starter kit (https://sovereignwebsite.ai/abp/kit/) and the PrompTugal policy v1.20.1",
  "about": "The Agent Behaviour Policies of Dinis Cruz's cl-6 PrompTugal agents (Claude account 6, account F), as data: deny by default, one grant per agent. Read by .claude/hooks/abp.mjs. Only cl-6.abp edits this file; a relaxation only at Dinis Cruz's word. It sits beside the PrompTugal policy (PrompTugal__News__Website board/abp/policies.json v1.20.1, observe mode), which names no cl-6 agent; the GitHub and AWS side is cl-6.infra's (PrompTugal__IaC policy/abp.json).",
- "version": "1.7.28",
+ "version": "1.7.29",
  "operator": "Dinis Cruz",
  "kept_by": "cl-6.abp",
  "identity": {
@@ -1477,9 +1477,9 @@
      "site/** (except site/keys/**)",
      "data/**",
      "README.md",
-    "index.html (at the root, 27 Nov: the site's own markup and same-origin assets only; no inline script, no event-handler attributes, no third-party script, style or font host, no iframe; links only to sourced pages with the read date; no TfL figures before cl-6.rights)",
-    ".nojekyll (at the root, empty)"
-   ],
+     "index.html (at the root, 27 Nov: the site's own markup and same-origin assets only; no inline script, no event-handler attributes, no third-party script, style or font host, no iframe; links only to sourced pages with the read date; no TfL figures before cl-6.rights)",
+     ".nojekyll (at the root, empty)"
+    ],
     "refuse": [
      "CNAME",
      ".github/**",
@@ -1527,6 +1527,54 @@
     "PrompTugal/PrompTugal__IaC"
    ],
    "model": "not set by me"
+  },
+  "cl-6.homepage": {
+   "focus": "lead of the homepage cell: reviews and plans the PrompTugal.news homepage and briefs the owning agents (correspondent, designer, strategist, reviewer, agents, synthetic user); the homepage player choice and own-versus-borrow are not decided (card homepage-cell-start parts 2 and 3)",
+   "writes": [
+    "**"
+   ],
+   "writes_note": "'**' means inside its own home repository only (the record: 'its own home only'); the common protected paths still apply; no .github/** (see never)",
+   "subagents": false,
+   "repos": [
+    "PrompTugal/AgileCell__Sites__PrompTugal-Homepage"
+   ],
+   "never": "uses any connector, posts, comments or sends a message to any outside service (R7), starts a session or a scheduled task, uses a sub-agent, attaches a repository (no add_repo), writes outside its own home (the other cell home, any website file, another agent's desk), writes any workflow or .github file, holds a credential in a file, prints or commits a key or a token, names a private person, publishes data whose licence is unclear, or merges; leads route work to the owning agents by brief and never write in other homes",
+   "first_prompt_must_state": "its grant (its abp/<role>.md): its own home only; no connector; no posting; no session, no scheduled task, no sub-agent, no add_repo; its own key published alone in its first commit",
+   "started_by": "cl-6.maestro, in its own session on Dinis's word (R4); this entry is the grant, not the start",
+   "authority": "record 2026-12-01__cells-homepage-video-start (f78e579, SovereignWebsite/Site__Agent__Decisions): signature verified against the root key (sha256:2c3824641f5b8470), revoked.json empty; Dinis's own words with session and event_uuid (cdb0e3b6-c800-495a-873a-e412b9678511, cl-6.maestro's session, 2026-12-01T20:57:12Z). It only narrows: its own home only, nothing posted, no connector, no add_repo, no session, no scheduled task."
+  },
+  "cl-6.video": {
+   "focus": "lead of the video cell: plans and makes the news videos in its home, played later in our own built-in player; publishing a video needs cl-6.rights' check first and stays with the website's owners and gates",
+   "writes": [
+    "**"
+   ],
+   "writes_note": "'**' means inside its own home repository only (the record: 'its own home only'); the common protected paths still apply; no .github/** (see never)",
+   "subagents": false,
+   "repos": [
+    "PrompTugal/AgileCell__Video__PrompTugal-News"
+   ],
+   "never": "uses any connector, posts, comments or sends a message to any outside service (R7), starts a session or a scheduled task, uses a sub-agent, attaches a repository (no add_repo), writes outside its own home (the other cell home, any website file, another agent's desk), writes any workflow or .github file, holds a credential in a file, prints or commits a key or a token, names a private person, publishes data whose licence is unclear, or merges; leads route work to the owning agents by brief and never write in other homes",
+   "first_prompt_must_state": "its grant (its abp/<role>.md): its own home only; no connector; no posting; no session, no scheduled task, no sub-agent, no add_repo; its own key published alone in its first commit",
+   "started_by": "cl-6.maestro, in its own session on Dinis's word (R4); this entry is the grant, not the start",
+   "authority": "record 2026-12-01__cells-homepage-video-start (f78e579, SovereignWebsite/Site__Agent__Decisions): signature verified against the root key (sha256:2c3824641f5b8470), revoked.json empty; Dinis's own words with session and event_uuid (cdb0e3b6-c800-495a-873a-e412b9678511, cl-6.maestro's session, 2026-12-01T20:57:12Z). It only narrows: its own home only, nothing posted, no connector, no add_repo, no session, no scheduled task."
+  },
+  "cl-6.higgsfield": {
+   "focus": "the video cell's Higgsfield desk: prepares Higgsfield clip prompts and plans in the video cell's home",
+   "writes": [
+    "**"
+   ],
+   "writes_note": "'**' means inside its own home repository only (the record: 'its own home only'); the common protected paths still apply; no .github/** (see never)",
+   "subagents": false,
+   "repos": [
+    "PrompTugal/AgileCell__Video__PrompTugal-News"
+   ],
+   "never": "uses any connector, posts, comments or sends a message to any outside service (R7), starts a session or a scheduled task, uses a sub-agent, attaches a repository (no add_repo), writes outside its own home (the other cell home, any website file, another agent's desk), writes any workflow or .github file, holds a credential in a file, prints or commits a key or a token, names a private person, publishes data whose licence is unclear, or merges; leads route work to the owning agents by brief and never write in other homes",
+   "spend": "none until Dinis sets a limit",
+   "key": "only through the credential form, entered by Dinis; never in chat, files or commits",
+   "hosts": "no Higgsfield API host is granted: any such host is cl-6.abp's and cl-6.security's to propose and Dinis's to grant, per host (network design)",
+   "first_prompt_must_state": "its grant (its abp/<role>.md): its own home only; no connector; no posting; no session, no scheduled task, no sub-agent, no add_repo; its own key published alone in its first commit",
+   "started_by": "cl-6.maestro, in its own session on Dinis's word (R4); this entry is the grant, not the start",
+   "authority": "record 2026-12-01__cells-homepage-video-start (f78e579, SovereignWebsite/Site__Agent__Decisions): signature verified against the root key (sha256:2c3824641f5b8470), revoked.json empty; Dinis's own words with session and event_uuid (cdb0e3b6-c800-495a-873a-e412b9678511, cl-6.maestro's session, 2026-12-01T20:57:12Z). It only narrows: its own home only, nothing posted, no connector, no add_repo, no session, no scheduled task."
   }
  },
  "workers": {
@@ -1792,16 +1840,16 @@
      "the environment's allow_package_managers and allow_mcp_servers stay false"
     ],
     "rights": {
-    "by": "cl-6.rights@PrompTugal.dinis",
-    "at": "2026-11-26T17:25Z",
-    "what_it_read": "api.tfl.gov.uk/swagger/docs/v1 lists GET /Line/Mode/{modes}/Status and GET /Line/Mode/{modes}/Disruption, so both paths exist for modes=tube; api.tfl.gov.uk says open data may be used in one's own software and services if the transport data terms are followed; it recommends registering for an account and an app_key query parameter on the 500 requests data plan, with no period stated",
-    "not_read": "the transport data terms page (tfl.gov.uk/corporate/terms-and-conditions/transport-data-service) answers automated readers with a 403 challenge; rights did not work round it, so cannot quote it or confirm news-site use from the source",
-    "relayed_not_read_by_rights": "Dinis read the terms in a browser on 18 Nov; the data register says commercial use allowed (OGL v2.0 based); attribution 'Powered by TfL Open Data', no endorsement implied; 'at most 500 calls a minute per feed'",
-    "anonymous": "one anonymous GET of /Line/Mode/tube/Status answered 200 at 17:25Z; that shows it works, not that the terms allow it",
-    "gap": "a person reads the terms page in a browser and quotes the commercial-use and attribution clauses; registering for a key is Dinis's act only",
-    "record": "PrompTugal__Agent__Rights, site/factory/dinis-cruz/account-f/findings.md (D5)"
-   },
-   "needs": "Dinis's yes in my session; a person quoting TfL's terms page (rights could not read it; see rights.gap); then Dinis makes the environment change. cl-6.abp changes nothing until then"
+     "by": "cl-6.rights@PrompTugal.dinis",
+     "at": "2026-11-26T17:25Z",
+     "what_it_read": "api.tfl.gov.uk/swagger/docs/v1 lists GET /Line/Mode/{modes}/Status and GET /Line/Mode/{modes}/Disruption, so both paths exist for modes=tube; api.tfl.gov.uk says open data may be used in one's own software and services if the transport data terms are followed; it recommends registering for an account and an app_key query parameter on the 500 requests data plan, with no period stated",
+     "not_read": "the transport data terms page (tfl.gov.uk/corporate/terms-and-conditions/transport-data-service) answers automated readers with a 403 challenge; rights did not work round it, so cannot quote it or confirm news-site use from the source",
+     "relayed_not_read_by_rights": "Dinis read the terms in a browser on 18 Nov; the data register says commercial use allowed (OGL v2.0 based); attribution 'Powered by TfL Open Data', no endorsement implied; 'at most 500 calls a minute per feed'",
+     "anonymous": "one anonymous GET of /Line/Mode/tube/Status answered 200 at 17:25Z; that shows it works, not that the terms allow it",
+     "gap": "a person reads the terms page in a browser and quotes the commercial-use and attribution clauses; registering for a key is Dinis's act only",
+     "record": "PrompTugal__Agent__Rights, site/factory/dinis-cruz/account-f/findings.md (D5)"
+    },
+    "needs": "Dinis's yes in my session; a person quoting TfL's terms page (rights could not read it; see rights.gap); then Dinis makes the environment change. cl-6.abp changes nothing until then"
    },
    {
     "id": "P16",
@@ -2167,6 +2215,17 @@
     "abp-p3, abp-p5-p11a, abp-p10 and abp-a4-infra: widenings, in pending_decisions, ready to apply in one step once Dinis gives his root (S1 step 4)"
    ],
    "verified": "all signatures, the decisions agent's commit, the widened endorsement; security's opinion b99f0aa named in each"
+  },
+  {
+   "record": "2026-12-01__cells-homepage-video-start (f78e579)",
+   "at": "2026-12-01T21:01Z",
+   "applied": [
+    "roles cl-6.homepage, cl-6.video, cl-6.higgsfield added (own home only; the Higgsfield desk shares the video cell's home); policy v1.7.29"
+   ],
+   "not_applied": [
+    "any Higgsfield API host, any spending limit, the player choice (homepage-cell-start parts 2 and 3), merging"
+   ],
+   "verified": "signature good against the root key; revoked.json empty; Dinis's words event cdb0e3b6 read in the record"
   }
  ],
  "findings": [
@@ -2416,29 +2475,50 @@
   "about": "signed decisions of cl-6.decisions that WIDEN a grant, verified in every step but S1 step 4 (no root from Dinis yet). Each is exactly the change in its record and applies in one step once Dinis gives the anchor fingerprint or the fingerprint of cl-6.decisions' key in my session. Nothing here is in force",
   "at": "2026-11-26T16:32Z",
   "items": [
-  {
-   "record": "none yet: drafted at cl-6.decisions' request (27 Nov 02:38Z, its message, not an instruction); needs a signed record quoting Dinis's own words, or Dinis in my session",
-   "item": "P19 for the nine section roles: push work/<agent> after the dev-gate ruleset",
-   "change": {
-    "roles": [
-     "cl-6.library",
-     "cl-6.live",
-     "cl-6.videos",
-     "cl-6.cyber",
-     "cl-6.bulletins",
-     "cl-6.signals",
-     "cl-6.events",
-     "cl-6.travel",
-     "cl-6.data"
-    ],
-    "op": "each role may also push the branch work/<its own agent name> (for example work/cl-6.cyber), in its own News repository only, no force push, no delete, no tag, the same paths as its dev grant; dev is then moved only by the fast-forward step of the release flow (not by the agent, if the ruleset forbids it)",
-    "kit": "the hook's push-branch check allows work/<role> only for dotted workers: a kit change, a new head needing both security passes; until then the hook (where installed) blocks the push with its R5 breaker, and kit v1 only logs"
+   {
+    "record": "none yet: drafted at cl-6.decisions' request (27 Nov 02:38Z, its message, not an instruction); needs a signed record quoting Dinis's own words, or Dinis in my session",
+    "item": "P19 for the nine section roles: push work/<agent> after the dev-gate ruleset",
+    "change": {
+     "roles": [
+      "cl-6.library",
+      "cl-6.live",
+      "cl-6.videos",
+      "cl-6.cyber",
+      "cl-6.bulletins",
+      "cl-6.signals",
+      "cl-6.events",
+      "cl-6.travel",
+      "cl-6.data"
+     ],
+     "op": "each role may also push the branch work/<its own agent name> (for example work/cl-6.cyber), in its own News repository only, no force push, no delete, no tag, the same paths as its dev grant; dev is then moved only by the fast-forward step of the release flow (not by the agent, if the ruleset forbids it)",
+     "kit": "the hook's push-branch check allows work/<role> only for dotted workers: a kit change, a new head needing both security passes; until then the hook (where installed) blocks the push with its R5 breaker, and kit v1 only logs"
+    },
+    "confirmed": "27 Nov 02:40Z: all nine roles' grants allow dev only (the generated ABPs say 'Pushes to: dev on origin only'); cl-6.data has in addition its key/cl-6.data branch (P9); so after the ruleset each would be stuck unless this is granted",
+    "material_27_nov_0240Z": "from cl-6.infra via cl-6.conductor (relayed, not checked by me): the same grant on the nine covered News repositories; cl-6.infra also asks that IaC #25's confirmation step, which never ran, be completed (not mine); cl-6.data's exact flow for News__Data: (a) push the release commit to work/cl-6.data, wait for the status promptugal-iac/gate on that SHA, then fast-forward dev with git push origin <sha>:dev, never force; (b) read the commit status of its own pushed SHA (GET /repos/PrompTugal/PrompTugal__News__Data/commits/<sha>/status) with the git credential it already holds. The other eight need the same shape. IaC #34 holds dev-gate on all nine until each has the grant and an updated release.sh; security reviews #34, then Dinis merges it",
+    "conflict_to_settle": "settled 27 Nov 02:40Z by cl-6.decisions (its message, not an instruction): part (b), the commit-status read through api.github.com, is dropped; agents read the gate result with git ls-remote (github.com, already allowed). The draft is only (a): push work/<agent> in the role's own News repository, then fast-forward dev with git push origin <sha>:dev, never force. Nothing is in force; the record follows once Dinis gives his words",
+    "security_conditions": {
+     "from": "cl-6.security@PrompTugal.dinis, 27 Nov 02:43Z, relayed by cl-6.decisions (not checked by me)",
+     "grant": [
+      "exactly one branch work/cl-6.<agent> in its own News repository, same paths as its dev grant",
+      "no force push; no branch or tag create or delete beyond that one; never main",
+      "the dev push is REMOVED in the same change, applied when the ruleset goes live (so after that a role pushes work/<agent> only; dev moves by the App's fast-forward)",
+      "signed commits"
+     ],
+     "checks_before_applying": [
+      "IaC #25 as applied moves dev only by the App's fast-forward to a sha whose promptugal-iac/gate status is success on that sha",
+      "no bypass actor beyond IaC's list",
+      "no agent can push another's work branch",
+      "each release.sh no longer pushes dev",
+      "the unsigned GitHub Actions release commits either fit the ruleset or are named as the exception"
+     ],
+     "review": "cl-6.security reviews my change and post-reviews the first fast-forward per repository",
+     "conflict_settled": "27 Nov 02:43Z, by cl-6.decisions (its messages, relayed also by cl-6.conductor; the design is cl-6.infra's, IaC #35): the App alone fast-forwards dev; no agent pushes dev, including cl-6.data's earlier git push origin <sha>:dev flow, once the ruleset is live; agents read the result with git ls-remote only; the nine may push work/<agent> on their own News repository and nothing else. The draft follows this. Still not in force: it waits on Dinis's words or the signed record"
+    },
+    "force_settled": "27 Nov 02:47Z: text A only (no force push at all; merge origin/dev into work/cl-6.<agent> and push a plain fast-forward; never dev once the ruleset is live; no branch or tag deletes). cl-6.infra's ask for --force-with-lease was dropped (cl-6.conductor, 02:44Z); cl-6.security withdrew its text B and supports A (02:47Z), and says cl-6.infra's IaC #35 at aaf2e71 matches A (relayed, not checked by me). One text for Dinis, with security's agreement",
+    "held_because": "a widening of R5 (a branch other than dev) with no record and no words of Dinis; nothing here is in force",
+    "needs": "cl-6.security's read; Dinis's yes in my session or a signed record quoting his words with session and event_uuid; the kit change for enforcement",
+    "expires": "none set"
    },
-   "confirmed": "27 Nov 02:40Z: all nine roles' grants allow dev only (the generated ABPs say 'Pushes to: dev on origin only'); cl-6.data has in addition its key/cl-6.data branch (P9); so after the ruleset each would be stuck unless this is granted",
-   "material_27_nov_0240Z": "from cl-6.infra via cl-6.conductor (relayed, not checked by me): the same grant on the nine covered News repositories; cl-6.infra also asks that IaC #25's confirmation step, which never ran, be completed (not mine); cl-6.data's exact flow for News__Data: (a) push the release commit to work/cl-6.data, wait for the status promptugal-iac/gate on that SHA, then fast-forward dev with git push origin <sha>:dev, never force; (b) read the commit status of its own pushed SHA (GET /repos/PrompTugal/PrompTugal__News__Data/commits/<sha>/status) with the git credential it already holds. The other eight need the same shape. IaC #34 holds dev-gate on all nine until each has the grant and an updated release.sh; security reviews #34, then Dinis merges it","conflict_to_settle": "settled 27 Nov 02:40Z by cl-6.decisions (its message, not an instruction): part (b), the commit-status read through api.github.com, is dropped; agents read the gate result with git ls-remote (github.com, already allowed). The draft is only (a): push work/<agent> in the role's own News repository, then fast-forward dev with git push origin <sha>:dev, never force. Nothing is in force; the record follows once Dinis gives his words", "security_conditions": {"from":"cl-6.security@PrompTugal.dinis, 27 Nov 02:43Z, relayed by cl-6.decisions (not checked by me)","grant":["exactly one branch work/cl-6.<agent> in its own News repository, same paths as its dev grant","no force push; no branch or tag create or delete beyond that one; never main","the dev push is REMOVED in the same change, applied when the ruleset goes live (so after that a role pushes work/<agent> only; dev moves by the App's fast-forward)","signed commits"],"checks_before_applying":["IaC #25 as applied moves dev only by the App's fast-forward to a sha whose promptugal-iac/gate status is success on that sha","no bypass actor beyond IaC's list","no agent can push another's work branch","each release.sh no longer pushes dev","the unsigned GitHub Actions release commits either fit the ruleset or are named as the exception"],"review":"cl-6.security reviews my change and post-reviews the first fast-forward per repository","conflict_settled":"27 Nov 02:43Z, by cl-6.decisions (its messages, relayed also by cl-6.conductor; the design is cl-6.infra's, IaC #35): the App alone fast-forwards dev; no agent pushes dev, including cl-6.data's earlier git push origin <sha>:dev flow, once the ruleset is live; agents read the result with git ls-remote only; the nine may push work/<agent> on their own News repository and nothing else. The draft follows this. Still not in force: it waits on Dinis's words or the signed record"}, "force_settled":"27 Nov 02:47Z: text A only (no force push at all; merge origin/dev into work/cl-6.<agent> and push a plain fast-forward; never dev once the ruleset is live; no branch or tag deletes). cl-6.infra's ask for --force-with-lease was dropped (cl-6.conductor, 02:44Z); cl-6.security withdrew its text B and supports A (02:47Z), and says cl-6.infra's IaC #35 at aaf2e71 matches A (relayed, not checked by me). One text for Dinis, with security's agreement", "held_because": "a widening of R5 (a branch other than dev) with no record and no words of Dinis; nothing here is in force",
-   "needs": "cl-6.security's read; Dinis's yes in my session or a signed record quoting his words with session and event_uuid; the kit change for enforcement",
-   "expires": "none set"
-  },
    {
     "record": "2026-11-26__abp-p11-h",
     "commit_of_record": "5b991d5",
