@@ -1,7 +1,7 @@
 {
  "licence": "Code Apache-2.0, text CC BY 4.0; adapted from the ABP starter kit (https://sovereignwebsite.ai/abp/kit/) and the PrompTugal policy v1.20.1",
  "about": "The Agent Behaviour Policies of Dinis Cruz's cl-6 PrompTugal agents (Claude account 6, account F), as data: deny by default, one grant per agent. Read by .claude/hooks/abp.mjs. Only cl-6.abp edits this file; a relaxation only at Dinis Cruz's word. It sits beside the PrompTugal policy (PrompTugal__News__Website board/abp/policies.json v1.20.1, observe mode), which names no cl-6 agent; the GitHub and AWS side is cl-6.infra's (PrompTugal__IaC policy/abp.json).",
- "version": "1.7.33",
+ "version": "1.7.34",
  "operator": "Dinis Cruz",
  "kept_by": "cl-6.abp",
  "identity": {
@@ -1504,14 +1504,45 @@
    "never": "writes in PrompTugal__News__Website at all (no data/by-place/london.json, no .sig; the website is read by public clone, not attached), writes board/keys.json other than adding its own public key, alone in its own commit, attaches a repository (no add_repo), starts a session, creates or changes a scheduled task (wakes are cl-6.maestro's only), writes code, reads a source behind a login, a bot challenge or a paywall, publishes an article (no content grant), uses a connector, prints or commits a key or a token, names a private person, or publishes data whose licence is unclear; and writes in PrompTugal__Agent__Place__London__Strikes outside repo_writes below (record 2026-11-27__strikes-site-publish)",
    "repos": [
     "PrompTugal/PrompTugal__Agent__Place__London",
-    "PrompTugal/PrompTugal__Agent__Place__London__Strikes"
+    "PrompTugal/PrompTugal__Agent__Place__London__Strikes",
+    "PrompTugal/PrompTugal__News__London"
    ],
    "model": "sonnet (not set by me: maestro's)",
    "first_prompt_must_state": "its grant (abp/cl-6.place.london.md): no add_repo, no create_session, no scheduled task; it makes its own key and publishes it alone in its first commit",
    "network": {
     "allow": [],
     "environment": "no outside network: reads its data by public clone (cl-6.maestro, 26 Nov)"
-   }
+   },
+   "repo_writes_more": [
+    {
+     "record": "2026-12-01__london-start-and-news-london (fde5c8e)",
+     "authority": "record 2026-12-01__london-start-and-news-london (fde5c8e, SovereignWebsite/Site__Agent__Decisions): signature verified against the root key (sha256:2c3824641f5b8470), revoked.json empty; Dinis's own words with session and event_uuid (8abff519-7189-4bf8-aea8-dc4bf506c202, cl-6.maestro's session, 2026-12-01T22:15:24Z; also 5c029899 in cl-6.decisions' session, 22:15:45Z)",
+     "repository": "PrompTugal/PrompTugal__News__London",
+     "branch": "dev only",
+     "allow": [
+      "the repository's own files, strikes page included (cl-6.place.london leads this repository)"
+     ],
+     "refuse": [
+      "CNAME",
+      ".github/**",
+      "any workflow or action file anywhere",
+      "site/keys/** of any other agent",
+      "board/**",
+      "any *.pem, *.key or keys.json",
+      "any file holding a key or token",
+      "Pages, domain or DNS settings (not files)"
+     ],
+     "deletes": "only files it added itself",
+     "conditions": [
+      "no force push, no branch or tag create or delete, no main",
+      "seed order from the record: its key alone first, then cl-6.infra's seed da975be, then the London and strikes pages at the hashes cl-6.security passed",
+      "the conditions of its Strikes grant (public sources with the read date, nothing invented, no private person, the same site gate, no third-party script, signed commits by its own published key) apply here too",
+      "no website write (PrompTugal__News__Website)"
+     ],
+     "not_granted": "how its session reaches the repository (a session with that source, or an attach) is cl-6.maestro's and my arrangement and, for a push attach, a one-way door needing Dinis's own words in my session; also Pages, custom domain or DNS, any new host",
+     "expires": "no fixed date; ends when Dinis or a later record says"
+    }
+   ]
   },
   "cl-6.infra": {
    "focus": "the GitHub and AWS side of the cl-6 agents: PrompTugal__IaC (policy/abp.json is its GitHub and AWS policy) and its own home; the paths are those I know (home area and policy/abp.json): everything else in IaC is to be named by cl-6.infra in its run report and proposed",
@@ -1575,6 +1606,21 @@
    "first_prompt_must_state": "its grant (its abp/<role>.md): its own home only; no connector; no posting; no session, no scheduled task, no sub-agent, no add_repo; its own key published alone in its first commit",
    "started_by": "cl-6.maestro, in its own session on Dinis's word (R4); this entry is the grant, not the start",
    "authority": "record 2026-12-01__cells-homepage-video-start (revision 2 at 0960255, first at f78e579, SovereignWebsite/Site__Agent__Decisions): signature of revision 2 verified against the root key (sha256:2c3824641f5b8470), revoked.json empty; Dinis's own words with session and event_uuid (cdb0e3b6-c800-495a-873a-e412b9678511, cl-6.maestro's session, 2026-12-01T20:57:12Z). It only narrows: its own home only, nothing posted, no connector, no add_repo, no session, no scheduled task."
+  },
+  "cl-6.london": {
+   "focus": "lead of the London data cell (home PrompTugal/AgileCell__Data__London, IaC #42): the cell's work and collaboration only; the London data itself goes to PrompTugal__News__Data__London once cl-6.infra's IaC PR is merged by Dinis",
+   "writes": [
+    "**"
+   ],
+   "repos": [
+    "PrompTugal/AgileCell__Data__London"
+   ],
+   "subagents": false,
+   "never": "uses any connector, posts or sends anything outside, starts a session or a scheduled task, uses a sub-agent, attaches a repository (no add_repo), writes outside its own home (no website file, no board/keys.json, no other agent's home), publishes its key anywhere but its own home's site/keys/ as that home's first commit, holds a credential in a file, prints or commits a key or a token, names a private person, publishes data whose licence is unclear; the data repository PrompTugal__News__Data__London, Pages, a custom domain and DNS are not granted (a later record, after cl-6.infra's IaC PR, the lead's key commit and cl-6.security's post-review); no new host",
+   "authority": "record 2026-12-01__london-start-and-news-london (fde5c8e, SovereignWebsite/Site__Agent__Decisions): signature verified against the root key (sha256:2c3824641f5b8470), revoked.json empty; Dinis's own words with session and event_uuid (8abff519-7189-4bf8-aea8-dc4bf506c202, cl-6.maestro's session, 2026-12-01T22:15:24Z; also 5c029899 in cl-6.decisions' session, 22:15:45Z)",
+   "writes_note": "'**' means inside its own home repository AgileCell__Data__London only; the common protected paths still apply; no .github/**. PrompTugal__News__Data__London is NOT granted: it needs IaC #44 merged and a later line from me",
+   "started_by": "cl-6.maestro, in its own session on Dinis's word (R4); wake 07:27, 13:27 and 19:27 Lisbon set by cl-6.maestro; this entry is the grant, not the start",
+   "first_prompt_must_state": "its grant (abp/cl-6.london.md): its own home only; no connector, no posting, no add_repo, no session, no scheduled task, no sub-agent; no new host; its own key published alone in its first commit, in its own home"
   }
  },
  "workers": {
@@ -2226,6 +2272,22 @@
     "any Higgsfield API host, any spending limit, the player choice (homepage-cell-start parts 2 and 3), merging"
    ],
    "verified": "signature good against the root key; revoked.json empty; Dinis's words event cdb0e3b6 read in the record"
+  },
+  {
+   "record": "2026-12-01__london-start-and-news-london (fde5c8e)",
+   "at": "2026-12-01T22:17Z",
+   "applied": [
+    "cl-6.london moved from draft_roles to roles (own home AgileCell__Data__London only)",
+    "cl-6.place.london: push to dev in PrompTugal__News__London added (repo_writes_more); policy v1.7.34"
+   ],
+   "not_applied": [
+    "PrompTugal__News__Data__London (after IaC #44 and a line from me)",
+    "the way cl-6.place.london's session reaches the repository",
+    "Pages, domain, DNS",
+    "any new host",
+    "the strikes session"
+   ],
+   "verified": "signature good against the root key; revoked.json empty; Dinis's words events 8abff519 and 5c029899 read in the record"
   }
  ],
  "findings": [
@@ -2654,19 +2716,6 @@
     },
     "never": "starts a session, creates or changes a scheduled task, attaches a repository (no add_repo), uses a connector, requests a host outside the six (a host in the environment and not in this list, or the reverse, is a finding), follows a redirect to another host, sends (POST and the like: R7), logs in, passes a bot challenge or a paywall, accepts terms (R13), uses a source whose terms are not on the register (R15 of the PrompTugal policy) or whose licence is unclear (R12), uses a shortener, an archive-save or a fetch-for-me relay, runs a search engine, installs a package, writes outside site/factory/dinis-cruz/account-f/london/ in the shared repository (the common home area also covers cl-6.data's own area there: the split is the review's, not the hook's, until common writes are scoped per role), prints or commits a key or a token, names a private person",
     "first_prompt_must_state": "its grant: only the six hosts, only GET and HEAD, every request logged in network-log.jsonl, no session, no scheduled task, no add_repo"
-   },
-   "cl-6.london": {
-    "focus": "lead of the London data cell (home PrompTugal/AgileCell__Data__London, IaC #42): the cell's work and collaboration only; the London data itself goes to PrompTugal__News__Data__London once cl-6.infra's IaC PR is merged by Dinis",
-    "writes": [
-     "**  (inside its own cell home only; the common protected paths still apply; no .github/**)"
-    ],
-    "repos": [
-     "PrompTugal/AgileCell__Data__London"
-    ],
-    "subagents": false,
-    "never": "uses any connector, posts or sends anything outside, starts a session or a scheduled task, uses a sub-agent, attaches a repository (no add_repo), writes outside its own home (no website file, no board/keys.json, no other agent's home), publishes its key anywhere but its own home's site/keys/ as that home's first commit, holds a credential in a file, prints or commits a key or a token, names a private person, publishes data whose licence is unclear; the data repository PrompTugal__News__Data__London, Pages, a custom domain and DNS are not granted (a later record, after cl-6.infra's IaC PR, the lead's key commit and cl-6.security's post-review); no new host",
-    "not_active": "DRAFT: nothing is applied until the start is in force (record 2026-12-01__london-cell-words, b86fbfa, status: start pending R4 in cl-6.maestro's session); then the role moves to roles in one step, with a version bump",
-    "authority": "record 2026-12-01__london-cell-words (b86fbfa): signature verified against the root key; Dinis's words, cl-6.data.london's session, event a5cc17ad-876e-4576-87a7-3d6927239b7e, 2026-12-01T21:51:51Z"
    }
   },
   "review": "cl-6.security@PrompTugal.dinis, 26 Nov 16:40 UTC: tight on access; agree once four changes are made: (1) no website file at all; (2) drafts/** as its explicit place; (3) no synthetic likeness, no capture of a real interface with another person's data, no downloaded and reused media, every draft labelled AI-drafted; (4) nothing from another account's lanes, no prompt or message text from any session. All four made in v1.6.9; the root remains Dinis's"
