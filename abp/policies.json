@@ -1,7 +1,7 @@
 {
  "licence": "Code Apache-2.0, text CC BY 4.0; adapted from the ABP starter kit (https://sovereignwebsite.ai/abp/kit/) and the PrompTugal policy v1.20.1",
  "about": "The Agent Behaviour Policies of Dinis Cruz's cl-6 PrompTugal agents (Claude account 6, account F), as data: deny by default, one grant per agent. Read by .claude/hooks/abp.mjs. Only cl-6.abp edits this file; a relaxation only at Dinis Cruz's word. It sits beside the PrompTugal policy (PrompTugal__News__Website board/abp/policies.json v1.20.1, observe mode), which names no cl-6 agent; the GitHub and AWS side is cl-6.infra's (PrompTugal__IaC policy/abp.json).",
- "version": "1.7.30",
+ "version": "1.7.31",
  "operator": "Dinis Cruz",
  "kept_by": "cl-6.abp",
  "identity": {
@@ -1561,9 +1561,9 @@
   "cl-6.higgsfield": {
    "focus": "the video cell's Higgsfield desk: prepares Higgsfield clip prompts and plans in the video cell's home (its own area in that home, under its lead cl-6.video; no separate repository, as cl-6.maestro confirmed at 21:00:03Z)",
    "writes": [
-    "**"
+    "higgsfield/**"
    ],
-   "writes_note": "'**' means inside its own home repository only (the record: 'its own home only'); the common protected paths still apply; no .github/** (see never)",
+   "writes_note": "narrowed 1 Dec 2026 (cl-6.maestro's message, a tightening): higgsfield/** inside the video home, plus its own key file site/keys/cl-6.higgsfield.json and the common home area; cl-6.video stays lead for the rest of the repository",
    "subagents": false,
    "repos": [
     "PrompTugal/AgileCell__Video__PrompTugal-News"
