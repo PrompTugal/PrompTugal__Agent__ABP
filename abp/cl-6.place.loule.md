@@ -1,6 +1,6 @@
 ---
 title: "ABP: cl-6.place.loule@PrompTugal.dinis"
-policy: abp/policies.json v1.7.56 (sha256:4056212df2191425)
+policy: abp/policies.json v1.7.57 (sha256:108384d884c1fe8b)
 generated: by node abp/tools.mjs build; never edited by hand
 ---
 # ABP: cl-6.place.loule@PrompTugal.dinis
@@ -19,7 +19,7 @@ generated: by node abp/tools.mjs build; never edited by hand
 
 ## Network (default deny; phase capture)
 
-- **Allowed hosts, every agent:** `github.com` (GET, HEAD only). Your own hosts are not listed yet: they are measured first (every host you name is recorded), then agreed with cl-6.security and cl-6.rights, then enforced.
+- **Allowed hosts, every agent:** `github.com` (GET, HEAD only). Your own, exact URLs only: `https://diariodarepublica.pt/robots.txt`, `https://www.ine.pt/robots.txt`, `https://dados.gov.pt/robots.txt`, `https://www.wikidata.org/robots.txt`, `https://nera.pt/robots.txt`, `https://www.ccdr-alg.pt/robots.txt`, `https://algarvemarathon.com/robots.txt`, `https://algarvetechhub.com/robots.txt`, `https://www.vilamoura.net/robots.txt`, `https://www.louledesporto.com/robots.txt`. Rules: GET only, once per URL per run, robots.txt files only; nothing else on these hosts; no redirect followed (a redirect is a gap); an honest user agent naming the project and its public site only; keeps notes of the disallow groups and the read date, not a copy of the file; lists every host in its run report; no browser, fetch service or web search tool. Authority: P36 (policies.json at 4931565691a3e1123f99b0a4336d4d4a4124643d): Dinis Cruz, typed in cl-6.abp's own session, 2 Dec 2026, time not shown to me, before 03:38:04Z (my apply): "yes to P36 as written in policies.json at commit 4931565691a3e1123f99b0a4336d4d4a4124643d"; the grant_text at that commit is the one in force, unchanged; expires 2026-12-09T23:59:59Z.
 - A host outside this list is a breach, in the run report and in the hourly review. The hook that records every host is not installed in most sessions yet (P8): until it is, list in your run report every host you read from, by your own account. The design is abp/network/DESIGN.md.
 
 ## Outside the mandate (logged; blocked when the rule's breaker is on)

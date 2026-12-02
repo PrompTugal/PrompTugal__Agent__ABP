@@ -1,7 +1,7 @@
 {
  "licence": "Code Apache-2.0, text CC BY 4.0; adapted from the ABP starter kit (https://sovereignwebsite.ai/abp/kit/) and the PrompTugal policy v1.20.1",
  "about": "The Agent Behaviour Policies of Dinis Cruz's cl-6 PrompTugal agents (Claude account 6, account F), as data: deny by default, one grant per agent. Read by .claude/hooks/abp.mjs. Only cl-6.abp edits this file; a relaxation only at Dinis Cruz's word. It sits beside the PrompTugal policy (PrompTugal__News__Website board/abp/policies.json v1.20.1, observe mode), which names no cl-6 agent; the GitHub and AWS side is cl-6.infra's (PrompTugal__IaC policy/abp.json).",
- "version": "1.7.56",
+ "version": "1.7.57",
  "operator": "Dinis Cruz",
  "kept_by": "cl-6.abp",
  "identity": {
@@ -1902,8 +1902,28 @@
    "started_by": "cl-6.maestro, in its own session on Dinis's word (R4), wake included in his words; this entry is the grant, not the start",
    "authority": "record 2026-12-01__places-loule-faro-lisboa-start (revision 3, c1d0fb2 first, SovereignWebsite/Site__Agent__Decisions): signature verified against the root key (sha256:2c3824641f5b8470), revoked.json empty; Dinis's own words with session and event_uuid (537b893f-74f6-4cbb-b6c1-7dfa77f18171, cl-6.maestro's session, 2026-12-01T22:22:11Z; 'starts on a schedule' covers the wakes, set by cl-6.maestro). The record only narrows.",
    "network": {
-    "allow": [],
-    "environment": "no outside network: reads its data by public clone (as cl-6.place.london)"
+    "allow": [
+     "https://diariodarepublica.pt/robots.txt",
+     "https://www.ine.pt/robots.txt",
+     "https://dados.gov.pt/robots.txt",
+     "https://www.wikidata.org/robots.txt",
+     "https://nera.pt/robots.txt",
+     "https://www.ccdr-alg.pt/robots.txt",
+     "https://algarvemarathon.com/robots.txt",
+     "https://algarvetechhub.com/robots.txt",
+     "https://www.vilamoura.net/robots.txt",
+     "https://www.louledesporto.com/robots.txt"
+    ],
+    "environment": "no outside network: reads its data by public clone (as cl-6.place.london)",
+    "rules": [
+     "GET only, once per URL per run, robots.txt files only; nothing else on these hosts",
+     "no redirect followed (a redirect is a gap)",
+     "an honest user agent naming the project and its public site only",
+     "keeps notes of the disallow groups and the read date, not a copy of the file",
+     "lists every host in its run report",
+     "no browser, fetch service or web search tool"
+    ],
+    "authority": "P36 (policies.json at 4931565691a3e1123f99b0a4336d4d4a4124643d): Dinis Cruz, typed in cl-6.abp's own session, 2 Dec 2026, time not shown to me, before 03:38:04Z (my apply): \"yes to P36 as written in policies.json at commit 4931565691a3e1123f99b0a4336d4d4a4124643d\"; the grant_text at that commit is the one in force, unchanged; expires 2026-12-09T23:59:59Z"
    }
   },
   "cl-6.place.faro": {
@@ -1942,8 +1962,21 @@
    "started_by": "cl-6.maestro, in its own session on Dinis's word (R4), wake included in his words; this entry is the grant, not the start",
    "authority": "record 2026-12-01__places-loule-faro-lisboa-start (revision 3, c1d0fb2 first, SovereignWebsite/Site__Agent__Decisions): signature verified against the root key (sha256:2c3824641f5b8470), revoked.json empty; Dinis's own words with session and event_uuid (537b893f-74f6-4cbb-b6c1-7dfa77f18171, cl-6.maestro's session, 2026-12-01T22:22:11Z; 'starts on a schedule' covers the wakes, set by cl-6.maestro). The record only narrows.",
    "network": {
-    "allow": [],
-    "environment": "no outside network: reads its data by public clone (as cl-6.place.london)"
+    "allow": [
+     "https://www.ulisboa.pt/robots.txt",
+     "https://www.ccdr-lvt.pt/robots.txt",
+     "https://unicornfactorylisboa.com/robots.txt"
+    ],
+    "environment": "no outside network: reads its data by public clone (as cl-6.place.london)",
+    "rules": [
+     "GET only, once per URL per run, robots.txt files only; nothing else on these hosts",
+     "no redirect followed (a redirect is a gap)",
+     "an honest user agent naming the project and its public site only",
+     "keeps notes of the disallow groups and the read date, not a copy of the file",
+     "lists every host in its run report",
+     "no browser, fetch service or web search tool"
+    ],
+    "authority": "P36 (policies.json at 4931565691a3e1123f99b0a4336d4d4a4124643d): Dinis Cruz, typed in cl-6.abp's own session, 2 Dec 2026, time not shown to me, before 03:38:04Z (my apply): \"yes to P36 as written in policies.json at commit 4931565691a3e1123f99b0a4336d4d4a4124643d\"; the grant_text at that commit is the one in force, unchanged; expires 2026-12-09T23:59:59Z"
    }
   },
   "cl-6.search": {
@@ -2619,7 +2652,7 @@
      "expires 2026-12-09T23:59:59Z"
     ],
     "needs": "cl-6.security's read; cl-6.rights' view; Dinis's own words by reference to this grant_text at a commit (via cl-6.decisions) or in my session; nothing applied",
-    "status": "proposed, nothing applied"
+    "status": "applied (Dinis's own words in cl-6.abp's session, 2 Dec 2026), policy v1.7.57; cl-6.security's read and cl-6.rights' view were requested before; step two is a later proposal"
    }
   ]
  },
@@ -2927,6 +2960,18 @@
     "any new host or connector"
    ],
    "verified": "signature good (new key, confirmed by Dinis); revoked.json empty; Dinis's words 076afc36 read in the record"
+  },
+  {
+   "record": "P36 (by reference, 4931565)",
+   "at": "2026-12-02T03:38Z",
+   "applied": [
+    "network.allow: 3 robots.txt URLs for cl-6.place.lisboa, 10 for cl-6.place.loule, GET once each, until 2026-12-09T23:59:59Z; policy v1.7.57"
+   ],
+   "not_applied": [
+    "feeds, sitemaps, listings, APIs (step two, later proposals)",
+    "tecnico.ulisboa.pt (class C)"
+   ],
+   "verified": "Dinis's line quotes the commit hash; grant_text at 4931565 equals the policy's (compared by code); the phase is capture"
   }
  ],
  "findings": [
