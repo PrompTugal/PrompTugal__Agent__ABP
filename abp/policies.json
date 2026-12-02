@@ -1,7 +1,7 @@
 {
  "licence": "Code Apache-2.0, text CC BY 4.0; adapted from the ABP starter kit (https://sovereignwebsite.ai/abp/kit/) and the PrompTugal policy v1.20.1",
  "about": "The Agent Behaviour Policies of Dinis Cruz's cl-6 PrompTugal agents (Claude account 6, account F), as data: deny by default, one grant per agent. Read by .claude/hooks/abp.mjs. Only cl-6.abp edits this file; a relaxation only at Dinis Cruz's word. It sits beside the PrompTugal policy (PrompTugal__News__Website board/abp/policies.json v1.20.1, observe mode), which names no cl-6 agent; the GitHub and AWS side is cl-6.infra's (PrompTugal__IaC policy/abp.json).",
- "version": "1.7.50",
+ "version": "1.7.51",
  "operator": "Dinis Cruz",
  "kept_by": "cl-6.abp",
  "identity": {
@@ -3284,6 +3284,81 @@
     },
     "never": "starts a session, creates or changes a scheduled task, attaches a repository (no add_repo), uses a connector, requests a host outside the six (a host in the environment and not in this list, or the reverse, is a finding), follows a redirect to another host, sends (POST and the like: R7), logs in, passes a bot challenge or a paywall, accepts terms (R13), uses a source whose terms are not on the register (R15 of the PrompTugal policy) or whose licence is unclear (R12), uses a shortener, an archive-save or a fetch-for-me relay, runs a search engine, installs a package, writes outside site/factory/dinis-cruz/account-f/london/ in the shared repository (the common home area also covers cl-6.data's own area there: the split is the review's, not the hook's, until common writes are scoped per role), prints or commits a key or a token, names a private person",
     "first_prompt_must_state": "its grant: only the six hosts, only GET and HEAD, every request logged in network-log.jsonl, no session, no scheduled task, no add_repo"
+   },
+   "cl-6.place.braga": {
+    "focus": "the Braga town agent of the sourced-local-news mode: one explorer run into weeks/2026-W49/ in its own home, per the Editor's lets/SCHEMA.md (PrompTugal__Agent__Editor a5bc921), then it reports and is archived; no standing wake; Sonnet. Its reads of outside hosts are only those P32 grants for Braga once P32 is in force; until then it reads github.com only and works from what is in its home and the Editor's public files.",
+    "writes": [
+     "**"
+    ],
+    "writes_note": "'**' means inside its own home PrompTugal/PrompTugal__Agent__Place__Braga only (the repository exists; it is also named in P23 for cl-6.places, which stops running it); the common protected paths still apply; no .github/**",
+    "subagents": false,
+    "repos": [
+     "PrompTugal/PrompTugal__Agent__Place__Braga"
+    ],
+    "never": "uses any connector, posts or sends anything outside, attaches a repository (no add_repo), starts a session or a scheduled task (starts and wakes are cl-6.maestro's only), uses a sub-agent, writes outside its own home, writes any website file or board/keys.json (its key goes in its own home, site/keys/<role>.json, alone in its first commit), writes any workflow or .github file, holds a key or token anywhere, reads a host beyond github.com except under P32 once it is in force (exact URLs only), reads a source behind a login, a bot challenge or a paywall, works round a refusal (403, challenge, reset, robots), obeys robots.txt groups for * and for every AI crawler group that names Claude, keeps page text (pointers, facts, link and date only), names a private person, publishes data whose licence is unclear; no browser, no fetch service, no web search tool; no new host",
+    "model": "sonnet",
+    "not_active": "DRAFT: nothing applies until a signed cl-6.decisions start record quotes Dinis's own words (session and event_uuid) naming this agent, its home and its one run; then the role moves to roles in one step. cl-6.maestro's names and terms are relayed, not read from a record",
+    "first_prompt_must_state": "its grant (abp/cl-6.place.braga.md): its own home only; one explorer run, then report; no connector, no posting, no add_repo, no session, no scheduled task, no sub-agent, no website write; hosts only as P32 grants once in force; obey robots groups naming Claude; a refusal is a gap; keep pointers, facts, link and date only; its own key alone first in its own home with a local signer"
+   },
+   "cl-6.place.porto": {
+    "focus": "the Porto town agent of the sourced-local-news mode: one explorer run into weeks/2026-W49/ in its own home, per the Editor's lets/SCHEMA.md (PrompTugal__Agent__Editor a5bc921), then it reports and is archived; no standing wake; Sonnet. Its reads of outside hosts are only those P32 grants for Porto once P32 is in force; until then it reads github.com only and works from what is in its home and the Editor's public files.",
+    "writes": [
+     "**"
+    ],
+    "writes_note": "'**' means inside its own home PrompTugal/PrompTugal__Agent__Place__Porto only (the repository exists; it is also named in P23 for cl-6.places, which stops running it); the common protected paths still apply; no .github/**",
+    "subagents": false,
+    "repos": [
+     "PrompTugal/PrompTugal__Agent__Place__Porto"
+    ],
+    "never": "uses any connector, posts or sends anything outside, attaches a repository (no add_repo), starts a session or a scheduled task (starts and wakes are cl-6.maestro's only), uses a sub-agent, writes outside its own home, writes any website file or board/keys.json (its key goes in its own home, site/keys/<role>.json, alone in its first commit), writes any workflow or .github file, holds a key or token anywhere, reads a host beyond github.com except under P32 once it is in force (exact URLs only), reads a source behind a login, a bot challenge or a paywall, works round a refusal (403, challenge, reset, robots), obeys robots.txt groups for * and for every AI crawler group that names Claude, keeps page text (pointers, facts, link and date only), names a private person, publishes data whose licence is unclear; no browser, no fetch service, no web search tool; no new host",
+    "model": "sonnet",
+    "not_active": "DRAFT: nothing applies until a signed cl-6.decisions start record quotes Dinis's own words (session and event_uuid) naming this agent, its home and its one run; then the role moves to roles in one step. cl-6.maestro's names and terms are relayed, not read from a record",
+    "first_prompt_must_state": "its grant (abp/cl-6.place.porto.md): its own home only; one explorer run, then report; no connector, no posting, no add_repo, no session, no scheduled task, no sub-agent, no website write; hosts only as P32 grants once in force; obey robots groups naming Claude; a refusal is a gap; keep pointers, facts, link and date only; its own key alone first in its own home with a local signer"
+   },
+   "cl-6.place.coimbra": {
+    "focus": "the Coimbra town agent of the sourced-local-news mode: one explorer run into weeks/2026-W49/ in its own home, per the Editor's lets/SCHEMA.md (PrompTugal__Agent__Editor a5bc921), then it reports and is archived; no standing wake; Sonnet. Its reads of outside hosts are only those P32 grants for Coimbra once P32 is in force; until then it reads github.com only and works from what is in its home and the Editor's public files.",
+    "writes": [
+     "**"
+    ],
+    "writes_note": "'**' means inside its own home PrompTugal/PrompTugal__Agent__Place__Coimbra only (the repository exists; it is also named in P23 for cl-6.places, which stops running it); the common protected paths still apply; no .github/**",
+    "subagents": false,
+    "repos": [
+     "PrompTugal/PrompTugal__Agent__Place__Coimbra"
+    ],
+    "never": "uses any connector, posts or sends anything outside, attaches a repository (no add_repo), starts a session or a scheduled task (starts and wakes are cl-6.maestro's only), uses a sub-agent, writes outside its own home, writes any website file or board/keys.json (its key goes in its own home, site/keys/<role>.json, alone in its first commit), writes any workflow or .github file, holds a key or token anywhere, reads a host beyond github.com except under P32 once it is in force (exact URLs only), reads a source behind a login, a bot challenge or a paywall, works round a refusal (403, challenge, reset, robots), obeys robots.txt groups for * and for every AI crawler group that names Claude, keeps page text (pointers, facts, link and date only), names a private person, publishes data whose licence is unclear; no browser, no fetch service, no web search tool; no new host",
+    "model": "sonnet",
+    "not_active": "DRAFT: nothing applies until a signed cl-6.decisions start record quotes Dinis's own words (session and event_uuid) naming this agent, its home and its one run; then the role moves to roles in one step. cl-6.maestro's names and terms are relayed, not read from a record",
+    "first_prompt_must_state": "its grant (abp/cl-6.place.coimbra.md): its own home only; one explorer run, then report; no connector, no posting, no add_repo, no session, no scheduled task, no sub-agent, no website write; hosts only as P32 grants once in force; obey robots groups naming Claude; a refusal is a gap; keep pointers, facts, link and date only; its own key alone first in its own home with a local signer"
+   },
+   "cl-6.place.evora": {
+    "focus": "the Evora town agent of the sourced-local-news mode: one explorer run into weeks/2026-W49/ in its own home, per the Editor's lets/SCHEMA.md (PrompTugal__Agent__Editor a5bc921), then it reports and is archived; no standing wake; Sonnet. Its reads of outside hosts are only those P32 grants for Evora once P32 is in force; until then it reads github.com only and works from what is in its home and the Editor's public files.",
+    "writes": [
+     "**"
+    ],
+    "writes_note": "'**' means inside its own home PrompTugal/PrompTugal__Agent__Place__Evora only (the repository exists; it is also named in P23 for cl-6.places, which stops running it); the common protected paths still apply; no .github/**",
+    "subagents": false,
+    "repos": [
+     "PrompTugal/PrompTugal__Agent__Place__Evora"
+    ],
+    "never": "uses any connector, posts or sends anything outside, attaches a repository (no add_repo), starts a session or a scheduled task (starts and wakes are cl-6.maestro's only), uses a sub-agent, writes outside its own home, writes any website file or board/keys.json (its key goes in its own home, site/keys/<role>.json, alone in its first commit), writes any workflow or .github file, holds a key or token anywhere, reads a host beyond github.com except under P32 once it is in force (exact URLs only), reads a source behind a login, a bot challenge or a paywall, works round a refusal (403, challenge, reset, robots), obeys robots.txt groups for * and for every AI crawler group that names Claude, keeps page text (pointers, facts, link and date only), names a private person, publishes data whose licence is unclear; no browser, no fetch service, no web search tool; no new host",
+    "model": "sonnet",
+    "not_active": "DRAFT: nothing applies until a signed cl-6.decisions start record quotes Dinis's own words (session and event_uuid) naming this agent, its home and its one run; then the role moves to roles in one step. cl-6.maestro's names and terms are relayed, not read from a record",
+    "first_prompt_must_state": "its grant (abp/cl-6.place.evora.md): its own home only; one explorer run, then report; no connector, no posting, no add_repo, no session, no scheduled task, no sub-agent, no website write; hosts only as P32 grants once in force; obey robots groups naming Claude; a refusal is a gap; keep pointers, facts, link and date only; its own key alone first in its own home with a local signer"
+   },
+   "cl-6.place.aveiro": {
+    "focus": "the Aveiro town agent of the sourced-local-news mode: one explorer run into weeks/2026-W49/ in its own home, per the Editor's lets/SCHEMA.md (PrompTugal__Agent__Editor a5bc921), then it reports and is archived; no standing wake; Sonnet. Its reads of outside hosts are only those P32 grants for Aveiro once P32 is in force; until then it reads github.com only and works from what is in its home and the Editor's public files. No host in its list is ruled READ OK: its run is Wikidata (once P32 is in force) plus the record of what refused.",
+    "writes": [
+     "**"
+    ],
+    "writes_note": "'**' means inside its own home PrompTugal/PrompTugal__Agent__Place__Aveiro only (the repository exists; it is also named in P23 for cl-6.places, which stops running it); the common protected paths still apply; no .github/**",
+    "subagents": false,
+    "repos": [
+     "PrompTugal/PrompTugal__Agent__Place__Aveiro"
+    ],
+    "never": "uses any connector, posts or sends anything outside, attaches a repository (no add_repo), starts a session or a scheduled task (starts and wakes are cl-6.maestro's only), uses a sub-agent, writes outside its own home, writes any website file or board/keys.json (its key goes in its own home, site/keys/<role>.json, alone in its first commit), writes any workflow or .github file, holds a key or token anywhere, reads a host beyond github.com except under P32 once it is in force (exact URLs only), reads a source behind a login, a bot challenge or a paywall, works round a refusal (403, challenge, reset, robots), obeys robots.txt groups for * and for every AI crawler group that names Claude, keeps page text (pointers, facts, link and date only), names a private person, publishes data whose licence is unclear; no browser, no fetch service, no web search tool; no new host",
+    "model": "sonnet",
+    "not_active": "DRAFT: nothing applies until a signed cl-6.decisions start record quotes Dinis's own words (session and event_uuid) naming this agent, its home and its one run; then the role moves to roles in one step. cl-6.maestro's names and terms are relayed, not read from a record",
+    "first_prompt_must_state": "its grant (abp/cl-6.place.aveiro.md): its own home only; one explorer run, then report; no connector, no posting, no add_repo, no session, no scheduled task, no sub-agent, no website write; hosts only as P32 grants once in force; obey robots groups naming Claude; a refusal is a gap; keep pointers, facts, link and date only; its own key alone first in its own home with a local signer"
    }
   },
   "review": "cl-6.security@PrompTugal.dinis, 26 Nov 16:40 UTC: tight on access; agree once four changes are made: (1) no website file at all; (2) drafts/** as its explicit place; (3) no synthetic likeness, no capture of a real interface with another person's data, no downloaded and reused media, every draft labelled AI-drafted; (4) nothing from another account's lanes, no prompt or message text from any session. All four made in v1.6.9; the root remains Dinis's"
