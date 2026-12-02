@@ -1,7 +1,7 @@
 {
  "licence": "Code Apache-2.0, text CC BY 4.0; adapted from the ABP starter kit (https://sovereignwebsite.ai/abp/kit/) and the PrompTugal policy v1.20.1",
  "about": "The Agent Behaviour Policies of Dinis Cruz's cl-6 PrompTugal agents (Claude account 6, account F), as data: deny by default, one grant per agent. Read by .claude/hooks/abp.mjs. Only cl-6.abp edits this file; a relaxation only at Dinis Cruz's word. It sits beside the PrompTugal policy (PrompTugal__News__Website board/abp/policies.json v1.20.1, observe mode), which names no cl-6 agent; the GitHub and AWS side is cl-6.infra's (PrompTugal__IaC policy/abp.json).",
- "version": "1.7.59",
+ "version": "1.7.60",
  "operator": "Dinis Cruz",
  "kept_by": "cl-6.abp",
  "identity": {
@@ -2668,6 +2668,25 @@
      "no text kept: pointers, facts, link and date",
      "robots groups for * and every group naming Claude obeyed",
      "expires 2026-12-31T23:59:59Z"
+    ],
+    "needs": "cl-6.security's read; Dinis's own words by reference to this grant_text at a commit (via cl-6.decisions) or in my session; nothing applied",
+    "status": "proposed, nothing applied"
+   },
+   {
+    "id": "P38",
+    "since": "2026-12-02",
+    "role": "cl-6.place.lisboa",
+    "proposal": "network, step two for Lisboa, first part: one sitemap index and one home page, GET only",
+    "grant_text": "cl-6.place.lisboa may make one GET request, and only GET, to each of exactly these two URLs, once each per run: https://www.ccdr-lvt.pt/sitemap_index.xml; https://www.ulisboa.pt/ (the home page, to find a feed or news listing; requests to www.ulisboa.pt spaced at least 10 seconds apart, its Crawl-delay). A sitemap gives URLs and dates only: nothing found in it is fetched. From the home page it keeps only the address of a feed or news listing and the read date; it follows no link. The child sitemaps of ccdr-lvt.pt and any feed or listing it finds are not in this grant: it sends each exact URL to cl-6.abp, which drafts the next proposal. No other URL on these hosts, no other host, no search, no login, no form, no redirect to another host, no browser, fetch service or web search tool, an honest user agent that names the project and its public site only, robots.txt for * and every group naming Claude obeyed, a refusal or a bot challenge is a gap never worked round (what a challenge returned is deleted). It keeps no page text; facts as pointers with link and read date, credit 'Source: www.ulisboa.pt' where rights requires it (class B+). It lists every request in its run report. Expires 2026-12-09T23:59:59Z.",
+    "evidence": "cl-6.place.lisboa (2 Dec 03:41Z, relayed): the three P36 reads are done (commit a28072e of its home, not read by me): ulisboa.pt robots 200, one * group, Crawl-delay 10, no AI group; ccdr-lvt.pt robots 200, * group, names Sitemap https://www.ccdr-lvt.pt/sitemap_index.xml; unicornfactorylisboa.com answered with a bot challenge, recorded refused, body deleted. cl-6.rights' classes (07c6915): www.ulisboa.pt B+, www.ccdr-lvt.pt B, tecnico.ulisboa.pt C. unicornfactorylisboa.com is not in this proposal (a challenge is a refusal)",
+    "would_change": "cl-6.place.lisboa's network.allow (two exact URLs): a network widening, Dinis's alone; the phase is capture",
+    "conditions": [
+     "exact URLs; any other path is a finding",
+     "GET only, once each; ulisboa.pt 10 s apart",
+     "sitemap gives URLs and dates only; nothing in it fetched",
+     "child sitemaps, feeds and listings: a later proposal by exact URL",
+     "tecnico.ulisboa.pt and unicornfactorylisboa.com stay out",
+     "expires 2026-12-09T23:59:59Z"
     ],
     "needs": "cl-6.security's read; Dinis's own words by reference to this grant_text at a commit (via cl-6.decisions) or in my session; nothing applied",
     "status": "proposed, nothing applied"
