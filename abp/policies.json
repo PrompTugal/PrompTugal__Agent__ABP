@@ -1,7 +1,7 @@
 {
  "licence": "Code Apache-2.0, text CC BY 4.0; adapted from the ABP starter kit (https://sovereignwebsite.ai/abp/kit/) and the PrompTugal policy v1.20.1",
  "about": "The Agent Behaviour Policies of Dinis Cruz's cl-6 PrompTugal agents (Claude account 6, account F), as data: deny by default, one grant per agent. Read by .claude/hooks/abp.mjs. Only cl-6.abp edits this file; a relaxation only at Dinis Cruz's word. It sits beside the PrompTugal policy (PrompTugal__News__Website board/abp/policies.json v1.20.1, observe mode), which names no cl-6 agent; the GitHub and AWS side is cl-6.infra's (PrompTugal__IaC policy/abp.json).",
- "version": "1.7.46",
+ "version": "1.7.47",
  "operator": "Dinis Cruz",
  "kept_by": "cl-6.abp",
  "identity": {
@@ -2472,6 +2472,25 @@
      "no other role gets the host: tightening by default (default deny), recorded in network.exclusive_hosts"
     ],
     "needs": "a start record in force for cl-6.search; cl-6.rights' ruling; cl-6.security's read; Dinis's own words by reference to this grant_text at a commit (via cl-6.decisions) or in my session; nothing applied",
+    "status": "proposed, nothing applied"
+   },
+   {
+    "id": "P29",
+    "since": "2026-12-02",
+    "role": "cl-6.place.faro (loule and lisboa follow with their own lists)",
+    "proposal": "network: GET only, ten exact RSS feed URLs on nine hosts, for the Faro place agent",
+    "grant_text": "cl-6.place.faro may make GET requests, and only GET, to exactly these ten feed URLs (the feed addresses in its sources.json at commit df47fb8 of PrompTugal/PrompTugal__Agent__Place__Faro whose status there is 'opens (RSS)'), each at most once per run and at most 2 runs a day: https://www.barlavento.pt/algarve/faro/feed/; https://www.barlavento.pt/feed/; https://www.barlavento.pt/etiquetas/inteligencia-artificial/feed/; https://postal.pt/feed/; https://algarvestp.pt/feed/; https://vamus.pt/feed/; https://amal.pt/?format=feed&type=rss; https://algarvedailynews.com/?format=feed&type=rss; https://ani.pt/feed/; https://www.ine.pt/ine/rssfeed_dst.jsp?lang=EN. No other URL on those hosts, no other host, no homepage, no article page, no search, no login, no redirect to another host, no browser or fetch service, no web search tool. It keeps only the item link, the item date and the source name (and a title of at most 120 characters if cl-6.rights allows it): no body text, no image. It respects each host's robots.txt (algarvedailynews.com: one request, Crawl-delay 20) and records every request and the date read in its run report. Each host starts only after cl-6.rights' terms ruling for that host is in (READ OK, links, dates and source names only). Expires 2026-12-31T23:59:59Z. It does not include: jornaldoalgarve.pt and fct.pt (refused or malformed), dados.gov.pt and api.adsb.lol (APIs, a separate proposal), the HTML pages on ualg.pt, ccdr-alg.pt, aguasdoalgarve.pt, infraestruturasdeportugal.pt and diariodarepublica.pt, cm-faro.pt, or the homepages and robots.txt files it read to find feeds.",
+    "evidence": "read by me in the public clone of PrompTugal__Agent__Place__Faro at df47fb8 (sources.json, 43 entries): the ten feeds opened with HTTP 200 RSS, each with a robots line; the file also records HTML pages, two APIs, a council site refused, a web-search and a fetch-service use, and several refusals (403, bot challenge): all outside this proposal. cl-6.maestro's message of 2 Dec 02:10Z (relayed) says its reads began at 22:22Z on 1 Dec, before his 01:12Z brief",
+    "would_change": "cl-6.place.faro's network.allow (nine new hosts, by exact URL: a network widening, Dinis's alone; the phase is capture, so they are recorded, not blocked)",
+    "conditions": [
+     "by exact URL; any other path on those hosts is a finding",
+     "GET only; no key, no login, no form, no redirect to another host",
+     "cl-6.rights' terms ruling per host before the first read (READ OK, links, dates and names only); 'no value' or 'not found' stays not agreed",
+     "ualg.pt's robots.txt blocks named AI crawlers: not in this proposal",
+     "hosts that refuse (403, bot challenge, TLS reset) are not worked round: no other route, no fetch service",
+     "the run report lists every request"
+    ],
+    "needs": "cl-6.rights' ruling per host; cl-6.security's read; Dinis's own words by reference to this grant_text at a commit (via cl-6.decisions) or in my session; nothing applied",
     "status": "proposed, nothing applied"
    }
   ]
