@@ -1,7 +1,7 @@
 {
  "licence": "Code Apache-2.0, text CC BY 4.0; adapted from the ABP starter kit (https://sovereignwebsite.ai/abp/kit/) and the PrompTugal policy v1.20.1",
  "about": "The Agent Behaviour Policies of Dinis Cruz's cl-6 PrompTugal agents (Claude account 6, account F), as data: deny by default, one grant per agent. Read by .claude/hooks/abp.mjs. Only cl-6.abp edits this file; a relaxation only at Dinis Cruz's word. It sits beside the PrompTugal policy (PrompTugal__News__Website board/abp/policies.json v1.20.1, observe mode), which names no cl-6 agent; the GitHub and AWS side is cl-6.infra's (PrompTugal__IaC policy/abp.json).",
- "version": "1.7.52",
+ "version": "1.7.53",
  "operator": "Dinis Cruz",
  "kept_by": "cl-6.abp",
  "identity": {
@@ -2550,6 +2550,23 @@
     ],
     "needs": "cl-6.security's read; Dinis's own words by reference to this grant_text at a commit (via cl-6.decisions) or in my session; each town agent's start record and role; nothing applied",
     "status": "proposed, nothing applied; passed by cl-6.security with three conditions, now in the grant_text"
+   },
+   {
+    "id": "P33",
+    "since": "2026-12-02",
+    "role": "the town agents of Porto, Aveiro, Coimbra and Évora (addendum to P32)",
+    "proposal": "network, batch 2 of the sourced-local-news mode: exact feed and sitemap URLs on six more hosts (inesctec.pt, it.pt, ua.pt, ipn.pt, pact.pt), GET only",
+    "grant_text": "The town agent of each of these towns may make GET requests, and only GET, to exactly these URLs, taken from the town's sources.json at commit 8fa9577 of PrompTugal/PrompTugal__Agent__Editor, on hosts cl-6.rights ruled class B or B+ in register/lets-batch-2.md (commits b1ad44c and the correction 9bffe52 of PrompTugal/PrompTugal__Agent__Rights): Porto: https://inesctec.pt/sitemap.xml and https://inesctec.pt/communication/sitemap.xml | Aveiro: https://www.it.pt/sitemap.xml and http://www.ua.pt/sitemap.xml (as listed in its sources.json; http not upgraded) | Coimbra: https://www.ipn.pt/feed/, https://www.ipn.pt/noticias/feed/ and https://www.ipn.pt/sitemap_index.xml | Évora: https://pact.pt/feed/ and https://www.pact.pt/noticias/feed/. Every rule of P32 applies here unchanged: GET only, each URL at most once per run, a sitemap gives URLs and dates only and nothing found in it is fetched, no article or item page, no other URL on those hosts, no other host, no link followed, no search, no login, no form, no redirect to another host, no browser, fetch service or web search tool; the host's robots.txt groups for *, for its own agent name and for every AI crawler group naming Claude are obeyed (a refusal is a gap, never worked round); only titles and facts as pointers in its own words with link and read date, credit 'Source: pci.pt' where rights requires it (class B+); names that rights says to cut are cut; organisations only, never private people. Expires 2026-12-31T23:59:59Z.",
+    "evidence": "I read the Editor's public clone at 8fa9577 (sources.json) and cl-6.rights' register at b1ad44c with its correction 9bffe52 (lets-batch-2.md, 2 Dec 03:14:52Z): class B for startupbraga.com, inesctec.pt, fraunhofer.pt, ccdr-n.pt, ua.pt (robots checked again, no Claude group), it.pt, cm-aveiro.pt, ipn.pt, uevora.pt, pact.pt, portodigital.pt; class B+ for pci.pt; class C investbraga.com; class D (refused or unreachable, or robots naming Claude): inl.int, ualg.pt, lisboa.pt, up.pt, uc.pt, cm-coimbra.pt, ccdrc.pt, uminho.pt, ipp.pt, aveirotechcity.pt. Not in this proposal: the hosts whose sources.json has no feed and no sitemap (startupbraga.com, fraunhofer.pt, ccdr-n.pt, cm-aveiro.pt, pci.pt, uevora.pt): there is no exact URL to grant, and a page-level route would be a separate decision; portodigital.pt, whose only sitemap is http://portodigital.pt:8080/sitemap.xml (a non-standard port over plain http); the other nine inesctec.pt sitemaps and ipn.pt's comments feed",
+    "would_change": "each named town agent's network.allow (five hosts, exact URLs): a network widening, Dinis's alone; the phase is capture",
+    "conditions": [
+     "every condition of P32, including security's three (Wikidata and sitemap conditions apply as written there)",
+     "exact URLs only",
+     "only the classes rights ruled B or B+",
+     "expires 2026-12-31T23:59:59Z"
+    ],
+    "needs": "cl-6.security's read; Dinis's own words by reference to this grant_text at a commit (via cl-6.decisions) or in my session; the town agents' start records; nothing applied",
+    "status": "proposed, nothing applied; addendum to P32"
    }
   ]
  },
