@@ -1,7 +1,7 @@
 {
  "licence": "Code Apache-2.0, text CC BY 4.0; adapted from the ABP starter kit (https://sovereignwebsite.ai/abp/kit/) and the PrompTugal policy v1.20.1",
  "about": "The Agent Behaviour Policies of Dinis Cruz's cl-6 PrompTugal agents (Claude account 6, account F), as data: deny by default, one grant per agent. Read by .claude/hooks/abp.mjs. Only cl-6.abp edits this file; a relaxation only at Dinis Cruz's word. It sits beside the PrompTugal policy (PrompTugal__News__Website board/abp/policies.json v1.20.1, observe mode), which names no cl-6 agent; the GitHub and AWS side is cl-6.infra's (PrompTugal__IaC policy/abp.json).",
- "version": "1.7.69",
+ "version": "1.7.70",
  "operator": "Dinis Cruz",
  "kept_by": "cl-6.abp",
  "identity": {
@@ -2043,7 +2043,9 @@
     "allow": [
      "https://www.ulisboa.pt/robots.txt",
      "https://www.ccdr-lvt.pt/robots.txt",
-     "https://unicornfactorylisboa.com/robots.txt"
+     "https://unicornfactorylisboa.com/robots.txt",
+     "https://www.ccdr-lvt.pt/sitemap_index.xml",
+     "https://www.ulisboa.pt/"
     ],
     "environment": "no outside network: reads its data by public clone (as cl-6.place.london)",
     "rules": [
@@ -2052,9 +2054,10 @@
      "an honest user agent naming the project and its public site only",
      "keeps notes of the disallow groups and the read date, not a copy of the file",
      "lists every host in its run report",
-     "no browser, fetch service or web search tool"
+     "no browser, fetch service or web search tool",
+     "P38: a sitemap gives URLs and dates only, nothing found in it is fetched; from the ulisboa.pt home page it keeps only the address of a feed or news listing and the read date, follows no link; requests to www.ulisboa.pt at least 10 s apart; child sitemaps, feeds and listings are a later proposal by exact URL; unicornfactorylisboa.com (bot challenge) and tecnico.ulisboa.pt stay out; a challenge is a refusal and what it returned is deleted"
     ],
-    "authority": "P36 (policies.json at 4931565691a3e1123f99b0a4336d4d4a4124643d): Dinis Cruz, typed in cl-6.abp's own session, 2 Dec 2026, time not shown to me, before 03:38:04Z (my apply): \"yes to P36 as written in policies.json at commit 4931565691a3e1123f99b0a4336d4d4a4124643d\"; the grant_text at that commit is the one in force, unchanged; expires 2026-12-09T23:59:59Z"
+    "authority": "P36 (policies.json at 4931565691a3e1123f99b0a4336d4d4a4124643d): Dinis Cruz, typed in cl-6.abp's own session, 2 Dec 2026, time not shown to me, before 03:38:04Z (my apply): \"yes to P36 as written in policies.json at commit 4931565691a3e1123f99b0a4336d4d4a4124643d\"; the grant_text at that commit is the one in force, unchanged; expires 2026-12-09T23:59:59Z | P38 (policies.json at 5265b3a02f27b803c5dcf0bd60ccfc1e3725d610): Dinis Cruz, typed in cl-6.abp's own session, 2 Dec 2026, time not shown to me: \"yes to P38 as written in policies.json at commit 5265b3a02f27b803c5dcf0bd60ccfc1e3725d610\"; grant_text at that commit unchanged; expires 2026-12-09T23:59:59Z"
    }
   },
   "cl-6.search": {
@@ -2920,7 +2923,7 @@
      "expires 2026-12-09T23:59:59Z"
     ],
     "needs": "cl-6.security's read; Dinis's own words by reference to this grant_text at a commit (via cl-6.decisions) or in my session; nothing applied",
-    "status": "proposed, nothing applied"
+    "status": "applied (Dinis's own words in cl-6.abp's session, 2 Dec 2026), policy v1.7.70"
    },
    {
     "id": "P39",
@@ -3329,6 +3332,18 @@
     "the home (IaC) and the start"
    ],
    "verified": "Dinis's line quotes the commit hash; grant_text at 1460b53 equals the policy's (compared by code)"
+  },
+  {
+   "record": "P38 (by reference, 5265b3a)",
+   "at": "2026-12-02T12:58Z",
+   "applied": [
+    "network.allow on cl-6.place.lisboa: https://www.ccdr-lvt.pt/sitemap_index.xml and https://www.ulisboa.pt/, GET once each; policy v1.7.70"
+   ],
+   "not_applied": [
+    "child sitemaps, feeds, listings (later proposals)",
+    "unicornfactorylisboa.com, tecnico.ulisboa.pt"
+   ],
+   "verified": "Dinis's line quotes the commit hash; grant_text at 5265b3a equals the policy's (compared by code)"
   }
  ],
  "findings": [
