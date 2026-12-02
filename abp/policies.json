@@ -1,7 +1,7 @@
 {
  "licence": "Code Apache-2.0, text CC BY 4.0; adapted from the ABP starter kit (https://sovereignwebsite.ai/abp/kit/) and the PrompTugal policy v1.20.1",
  "about": "The Agent Behaviour Policies of Dinis Cruz's cl-6 PrompTugal agents (Claude account 6, account F), as data: deny by default, one grant per agent. Read by .claude/hooks/abp.mjs. Only cl-6.abp edits this file; a relaxation only at Dinis Cruz's word. It sits beside the PrompTugal policy (PrompTugal__News__Website board/abp/policies.json v1.20.1, observe mode), which names no cl-6 agent; the GitHub and AWS side is cl-6.infra's (PrompTugal__IaC policy/abp.json).",
- "version": "1.7.39",
+ "version": "1.7.40",
  "operator": "Dinis Cruz",
  "kept_by": "cl-6.abp",
  "identity": {
@@ -598,7 +598,42 @@
     "PrompTugal/PrompTugal__Agent__Correspondent",
     "PrompTugal/PrompTugal__News__Website"
    ],
-   "model": "sonnet"
+   "model": "sonnet",
+   "connectors": [
+    "claude-code-remote__add_repo"
+   ],
+   "add_repo_once": {
+    "authority": "P27 (policies.json at 5d37e726979d7e6a92c8534bde50caa81b1d2468): Dinis Cruz, typed in cl-6.abp's own session, 2 Dec 2026, about 00:05Z: \"yes to P27 as written in policies.json at commit 5d37e726979d7e6a92c8534bde50caa81b1d2468\"; the grant_text at that commit is the one in force, unchanged",
+    "when": "once, in its running successor session, only to publish its own key entry as P27 says,",
+    "repository": "PrompTugal/PrompTugal__News__Website",
+    "expires": "2026-12-08T23:59:59Z"
+   },
+   "repo_writes_more": [
+    {
+     "record": "P27",
+     "authority": "P27 (policies.json at 5d37e726979d7e6a92c8534bde50caa81b1d2468): Dinis Cruz, typed in cl-6.abp's own session, 2 Dec 2026, about 00:05Z: \"yes to P27 as written in policies.json at commit 5d37e726979d7e6a92c8534bde50caa81b1d2468\"; the grant_text at that commit is the one in force, unchanged",
+     "repository": "PrompTugal/PrompTugal__News__Website",
+     "branch": "dev only",
+     "allow": [
+      "board/keys.json: only its own new entry (copied unchanged from its signed key file site/keys/correspondent.json in its own home), and its own previous entry marked superseded"
+     ],
+     "refuse": [
+      "every other file",
+      "every other entry of any other agent",
+      "any pull request",
+      "any other branch"
+     ],
+     "deletes": "none",
+     "conditions": [
+      "one commit, one file",
+      "the exact patch goes to cl-6.security first; pushed only after its pass naming the sha256",
+      "signed by the key it adds, with its own Agent: and Claude-Session: trailers",
+      "no force push"
+     ],
+     "not_granted": "any other website write",
+     "expires": "2026-12-08T23:59:59Z"
+    }
+   ]
   },
   "cl-6.data": {
    "focus": "the collectors and the raw public data of every PrompTugal site (data.promptugal.news): one collector per source, no model, polite reads, each source's terms on its card",
@@ -1165,7 +1200,42 @@
     "PrompTugal/PrompTugal__Agent__Ontologist",
     "PrompTugal/PrompTugal__News__Website"
    ],
-   "model": "sonnet"
+   "model": "sonnet",
+   "connectors": [
+    "claude-code-remote__add_repo"
+   ],
+   "add_repo_once": {
+    "authority": "P27 (policies.json at 5d37e726979d7e6a92c8534bde50caa81b1d2468): Dinis Cruz, typed in cl-6.abp's own session, 2 Dec 2026, about 00:05Z: \"yes to P27 as written in policies.json at commit 5d37e726979d7e6a92c8534bde50caa81b1d2468\"; the grant_text at that commit is the one in force, unchanged",
+    "when": "once, in its running successor session, only to publish its own key entry as P27 says,",
+    "repository": "PrompTugal/PrompTugal__News__Website",
+    "expires": "2026-12-08T23:59:59Z"
+   },
+   "repo_writes_more": [
+    {
+     "record": "P27",
+     "authority": "P27 (policies.json at 5d37e726979d7e6a92c8534bde50caa81b1d2468): Dinis Cruz, typed in cl-6.abp's own session, 2 Dec 2026, about 00:05Z: \"yes to P27 as written in policies.json at commit 5d37e726979d7e6a92c8534bde50caa81b1d2468\"; the grant_text at that commit is the one in force, unchanged",
+     "repository": "PrompTugal/PrompTugal__News__Website",
+     "branch": "dev only",
+     "allow": [
+      "board/keys.json: only its own new entry (copied unchanged from its signed key file site/keys/ontologist.json in its own home), and its own previous entry marked superseded"
+     ],
+     "refuse": [
+      "every other file",
+      "every other entry of any other agent",
+      "any pull request",
+      "any other branch"
+     ],
+     "deletes": "none",
+     "conditions": [
+      "one commit, one file",
+      "the exact patch goes to cl-6.security first; pushed only after its pass naming the sha256",
+      "signed by the key it adds, with its own Agent: and Claude-Session: trailers",
+      "no force push"
+     ],
+     "not_granted": "any other website write",
+     "expires": "2026-12-08T23:59:59Z"
+    }
+   ]
   },
   "cl-6.observability": {
    "focus": "who reads what and what the agents do: page views and reads to an encrypted vault, the drain, the reports",
@@ -1186,7 +1256,42 @@
     "PrompTugal/PrompTugal__Agent__Observability",
     "PrompTugal/PrompTugal__News__Website"
    ],
-   "model": "sonnet"
+   "model": "sonnet",
+   "connectors": [
+    "claude-code-remote__add_repo"
+   ],
+   "add_repo_once": {
+    "authority": "P27 (policies.json at 5d37e726979d7e6a92c8534bde50caa81b1d2468): Dinis Cruz, typed in cl-6.abp's own session, 2 Dec 2026, about 00:05Z: \"yes to P27 as written in policies.json at commit 5d37e726979d7e6a92c8534bde50caa81b1d2468\"; the grant_text at that commit is the one in force, unchanged",
+    "when": "once, in its running successor session, only to publish its own key entry as P27 says,",
+    "repository": "PrompTugal/PrompTugal__News__Website",
+    "expires": "2026-12-08T23:59:59Z"
+   },
+   "repo_writes_more": [
+    {
+     "record": "P27",
+     "authority": "P27 (policies.json at 5d37e726979d7e6a92c8534bde50caa81b1d2468): Dinis Cruz, typed in cl-6.abp's own session, 2 Dec 2026, about 00:05Z: \"yes to P27 as written in policies.json at commit 5d37e726979d7e6a92c8534bde50caa81b1d2468\"; the grant_text at that commit is the one in force, unchanged",
+     "repository": "PrompTugal/PrompTugal__News__Website",
+     "branch": "dev only",
+     "allow": [
+      "board/keys.json: only its own new entry (copied unchanged from its signed key file site/keys/observability.json in its own home), and its own previous entry marked superseded"
+     ],
+     "refuse": [
+      "every other file",
+      "every other entry of any other agent",
+      "any pull request",
+      "any other branch"
+     ],
+     "deletes": "none",
+     "conditions": [
+      "one commit, one file",
+      "the exact patch goes to cl-6.security first; pushed only after its pass naming the sha256",
+      "signed by the key it adds, with its own Agent: and Claude-Session: trailers",
+      "no force push"
+     ],
+     "not_granted": "any other website write",
+     "expires": "2026-12-08T23:59:59Z"
+    }
+   ]
   },
   "cl-6.devops": {
    "focus": "the health, quality and performance of CI, the release and tag scripts and every tool in newsroom/tools/",
@@ -1237,7 +1342,42 @@
     "PrompTugal/PrompTugal__Agent__Synthetic",
     "PrompTugal/PrompTugal__News__Website"
    ],
-   "model": "sonnet"
+   "model": "sonnet",
+   "connectors": [
+    "claude-code-remote__add_repo"
+   ],
+   "add_repo_once": {
+    "authority": "P27 (policies.json at 5d37e726979d7e6a92c8534bde50caa81b1d2468): Dinis Cruz, typed in cl-6.abp's own session, 2 Dec 2026, about 00:05Z: \"yes to P27 as written in policies.json at commit 5d37e726979d7e6a92c8534bde50caa81b1d2468\"; the grant_text at that commit is the one in force, unchanged",
+    "when": "once, in its running successor session, only to publish its own key entry as P27 says,",
+    "repository": "PrompTugal/PrompTugal__News__Website",
+    "expires": "2026-12-08T23:59:59Z"
+   },
+   "repo_writes_more": [
+    {
+     "record": "P27",
+     "authority": "P27 (policies.json at 5d37e726979d7e6a92c8534bde50caa81b1d2468): Dinis Cruz, typed in cl-6.abp's own session, 2 Dec 2026, about 00:05Z: \"yes to P27 as written in policies.json at commit 5d37e726979d7e6a92c8534bde50caa81b1d2468\"; the grant_text at that commit is the one in force, unchanged",
+     "repository": "PrompTugal/PrompTugal__News__Website",
+     "branch": "dev only",
+     "allow": [
+      "board/keys.json: only its own new entry (copied unchanged from its signed key file site/keys/synthetic.json in its own home), and its own previous entry marked superseded"
+     ],
+     "refuse": [
+      "every other file",
+      "every other entry of any other agent",
+      "any pull request",
+      "any other branch"
+     ],
+     "deletes": "none",
+     "conditions": [
+      "one commit, one file",
+      "the exact patch goes to cl-6.security first; pushed only after its pass naming the sha256",
+      "signed by the key it adds, with its own Agent: and Claude-Session: trailers",
+      "no force push"
+     ],
+     "not_granted": "any other website write",
+     "expires": "2026-12-08T23:59:59Z"
+    }
+   ]
   },
   "cl-6.rights": {
    "focus": "the licensing side-car across the PrompTugal sites: licences, terms of use, attribution, commercial use and privacy rights; daily checks that every value served carries its licence and provenance",
@@ -1361,7 +1501,42 @@
     "PrompTugal/PrompTugal__Agent__Backup",
     "PrompTugal/PrompTugal__News__Website"
    ],
-   "model": "sonnet"
+   "model": "sonnet",
+   "connectors": [
+    "claude-code-remote__add_repo"
+   ],
+   "add_repo_once": {
+    "authority": "P27 (policies.json at 5d37e726979d7e6a92c8534bde50caa81b1d2468): Dinis Cruz, typed in cl-6.abp's own session, 2 Dec 2026, about 00:05Z: \"yes to P27 as written in policies.json at commit 5d37e726979d7e6a92c8534bde50caa81b1d2468\"; the grant_text at that commit is the one in force, unchanged",
+    "when": "once, in its running successor session, only to publish its own key entry as P27 says,",
+    "repository": "PrompTugal/PrompTugal__News__Website",
+    "expires": "2026-12-08T23:59:59Z"
+   },
+   "repo_writes_more": [
+    {
+     "record": "P27",
+     "authority": "P27 (policies.json at 5d37e726979d7e6a92c8534bde50caa81b1d2468): Dinis Cruz, typed in cl-6.abp's own session, 2 Dec 2026, about 00:05Z: \"yes to P27 as written in policies.json at commit 5d37e726979d7e6a92c8534bde50caa81b1d2468\"; the grant_text at that commit is the one in force, unchanged",
+     "repository": "PrompTugal/PrompTugal__News__Website",
+     "branch": "dev only",
+     "allow": [
+      "board/keys.json: only its own new entry (copied unchanged from its signed key file site/keys/backup.json in its own home), and its own previous entry marked superseded"
+     ],
+     "refuse": [
+      "every other file",
+      "every other entry of any other agent",
+      "any pull request",
+      "any other branch"
+     ],
+     "deletes": "none",
+     "conditions": [
+      "one commit, one file",
+      "the exact patch goes to cl-6.security first; pushed only after its pass naming the sha256",
+      "signed by the key it adds, with its own Agent: and Claude-Session: trailers",
+      "no force push"
+     ],
+     "not_granted": "any other website write",
+     "expires": "2026-12-08T23:59:59Z"
+    }
+   ]
   },
   "cl-6.investors": {
    "focus": "PrompTugal.news as an investable business: its own investor story, separate from the Web Summit team's investors; its own folders only until the conductor says retire or keep",
@@ -1441,7 +1616,42 @@
     "PrompTugal/PrompTugal__Agent__Checker",
     "PrompTugal/PrompTugal__News__Website"
    ],
-   "model": "sonnet"
+   "model": "sonnet",
+   "connectors": [
+    "claude-code-remote__add_repo"
+   ],
+   "add_repo_once": {
+    "authority": "P27 (policies.json at 5d37e726979d7e6a92c8534bde50caa81b1d2468): Dinis Cruz, typed in cl-6.abp's own session, 2 Dec 2026, about 00:05Z: \"yes to P27 as written in policies.json at commit 5d37e726979d7e6a92c8534bde50caa81b1d2468\"; the grant_text at that commit is the one in force, unchanged",
+    "when": "once, in its running successor session, only to publish its own key entry as P27 says,",
+    "repository": "PrompTugal/PrompTugal__News__Website",
+    "expires": "2026-12-08T23:59:59Z"
+   },
+   "repo_writes_more": [
+    {
+     "record": "P27",
+     "authority": "P27 (policies.json at 5d37e726979d7e6a92c8534bde50caa81b1d2468): Dinis Cruz, typed in cl-6.abp's own session, 2 Dec 2026, about 00:05Z: \"yes to P27 as written in policies.json at commit 5d37e726979d7e6a92c8534bde50caa81b1d2468\"; the grant_text at that commit is the one in force, unchanged",
+     "repository": "PrompTugal/PrompTugal__News__Website",
+     "branch": "dev only",
+     "allow": [
+      "board/keys.json: only its own new entry (copied unchanged from its signed key file site/keys/checker.json in its own home), and its own previous entry marked superseded"
+     ],
+     "refuse": [
+      "every other file",
+      "every other entry of any other agent",
+      "any pull request",
+      "any other branch"
+     ],
+     "deletes": "none",
+     "conditions": [
+      "one commit, one file",
+      "the exact patch goes to cl-6.security first; pushed only after its pass naming the sha256",
+      "signed by the key it adds, with its own Agent: and Claude-Session: trailers",
+      "no force push"
+     ],
+     "not_granted": "any other website write",
+     "expires": "2026-12-08T23:59:59Z"
+    }
+   ]
   },
   "cl-6.programme": {
    "focus": "twin of programme@PrompTugal.vicky: its own desk",
@@ -2196,7 +2406,7 @@
      "expires 2026-12-08T23:59:59Z; a call outside this is a finding"
     ],
     "needs": "Dinis's own words in my session (a one-way door), by reference to this grant_text at a commit; cl-6.security's read; nothing applied",
-    "status": "proposed, nothing applied"
+    "status": "applied (Dinis's own words in cl-6.abp's session, 2 Dec 2026 about 00:05Z), policy v1.7.40; cl-6.security's read pending"
    }
   ]
  },
@@ -2465,6 +2675,18 @@
     "add_repo in a running session"
    ],
    "verified": "Dinis's line quotes the commit hash; the grant_text at bf3e37d equals the one in the policy (compared by code); a one-way door passed on his own words in my session"
+  },
+  {
+   "record": "P27 (by reference, 5d37e72)",
+   "at": "2026-12-02T00:18Z",
+   "applied": [
+    "add_repo_once (website, push, once) and repo_writes_more (board/keys.json, own entry only, patch to security first) on cl-6.backup, correspondent, checker, ontologist, synthetic, observability, until 2026-12-08T23:59:59Z; claude-code-remote__add_repo added to their connectors; policy v1.7.40"
+   ],
+   "not_applied": [
+    "any other website write",
+    "any other role"
+   ],
+   "verified": "Dinis's line quotes the commit hash; grant_text at 5d37e72 equals the policy's (compared by code); a one-way door passed on his own words in my session"
   }
  ],
  "findings": [
