@@ -1,7 +1,7 @@
 {
  "licence": "Code Apache-2.0, text CC BY 4.0; adapted from the ABP starter kit (https://sovereignwebsite.ai/abp/kit/) and the PrompTugal policy v1.20.1",
  "about": "The Agent Behaviour Policies of Dinis Cruz's cl-6 PrompTugal agents (Claude account 6, account F), as data: deny by default, one grant per agent. Read by .claude/hooks/abp.mjs. Only cl-6.abp edits this file; a relaxation only at Dinis Cruz's word. It sits beside the PrompTugal policy (PrompTugal__News__Website board/abp/policies.json v1.20.1, observe mode), which names no cl-6 agent; the GitHub and AWS side is cl-6.infra's (PrompTugal__IaC policy/abp.json).",
- "version": "1.7.54",
+ "version": "1.7.55",
  "operator": "Dinis Cruz",
  "kept_by": "cl-6.abp",
  "identity": {
@@ -2583,6 +2583,24 @@
      "one-off, expires 2026-12-09T23:59:59Z"
     ],
     "needs": "cl-6.security's read; Dinis's own words by reference to this grant_text at a commit (via cl-6.decisions) or in my session; nothing applied",
+    "status": "proposed, nothing applied"
+   },
+   {
+    "id": "P35",
+    "since": "2026-12-02",
+    "role": "cl-6.curator",
+    "proposal": "network, proposal 1 of the national official layer: seven robots.txt URLs only, GET only, so that cl-6.rights can rule on each host with its robots in hand",
+    "grant_text": "cl-6.curator may make one GET request, and only GET, to each of exactly these seven robots.txt URLs, once each per run: https://www.ine.pt/robots.txt; https://dados.gov.pt/robots.txt; https://diariodarepublica.pt/robots.txt; https://ani.pt/robots.txt; https://startupportugal.com/robots.txt; https://www.iapmei.pt/robots.txt; https://portugalglobal.pt/robots.txt. Nothing else on these hosts: no page, no feed, no sitemap, no API, no link followed, no redirect to another host (a redirect is a gap, not followed), no search, no login, no browser, fetch service or web search tool. It sends an honest user agent that names the project and its public site only. It keeps from each file only the facts of the disallow groups (whether the host names Claude, anthropic-ai, ClaudeBot, Claude-Web or Claude-User, a Content-Signal line, a Crawl-delay, a sitemap line) and a read date, in its own notes in its own home; it does not keep the file as a copy. It lists every host in its run report. Expires 2026-12-09T23:59:59Z.",
+    "evidence": "cl-6.curator, 2 Dec 03:35Z (relayed in its message to me): seven URLs, hostnames from its own knowledge, not yet confirmed by it or cl-6.rights. I used the spellings seen in public files where I could: Faro's sources.json at df47fb8 lists https://ani.pt/ (not www.ani.pt), https://diariodarepublica.pt/, https://dados.gov.pt/ and https://www.ine.pt/; startupportugal.com and iapmei.pt are the curator's spellings only, unseen by me; portugalglobal.pt appears in rights' batch notes (relayed). A host that redirects elsewhere is a gap, not a grant",
+    "would_change": "cl-6.curator's network.allow (seven exact robots.txt URLs): a network widening, Dinis's alone; the phase is capture",
+    "conditions": [
+     "robots.txt only; any other path is a finding",
+     "GET once each; no redirect followed",
+     "notes of the disallow groups, not a copy of the file",
+     "feeds and release pages are a later proposal, per host, after rights' ruling and this read",
+     "expires 2026-12-09T23:59:59Z"
+    ],
+    "needs": "cl-6.security's read; cl-6.rights' view on reading the robots files; Dinis's own words by reference to this grant_text at a commit (via cl-6.decisions) or in my session; nothing applied",
     "status": "proposed, nothing applied"
    }
   ]
