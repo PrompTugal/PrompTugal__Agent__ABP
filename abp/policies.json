@@ -1,7 +1,7 @@
 {
  "licence": "Code Apache-2.0, text CC BY 4.0; adapted from the ABP starter kit (https://sovereignwebsite.ai/abp/kit/) and the PrompTugal policy v1.20.1",
  "about": "The Agent Behaviour Policies of Dinis Cruz's cl-6 PrompTugal agents (Claude account 6, account F), as data: deny by default, one grant per agent. Read by .claude/hooks/abp.mjs. Only cl-6.abp edits this file; a relaxation only at Dinis Cruz's word. It sits beside the PrompTugal policy (PrompTugal__News__Website board/abp/policies.json v1.20.1, observe mode), which names no cl-6 agent; the GitHub and AWS side is cl-6.infra's (PrompTugal__IaC policy/abp.json).",
- "version": "1.7.41",
+ "version": "1.7.42",
  "operator": "Dinis Cruz",
  "kept_by": "cl-6.abp",
  "identity": {
@@ -615,7 +615,7 @@
      "repository": "PrompTugal/PrompTugal__News__Website",
      "branch": "dev only",
      "allow": [
-      "board/keys.json: only its own new entry (copied unchanged from its signed key file site/keys/correspondent.json in its own home), and its own previous entry marked superseded"
+      "board/keys.json: only its own new entry (copied unchanged from its signed key file site/keys/cl-6.correspondent.json in its own home), and its own previous entry marked superseded"
      ],
      "refuse": [
       "every other file",
@@ -1217,7 +1217,7 @@
      "repository": "PrompTugal/PrompTugal__News__Website",
      "branch": "dev only",
      "allow": [
-      "board/keys.json: only its own new entry (copied unchanged from its signed key file site/keys/ontologist.json in its own home), and its own previous entry marked superseded"
+      "board/keys.json: only its own new entry (copied unchanged from its signed key file site/keys/cl-6.ontologist.json in its own home), and its own previous entry marked superseded"
      ],
      "refuse": [
       "every other file",
@@ -1273,7 +1273,7 @@
      "repository": "PrompTugal/PrompTugal__News__Website",
      "branch": "dev only",
      "allow": [
-      "board/keys.json: only its own new entry (copied unchanged from its signed key file site/keys/observability.json in its own home), and its own previous entry marked superseded"
+      "board/keys.json: only its own new entry (copied unchanged from its signed key file site/keys/cl-6.observability.json in its own home), and its own previous entry marked superseded"
      ],
      "refuse": [
       "every other file",
@@ -1359,7 +1359,7 @@
      "repository": "PrompTugal/PrompTugal__News__Website",
      "branch": "dev only",
      "allow": [
-      "board/keys.json: only its own new entry (copied unchanged from its signed key file site/keys/synthetic.json in its own home), and its own previous entry marked superseded"
+      "board/keys.json: only its own new entry (copied unchanged from its signed key file site/keys/cl-6.synthetic.json in its own home), and its own previous entry marked superseded"
      ],
      "refuse": [
       "every other file",
@@ -1518,7 +1518,7 @@
      "repository": "PrompTugal/PrompTugal__News__Website",
      "branch": "dev only",
      "allow": [
-      "board/keys.json: only its own new entry (copied unchanged from its signed key file site/keys/backup.json in its own home), and its own previous entry marked superseded"
+      "board/keys.json: only its own new entry (copied unchanged from its signed key file site/keys/cl-6.backup.json in its own home), and its own previous entry marked superseded"
      ],
      "refuse": [
       "every other file",
@@ -1633,7 +1633,7 @@
      "repository": "PrompTugal/PrompTugal__News__Website",
      "branch": "dev only",
      "allow": [
-      "board/keys.json: only its own new entry (copied unchanged from its signed key file site/keys/checker.json in its own home), and its own previous entry marked superseded"
+      "board/keys.json: only its own new entry (copied unchanged from its signed key file site/keys/cl-6.checker.json in its own home), and its own previous entry marked superseded"
      ],
      "refuse": [
       "every other file",
