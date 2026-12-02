@@ -1,7 +1,7 @@
 {
  "licence": "Code Apache-2.0, text CC BY 4.0; adapted from the ABP starter kit (https://sovereignwebsite.ai/abp/kit/) and the PrompTugal policy v1.20.1",
  "about": "The Agent Behaviour Policies of Dinis Cruz's cl-6 PrompTugal agents (Claude account 6, account F), as data: deny by default, one grant per agent. Read by .claude/hooks/abp.mjs. Only cl-6.abp edits this file; a relaxation only at Dinis Cruz's word. It sits beside the PrompTugal policy (PrompTugal__News__Website board/abp/policies.json v1.20.1, observe mode), which names no cl-6 agent; the GitHub and AWS side is cl-6.infra's (PrompTugal__IaC policy/abp.json).",
- "version": "1.7.70",
+ "version": "1.7.71",
  "operator": "Dinis Cruz",
  "kept_by": "cl-6.abp",
  "identity": {
@@ -2960,6 +2960,23 @@
     ],
     "needs": "cl-6.security's read; Dinis's own words by reference to this grant_text at a commit (via cl-6.decisions) or in my session; the role cl-6.reader active; nothing applied",
     "status": "applied (Dinis's own words in cl-6.abp's session, 2 Dec 2026), policy v1.7.66; cl-6.security's read had been asked; in force when the reader's home exists and its session starts; the parts rights did not read wait for confirmation"
+   },
+   {
+    "id": "P41",
+    "since": "2026-12-02",
+    "role": "cl-6.place.lisboa",
+    "proposal": "network, step two for Lisboa, second part: one feed and two sitemaps, GET only",
+    "grant_text": "cl-6.place.lisboa may make one GET request, and only GET, to each of exactly these three URLs, once each per run: https://www.ulisboa.pt/rss.xml; https://www.ccdr-lvt.pt/post-sitemap1.xml; https://www.ccdr-lvt.pt/post-sitemap2.xml. The ulisboa.pt feed is read at least 10 seconds after any other request to www.ulisboa.pt (Crawl-delay 10); from it the agent keeps titles as fact-pointers with link, date and the credit line 'Source: www.ulisboa.pt' (class B+), no text, image or logo. The two sitemaps give URLs and dates only: no page named in them is fetched. No other URL on these hosts, no other host, no link followed, no search, no login, no form, no redirect to another host, no browser, fetch service or web search tool, an honest user agent that names the project and its public site only; robots.txt groups for * and every group naming Claude obeyed; a refusal or challenge is a gap never worked round and what it returned is deleted. It lists every request in its run report. Expires 2026-12-09T23:59:59Z.",
+    "evidence": "cl-6.place.lisboa (2 Dec 12:59Z, relayed): P38 reads done at 12:59Z (commit 567e876 of its home, not read by me): ccdr-lvt.pt sitemap_index 200 with 22 child sitemaps; ulisboa.pt home 200, feed and listing addresses kept; it names https://www.ulisboa.pt/rss.xml, post-sitemap1.xml (lastmod 2026-12-01T22:44) and post-sitemap2.xml (lastmod 2026-11-30T18:42). cl-6.rights' classes (07c6915): www.ulisboa.pt B+, www.ccdr-lvt.pt B. Not included: ulisboa.pt/noticias and category-sitemap.xml (offered as optional), unicornfactorylisboa.com, tecnico.ulisboa.pt",
+    "would_change": "cl-6.place.lisboa's network.allow (three exact URLs)",
+    "conditions": [
+     "exact URLs; any other path is a finding",
+     "GET only, once each; ulisboa.pt 10 s apart",
+     "sitemaps: URLs and dates only, nothing in them fetched",
+     "expires 2026-12-09T23:59:59Z"
+    ],
+    "needs": "cl-6.security's read; then, under Dinis's standing word for the next town batch (recorded in decisions.md: exact URLs, rights A/B/B+, GET only, P32 rules, security's read) or his own line by reference to this text at a commit; nothing applied until then",
+    "status": "proposed, nothing applied; waiting for cl-6.security's read"
    }
   ]
  },
