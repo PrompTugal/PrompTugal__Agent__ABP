@@ -1,7 +1,7 @@
 {
  "licence": "Code Apache-2.0, text CC BY 4.0; adapted from the ABP starter kit (https://sovereignwebsite.ai/abp/kit/) and the PrompTugal policy v1.20.1",
  "about": "The Agent Behaviour Policies of Dinis Cruz's cl-6 PrompTugal agents (Claude account 6, account F), as data: deny by default, one grant per agent. Read by .claude/hooks/abp.mjs. Only cl-6.abp edits this file; a relaxation only at Dinis Cruz's word. It sits beside the PrompTugal policy (PrompTugal__News__Website board/abp/policies.json v1.20.1, observe mode), which names no cl-6 agent; the GitHub and AWS side is cl-6.infra's (PrompTugal__IaC policy/abp.json).",
- "version": "1.7.61",
+ "version": "1.7.62",
  "operator": "Dinis Cruz",
  "kept_by": "cl-6.abp",
  "identity": {
@@ -2689,6 +2689,23 @@
      "expires 2026-12-09T23:59:59Z"
     ],
     "needs": "cl-6.security's read; Dinis's own words by reference to this grant_text at a commit (via cl-6.decisions) or in my session; nothing applied",
+    "status": "proposed, nothing applied"
+   },
+   {
+    "id": "P39",
+    "since": "2026-12-02",
+    "role": "cl-6.homepage",
+    "proposal": "focus widened to the structure of the whole public site (routing and briefing only); no write or host widened",
+    "grant_text": "cl-6.homepage's focus is widened from the home page to the structure of the whole public site (navigation, section pages, area pages): it plans what the site shows and in what order, reviews it, and sends briefs to the agents that own the work (cl-6.dev builds and writes the code and data/site/nav.json, cl-6.designer designs, cl-6.correspondent and the section agents write content, cl-6.editor decides what is news); it decides nothing in their homes and writes nothing in them. Its writes do not change: its own home PrompTugal/AgileCell__Sites__PrompTugal-Homepage only, no website write, no connector, no add_repo, no session, no schedule, no host. The navigation and any section page reach the website only through the roles that already hold those writes. Everything in its present grant stays as it is. Expires with the role.",
+    "evidence": "cl-6.conductor, 2 Dec 11:47Z (relayed, from cl-6.editor, not read by me): Dinis asked which agent looks after the whole site; today no role owns site-wide structure (homepage leads the home; dev writes the code including data/site/nav.json; designer designs); the Editor proposed widening cl-6.homepage and sent a nav call through homepage to dev (main nav Now, News, About; Newsroom as a utility link; The Algarve, Companies, People, Portugal and The graph out of the main nav until rebuilt on real data; People needs cl-6.rights' review). The nav change itself is a content decision inside cl-6.dev's existing writes; this proposal does not grant it",
+    "would_change": "cl-6.homepage's focus text only (a scope of work, not a path, host or connector): a widening of what it may lead, so Dinis's alone",
+    "conditions": [
+     "briefs only: no write in any other agent's home or in the website",
+     "its writes, hosts and connectors unchanged",
+     "cl-6.rights reviews People before it returns to the nav",
+     "the Editor decides what is shown; dev builds"
+    ],
+    "needs": "Dinis's own words by reference to this grant_text at a commit (via cl-6.decisions) or in my session; cl-6.security's read; nothing applied",
     "status": "proposed, nothing applied"
    }
   ]
