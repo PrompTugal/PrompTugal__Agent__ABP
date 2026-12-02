@@ -1,7 +1,7 @@
 {
  "licence": "Code Apache-2.0, text CC BY 4.0; adapted from the ABP starter kit (https://sovereignwebsite.ai/abp/kit/) and the PrompTugal policy v1.20.1",
  "about": "The Agent Behaviour Policies of Dinis Cruz's cl-6 PrompTugal agents (Claude account 6, account F), as data: deny by default, one grant per agent. Read by .claude/hooks/abp.mjs. Only cl-6.abp edits this file; a relaxation only at Dinis Cruz's word. It sits beside the PrompTugal policy (PrompTugal__News__Website board/abp/policies.json v1.20.1, observe mode), which names no cl-6 agent; the GitHub and AWS side is cl-6.infra's (PrompTugal__IaC policy/abp.json).",
- "version": "1.7.43",
+ "version": "1.7.44",
  "operator": "Dinis Cruz",
  "kept_by": "cl-6.abp",
  "identity": {
@@ -1945,6 +1945,22 @@
     "allow": [],
     "environment": "no outside network: reads its data by public clone (as cl-6.place.london)"
    }
+  },
+  "cl-6.search": {
+   "focus": "the search agent of PrompTugal.news: the only PrompTugal agent that calls Vertex AI Search (discoveryengine.googleapis.com, searchLite on engine promptugal-news-search_1795049563069, as cl-6.maestro relays it); it learns from results and publishes none (cl-6.rights' rule R7, as relayed); it stores only the link, the source, the date and its own derived notes in its own home; it hands its records to the place, region, researcher and journalist agents by message",
+   "writes": [
+    "**"
+   ],
+   "writes_note": "'**' means inside its own home repository PrompTugal/PrompTugal__Agent__Search only; the common protected paths still apply; no .github/**. The home does not exist yet (PrompTugal__IaC pull request, merged by Dinis); until it exists the role has nothing to write, and until P28 is in force it has no host: the search cannot run",
+   "subagents": false,
+   "repos": [
+    "PrompTugal/PrompTugal__Agent__Search"
+   ],
+   "never": "uses any connector, posts or sends anything outside, attaches a repository (no add_repo), starts a session or a scheduled task, uses a sub-agent, writes outside its own home, writes any website file or board/keys.json (its key goes in its own home, site/keys/cl-6.search.json, alone in its first commit), writes any workflow or .github file, holds a key or token in a file, a log, a run report, chat or a commit (the Vertex AI Search key is a network secret on the environment, entered by Dinis through the credential form), calls Vertex AI Search from CI, a page or any other process than its own run, makes more than 50 searches in a run or more than 2 runs in a day, publishes any search result on any page or anywhere, stores copied text or headlines (only the link, the source, the date and its own derived notes) unless cl-6.rights allows it, names a private person, publishes data whose licence is unclear; the host discoveryengine.googleapis.com is its alone and no other host is granted",
+   "first_prompt_must_state": "its grant (abp/cl-6.search.md): its own home only; no connector, no posting, no add_repo, no session, no scheduled task, no sub-agent; the one host discoveryengine.googleapis.com only under P28; at most 50 searches a run and 2 runs a day; the key never in code, chat, files or Git; no result published; its own key published alone in its first commit, in its own home",
+   "model": "sonnet",
+   "started_by": "cl-6.maestro, in its own session on Dinis's word (R4), only after the repository exists and P28 is in force (the record's order); this entry is the grant, not the start",
+   "authority": "record 2026-12-02__search-start (33e37c4, SovereignWebsite/Site__Agent__Decisions): signature verified against the new cl-6.decisions key (SHA256:pLnlenkd..., confirmed by Dinis in my session), revoked.json empty; Dinis's own words with session and event_uuid (4b676603-de2f-49bd-afcf-cf1d3ec55989, cl-6.maestro's session, 2026-12-02T01:33:31Z): \"yes, go ahead with cl-6.search as proposed\"; the record keeps the line that no other session calls the API directly"
   }
  },
  "workers": {
@@ -2705,6 +2721,20 @@
     "any other role"
    ],
    "verified": "Dinis's line quotes the commit hash; grant_text at 5d37e72 equals the policy's (compared by code); a one-way door passed on his own words in my session"
+  },
+  {
+   "record": "2026-12-02__search-start (33e37c4)",
+   "at": "2026-12-02T01:36Z",
+   "applied": [
+    "cl-6.search moved from draft_roles to roles: its own home PrompTugal/PrompTugal__Agent__Search only, no host, no add_repo, no connector; policy v1.7.44"
+   ],
+   "not_applied": [
+    "P28 (the host and the key: Dinis's yes in my session, rights' ruling, security's read)",
+    "the repository (IaC pull request, Dinis merges)",
+    "starting the session and its wake before both exist",
+    "the key's place on the shared environment"
+   ],
+   "verified": "signature good (new key, confirmed by Dinis); revoked.json empty; Dinis's words 4b676603 read in the record"
   }
  ],
  "findings": [
@@ -3133,20 +3163,6 @@
     },
     "never": "starts a session, creates or changes a scheduled task, attaches a repository (no add_repo), uses a connector, requests a host outside the six (a host in the environment and not in this list, or the reverse, is a finding), follows a redirect to another host, sends (POST and the like: R7), logs in, passes a bot challenge or a paywall, accepts terms (R13), uses a source whose terms are not on the register (R15 of the PrompTugal policy) or whose licence is unclear (R12), uses a shortener, an archive-save or a fetch-for-me relay, runs a search engine, installs a package, writes outside site/factory/dinis-cruz/account-f/london/ in the shared repository (the common home area also covers cl-6.data's own area there: the split is the review's, not the hook's, until common writes are scoped per role), prints or commits a key or a token, names a private person",
     "first_prompt_must_state": "its grant: only the six hosts, only GET and HEAD, every request logged in network-log.jsonl, no session, no scheduled task, no add_repo"
-   },
-   "cl-6.search": {
-    "focus": "the search agent of PrompTugal.news: the only PrompTugal agent that calls Vertex AI Search (discoveryengine.googleapis.com, searchLite on engine promptugal-news-search_1795049563069, as cl-6.maestro relays it); it learns from results and publishes none (cl-6.rights' rule R7, as relayed); it stores only the link, the source, the date and its own derived notes in its own home; it hands its records to the place, region, researcher and journalist agents by message",
-    "writes": [
-     "**"
-    ],
-    "writes_note": "'**' means inside its own home repository PrompTugal/PrompTugal__Agent__Search only; the common protected paths still apply; no .github/**",
-    "subagents": false,
-    "repos": [
-     "PrompTugal/PrompTugal__Agent__Search"
-    ],
-    "never": "uses any connector, posts or sends anything outside, attaches a repository (no add_repo), starts a session or a scheduled task, uses a sub-agent, writes outside its own home, writes any website file or board/keys.json (its key goes in its own home, site/keys/cl-6.search.json, alone in its first commit), writes any workflow or .github file, holds a key or token in a file, a log, a run report, chat or a commit (the Vertex AI Search key is a network secret on the environment, entered by Dinis through the credential form), calls Vertex AI Search from CI, a page or any other process than its own run, makes more than 50 searches in a run or more than 2 runs in a day, publishes any search result on any page or anywhere, stores copied text or headlines (only the link, the source, the date and its own derived notes) unless cl-6.rights allows it, names a private person, publishes data whose licence is unclear; the host discoveryengine.googleapis.com is its alone and no other host is granted",
-    "not_active": "DRAFT: nothing is applied until (1) a start record in force with Dinis's own words (his 'yes, go ahead with cl-6.search as proposed' reached me only through cl-6.maestro's relay), and (2) P28 (the host and its secret) is in force; without P28 the role has no host and the search cannot run",
-    "first_prompt_must_state": "its grant (abp/cl-6.search.md): its own home only; no connector, no posting, no add_repo, no session, no scheduled task, no sub-agent; the one host discoveryengine.googleapis.com only under P28; at most 50 searches a run and 2 runs a day; the key never in code, chat, files or Git; no result published; its own key published alone in its first commit, in its own home"
    }
   },
   "review": "cl-6.security@PrompTugal.dinis, 26 Nov 16:40 UTC: tight on access; agree once four changes are made: (1) no website file at all; (2) drafts/** as its explicit place; (3) no synthetic likeness, no capture of a real interface with another person's data, no downloaded and reused media, every draft labelled AI-drafted; (4) nothing from another account's lanes, no prompt or message text from any session. All four made in v1.6.9; the root remains Dinis's"
