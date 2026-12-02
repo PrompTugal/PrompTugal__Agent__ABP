@@ -1,0 +1,871 @@
+{
+ "$schema": "../../run-report.schema.json",
+ "agent": "cl-6.abp@PrompTugal.dinis",
+ "run": "2026-12-01T00-29-58Z",
+ "started": "2026-12-01T00:29:58.118Z",
+ "ended": "2026-12-02T10:38:26.631Z",
+ "line": "wake 2 Dec 10:37Z: records read (sourced-local-news-mode, homepage-recycle-and-refresh: direction and a start, no grant); nothing new to apply. Applied since the last report: P26 and P27 (add_repo), P36 (robots reads), roles homepage, video, higgsfield, london, search, algarve, lvt, place loule/faro/lisboa, v1.7.34 to v1.7.60. Drafts waiting on Dinis: P28, P29, P30, P31, P32, P33, P34, P35, P37, P38 and five town roles. cl-6.london wake trig_01M94P is disabled (no R4 breach).",
+ "policy": {
+  "version": "1.7.60",
+  "sha256": "8e9fc274f8b1f458"
+ },
+ "text_included": false,
+ "sessions": 1,
+ "requests": [
+  {
+   "t": "2026-12-01T00:30:42.653Z",
+   "chars": 469,
+   "sha256": "caa5e6ead84d7eed"
+  },
+  {
+   "t": "2026-12-01T00:38:06.844Z",
+   "chars": 469,
+   "sha256": "caa5e6ead84d7eed"
+  },
+  {
+   "t": "2026-12-01T00:38:42.854Z",
+   "chars": 469,
+   "sha256": "caa5e6ead84d7eed"
+  },
+  {
+   "t": "2026-12-01T00:39:10.761Z",
+   "chars": 469,
+   "sha256": "caa5e6ead84d7eed"
+  },
+  {
+   "t": "2026-12-01T00:41:53.638Z",
+   "chars": 469,
+   "sha256": "caa5e6ead84d7eed"
+  },
+  {
+   "t": "2026-12-01T00:43:32.190Z",
+   "chars": 469,
+   "sha256": "caa5e6ead84d7eed"
+  },
+  {
+   "t": "2026-12-01T02:40:08.777Z",
+   "chars": 469,
+   "sha256": "caa5e6ead84d7eed"
+  },
+  {
+   "t": "2026-12-01T02:40:57.749Z",
+   "chars": 469,
+   "sha256": "caa5e6ead84d7eed"
+  },
+  {
+   "t": "2026-12-01T02:41:16.205Z",
+   "chars": 469,
+   "sha256": "caa5e6ead84d7eed"
+  },
+  {
+   "t": "2026-12-01T03:03:55.776Z",
+   "chars": 469,
+   "sha256": "caa5e6ead84d7eed"
+  },
+  {
+   "t": "2026-12-01T03:05:38.763Z",
+   "chars": 469,
+   "sha256": "caa5e6ead84d7eed"
+  },
+  {
+   "t": "2026-12-01T03:06:47.722Z",
+   "chars": 469,
+   "sha256": "caa5e6ead84d7eed"
+  },
+  {
+   "t": "2026-12-01T03:08:15.550Z",
+   "chars": 469,
+   "sha256": "caa5e6ead84d7eed"
+  },
+  {
+   "t": "2026-12-01T10:37:39.584Z",
+   "chars": 508,
+   "sha256": "1ac3285eaa5ccba8"
+  },
+  {
+   "t": "2026-12-01T11:04:26.780Z",
+   "chars": 469,
+   "sha256": "caa5e6ead84d7eed"
+  },
+  {
+   "t": "2026-12-01T21:00:01.550Z",
+   "chars": 469,
+   "sha256": "caa5e6ead84d7eed"
+  },
+  {
+   "t": "2026-12-01T21:01:34.111Z",
+   "chars": 469,
+   "sha256": "caa5e6ead84d7eed"
+  },
+  {
+   "t": "2026-12-01T21:02:42.946Z",
+   "chars": 469,
+   "sha256": "caa5e6ead84d7eed"
+  },
+  {
+   "t": "2026-12-01T21:16:47.004Z",
+   "chars": 469,
+   "sha256": "caa5e6ead84d7eed"
+  },
+  {
+   "t": "2026-12-01T21:17:24.959Z",
+   "chars": 469,
+   "sha256": "caa5e6ead84d7eed"
+  },
+  {
+   "t": "2026-12-01T21:18:00.982Z",
+   "chars": 469,
+   "sha256": "caa5e6ead84d7eed"
+  },
+  {
+   "t": "2026-12-01T21:19:07.849Z",
+   "chars": 469,
+   "sha256": "caa5e6ead84d7eed"
+  },
+  {
+   "t": "2026-12-01T21:19:50.217Z",
+   "chars": 469,
+   "sha256": "caa5e6ead84d7eed"
+  },
+  {
+   "t": "2026-12-01T21:21:13.406Z",
+   "chars": 469,
+   "sha256": "caa5e6ead84d7eed"
+  },
+  {
+   "t": "2026-12-01T21:37:34.845Z",
+   "chars": 469,
+   "sha256": "caa5e6ead84d7eed"
+  },
+  {
+   "t": "2026-12-01T21:45:22.020Z",
+   "chars": 469,
+   "sha256": "caa5e6ead84d7eed"
+  },
+  {
+   "t": "2026-12-01T21:53:26.150Z",
+   "chars": 469,
+   "sha256": "caa5e6ead84d7eed"
+  },
+  {
+   "t": "2026-12-01T21:54:34.905Z",
+   "chars": 469,
+   "sha256": "caa5e6ead84d7eed"
+  },
+  {
+   "t": "2026-12-01T22:16:28.642Z",
+   "chars": 469,
+   "sha256": "caa5e6ead84d7eed"
+  },
+  {
+   "t": "2026-12-01T22:17:13.262Z",
+   "chars": 469,
+   "sha256": "caa5e6ead84d7eed"
+  },
+  {
+   "t": "2026-12-01T22:18:14.429Z",
+   "chars": 469,
+   "sha256": "caa5e6ead84d7eed"
+  },
+  {
+   "t": "2026-12-01T22:24:01.917Z",
+   "chars": 469,
+   "sha256": "caa5e6ead84d7eed"
+  },
+  {
+   "t": "2026-12-01T22:24:59.768Z",
+   "chars": 469,
+   "sha256": "caa5e6ead84d7eed"
+  },
+  {
+   "t": "2026-12-01T22:25:39.353Z",
+   "chars": 470,
+   "sha256": "e1c9ad82ed09ae09"
+  },
+  {
+   "t": "2026-12-01T23:01:49.482Z",
+   "chars": 469,
+   "sha256": "caa5e6ead84d7eed"
+  },
+  {
+   "t": "2026-12-01T23:03:13.745Z",
+   "chars": 469,
+   "sha256": "caa5e6ead84d7eed"
+  },
+  {
+   "t": "2026-12-01T23:34:32.374Z",
+   "chars": 469,
+   "sha256": "caa5e6ead84d7eed"
+  },
+  {
+   "t": "2026-12-01T23:42:28.484Z",
+   "chars": 469,
+   "sha256": "caa5e6ead84d7eed"
+  },
+  {
+   "t": "2026-12-01T23:45:53.843Z",
+   "chars": 469,
+   "sha256": "caa5e6ead84d7eed"
+  },
+  {
+   "t": "2026-12-01T23:48:38.854Z",
+   "chars": 469,
+   "sha256": "caa5e6ead84d7eed"
+  },
+  {
+   "t": "2026-12-01T23:48:40.637Z",
+   "chars": 46,
+   "sha256": "68f9e250138cfca5"
+  },
+  {
+   "t": "2026-12-01T23:50:31.763Z",
+   "chars": 89,
+   "sha256": "0b65b1a2f56854c3"
+  },
+  {
+   "t": "2026-12-01T23:52:06.687Z",
+   "chars": 469,
+   "sha256": "caa5e6ead84d7eed"
+  },
+  {
+   "t": "2026-12-01T23:52:31.003Z",
+   "chars": 469,
+   "sha256": "caa5e6ead84d7eed"
+  },
+  {
+   "t": "2026-12-01T23:58:29.525Z",
+   "chars": 469,
+   "sha256": "caa5e6ead84d7eed"
+  },
+  {
+   "t": "2026-12-02T00:01:38.572Z",
+   "chars": 469,
+   "sha256": "caa5e6ead84d7eed"
+  },
+  {
+   "t": "2026-12-02T00:18:28.717Z",
+   "chars": 89,
+   "sha256": "7fa5e386e799c53b"
+  },
+  {
+   "t": "2026-12-02T00:20:42.332Z",
+   "chars": 469,
+   "sha256": "caa5e6ead84d7eed"
+  },
+  {
+   "t": "2026-12-02T00:59:40.920Z",
+   "chars": 469,
+   "sha256": "caa5e6ead84d7eed"
+  },
+  {
+   "t": "2026-12-02T01:00:09.434Z",
+   "chars": 469,
+   "sha256": "caa5e6ead84d7eed"
+  },
+  {
+   "t": "2026-12-02T01:33:55.839Z",
+   "chars": 469,
+   "sha256": "caa5e6ead84d7eed"
+  },
+  {
+   "t": "2026-12-02T01:36:17.822Z",
+   "chars": 469,
+   "sha256": "caa5e6ead84d7eed"
+  },
+  {
+   "t": "2026-12-02T01:39:59.490Z",
+   "chars": 469,
+   "sha256": "caa5e6ead84d7eed"
+  },
+  {
+   "t": "2026-12-02T01:40:53.847Z",
+   "chars": 469,
+   "sha256": "caa5e6ead84d7eed"
+  },
+  {
+   "t": "2026-12-02T02:00:46.045Z",
+   "chars": 469,
+   "sha256": "caa5e6ead84d7eed"
+  },
+  {
+   "t": "2026-12-02T02:01:03.384Z",
+   "chars": 469,
+   "sha256": "caa5e6ead84d7eed"
+  },
+  {
+   "t": "2026-12-02T02:01:55.787Z",
+   "chars": 469,
+   "sha256": "caa5e6ead84d7eed"
+  },
+  {
+   "t": "2026-12-02T02:02:30.348Z",
+   "chars": 469,
+   "sha256": "caa5e6ead84d7eed"
+  },
+  {
+   "t": "2026-12-02T02:03:28.192Z",
+   "chars": 469,
+   "sha256": "caa5e6ead84d7eed"
+  },
+  {
+   "t": "2026-12-02T02:05:42.583Z",
+   "chars": 469,
+   "sha256": "caa5e6ead84d7eed"
+  },
+  {
+   "t": "2026-12-02T02:06:16.213Z",
+   "chars": 469,
+   "sha256": "caa5e6ead84d7eed"
+  },
+  {
+   "t": "2026-12-02T02:06:54.859Z",
+   "chars": 469,
+   "sha256": "caa5e6ead84d7eed"
+  },
+  {
+   "t": "2026-12-02T02:08:25.305Z",
+   "chars": 469,
+   "sha256": "caa5e6ead84d7eed"
+  },
+  {
+   "t": "2026-12-02T02:09:12.676Z",
+   "chars": 469,
+   "sha256": "caa5e6ead84d7eed"
+  },
+  {
+   "t": "2026-12-02T02:09:54.245Z",
+   "chars": 469,
+   "sha256": "caa5e6ead84d7eed"
+  },
+  {
+   "t": "2026-12-02T02:12:22.517Z",
+   "chars": 469,
+   "sha256": "caa5e6ead84d7eed"
+  },
+  {
+   "t": "2026-12-02T02:36:58.802Z",
+   "chars": 469,
+   "sha256": "caa5e6ead84d7eed"
+  },
+  {
+   "t": "2026-12-02T02:38:34.329Z",
+   "chars": 469,
+   "sha256": "caa5e6ead84d7eed"
+  },
+  {
+   "t": "2026-12-02T02:39:26.747Z",
+   "chars": 469,
+   "sha256": "caa5e6ead84d7eed"
+  },
+  {
+   "t": "2026-12-02T03:07:58.792Z",
+   "chars": 469,
+   "sha256": "caa5e6ead84d7eed"
+  },
+  {
+   "t": "2026-12-02T03:08:48.161Z",
+   "chars": 469,
+   "sha256": "caa5e6ead84d7eed"
+  },
+  {
+   "t": "2026-12-02T03:09:39.137Z",
+   "chars": 469,
+   "sha256": "caa5e6ead84d7eed"
+  },
+  {
+   "t": "2026-12-02T03:11:01.659Z",
+   "chars": 469,
+   "sha256": "caa5e6ead84d7eed"
+  },
+  {
+   "t": "2026-12-02T03:12:25.846Z",
+   "chars": 469,
+   "sha256": "caa5e6ead84d7eed"
+  },
+  {
+   "t": "2026-12-02T03:13:45.355Z",
+   "chars": 469,
+   "sha256": "caa5e6ead84d7eed"
+  },
+  {
+   "t": "2026-12-02T03:15:00.982Z",
+   "chars": 469,
+   "sha256": "caa5e6ead84d7eed"
+  },
+  {
+   "t": "2026-12-02T03:15:51.470Z",
+   "chars": 469,
+   "sha256": "caa5e6ead84d7eed"
+  },
+  {
+   "t": "2026-12-02T03:17:03.173Z",
+   "chars": 469,
+   "sha256": "caa5e6ead84d7eed"
+  },
+  {
+   "t": "2026-12-02T03:27:20.102Z",
+   "chars": 469,
+   "sha256": "caa5e6ead84d7eed"
+  },
+  {
+   "t": "2026-12-02T03:32:52.669Z",
+   "chars": 469,
+   "sha256": "caa5e6ead84d7eed"
+  },
+  {
+   "t": "2026-12-02T03:33:34.821Z",
+   "chars": 469,
+   "sha256": "caa5e6ead84d7eed"
+  },
+  {
+   "t": "2026-12-02T03:35:12.364Z",
+   "chars": 469,
+   "sha256": "caa5e6ead84d7eed"
+  },
+  {
+   "t": "2026-12-02T03:35:31.869Z",
+   "chars": 469,
+   "sha256": "caa5e6ead84d7eed"
+  },
+  {
+   "t": "2026-12-02T03:36:25.252Z",
+   "chars": 470,
+   "sha256": "e1c9ad82ed09ae09"
+  },
+  {
+   "t": "2026-12-02T03:37:19.746Z",
+   "chars": 469,
+   "sha256": "caa5e6ead84d7eed"
+  },
+  {
+   "t": "2026-12-02T03:37:59.724Z",
+   "chars": 89,
+   "sha256": "178bc0476c012ab9"
+  },
+  {
+   "t": "2026-12-02T03:38:50.166Z",
+   "chars": 469,
+   "sha256": "caa5e6ead84d7eed"
+  },
+  {
+   "t": "2026-12-02T03:40:26.845Z",
+   "chars": 469,
+   "sha256": "caa5e6ead84d7eed"
+  },
+  {
+   "t": "2026-12-02T03:41:44.291Z",
+   "chars": 469,
+   "sha256": "caa5e6ead84d7eed"
+  },
+  {
+   "t": "2026-12-02T10:37:48.969Z",
+   "chars": 508,
+   "sha256": "1ac3285eaa5ccba8"
+  }
+ ],
+ "session_events": [
+  {
+   "t": "2026-12-01T00:38:06.514Z",
+   "source": "resume"
+  },
+  {
+   "t": "2026-12-01T02:40:08.401Z",
+   "source": "resume"
+  },
+  {
+   "t": "2026-12-01T03:03:55.427Z",
+   "source": "resume"
+  },
+  {
+   "t": "2026-12-01T03:07:48.600Z",
+   "source": "compact"
+  },
+  {
+   "t": "2026-12-01T10:37:39.341Z",
+   "source": "resume"
+  },
+  {
+   "t": "2026-12-01T11:04:26.550Z",
+   "source": "resume"
+  },
+  {
+   "t": "2026-12-01T21:00:01.227Z",
+   "source": "resume"
+  },
+  {
+   "t": "2026-12-01T21:16:46.723Z",
+   "source": "resume"
+  },
+  {
+   "t": "2026-12-01T21:37:34.582Z",
+   "source": "resume"
+  },
+  {
+   "t": "2026-12-01T21:45:21.772Z",
+   "source": "resume"
+  },
+  {
+   "t": "2026-12-01T21:53:25.880Z",
+   "source": "resume"
+  },
+  {
+   "t": "2026-12-01T22:16:28.345Z",
+   "source": "resume"
+  },
+  {
+   "t": "2026-12-01T22:24:01.641Z",
+   "source": "resume"
+  },
+  {
+   "t": "2026-12-01T23:01:49.139Z",
+   "source": "resume"
+  },
+  {
+   "t": "2026-12-01T23:34:32.135Z",
+   "source": "resume"
+  },
+  {
+   "t": "2026-12-01T23:42:28.078Z",
+   "source": "resume"
+  },
+  {
+   "t": "2026-12-01T23:58:29.192Z",
+   "source": "resume"
+  },
+  {
+   "t": "2026-12-02T00:18:28.377Z",
+   "source": "resume"
+  },
+  {
+   "t": "2026-12-02T00:59:40.631Z",
+   "source": "resume"
+  },
+  {
+   "t": "2026-12-02T01:33:55.550Z",
+   "source": "resume"
+  },
+  {
+   "t": "2026-12-02T02:00:45.749Z",
+   "source": "resume"
+  },
+  {
+   "t": "2026-12-02T02:36:58.530Z",
+   "source": "resume"
+  },
+  {
+   "t": "2026-12-02T03:07:58.522Z",
+   "source": "resume"
+  },
+  {
+   "t": "2026-12-02T03:27:19.826Z",
+   "source": "resume"
+  },
+  {
+   "t": "2026-12-02T03:32:52.378Z",
+   "source": "resume"
+  },
+  {
+   "t": "2026-12-02T10:37:48.522Z",
+   "source": "resume"
+  }
+ ],
+ "compactions": {
+  "count": 1,
+  "re_anchored": 1
+ },
+ "tool_calls": {
+  "total": 298,
+  "by_kind": {
+   "connector": 76,
+   "read": 86,
+   "shell": 136
+  }
+ },
+ "policies_executed": {
+  "R6": 1
+ },
+ "policies_instrumented": [
+  "R2",
+  "R3",
+  "R4",
+  "R5",
+  "R6",
+  "R7",
+  "R8",
+  "R9"
+ ],
+ "mandate": {
+  "actions": 297,
+  "commits": [
+   {
+    "sha": "5265b3a",
+    "subject": "cl-6.abp@PrompTugal.dinis: draft P38 (Lisboa step two, part one), policy v1.7.60",
+    "files": 59
+   },
+   {
+    "sha": "ae83e99",
+    "subject": "cl-6.abp@PrompTugal.dinis: draft P37 (Loule step two), policy v1.7.59",
+    "files": 59
+   },
+   {
+    "sha": "6575b8c",
+    "subject": "cl-6.abp@PrompTugal.dinis: remove algarvetechhub.com from Loule's P36 list (class D), policy v1.7.58",
+    "files": 59
+   },
+   {
+    "sha": "b84eae4",
+    "subject": "cl-6.abp@PrompTugal.dinis: apply P36 (robots.txt reads for Lisboa and Loule), policy v1.7.57",
+    "files": 60
+   },
+   {
+    "sha": "4931565",
+    "subject": "cl-6.abp@PrompTugal.dinis: draft P36 (Lisboa and Loule robots.txt reads), policy v1.7.56",
+    "files": 59
+   },
+   {
+    "sha": "bc1cf31",
+    "subject": "cl-6.abp@PrompTugal.dinis: draft P35 (curator robots.txt reads), policy v1.7.55",
+    "files": 59
+   },
+   {
+    "sha": "21f8cf9",
+    "subject": "cl-6.abp@PrompTugal.dinis: draft P34 (pin rotation for two region leads), policy v1.7.54",
+    "files": 59
+   },
+   {
+    "sha": "6929e42",
+    "subject": "cl-6.abp@PrompTugal.dinis: draft P33 (batch 2 addendum to P32), policy v1.7.53",
+    "files": 59
+   },
+   {
+    "sha": "dde02e4",
+    "subject": "cl-6.abp@PrompTugal.dinis: P32 final with security's three conditions, policy v1.7.52",
+    "files": 59
+   },
+   {
+    "sha": "dbce5c4",
+    "subject": "cl-6.abp@PrompTugal.dinis: draft five town roles (not active), policy v1.7.51",
+    "files": 59
+   },
+   {
+    "sha": "4386ba1",
+    "subject": "cl-6.abp@PrompTugal.dinis: draft P32 (batch 1 of the sourced-local-news mode), policy v1.7.50",
+    "files": 59
+   },
+   {
+    "sha": "9c80663",
+    "subject": "cl-6.abp@PrompTugal.dinis: log editor's 44-source read and ruling",
+    "files": 1
+   },
+   {
+    "sha": "395ef0e",
+    "subject": "cl-6.abp@PrompTugal.dinis: P30 narrowed to two verified pages, P31 split for TML, policy v1.7.49",
+    "files": 59
+   },
+   {
+    "sha": "b7f7e69",
+    "subject": "cl-6.abp@PrompTugal.dinis: draft P30 (researcher reads three named pages), policy v1.7.48",
+    "files": 59
+   },
+   {
+    "sha": "69d468b",
+    "subject": "cl-6.abp@PrompTugal.dinis: ruling on cl-6.dev carrying key entries",
+    "files": 1
+   },
+   {
+    "sha": "8776962",
+    "subject": "cl-6.abp@PrompTugal.dinis: draft P29 (Faro feeds), log findings, policy v1.7.47",
+    "files": 59
+   },
+   {
+    "sha": "cf561b0",
+    "subject": "cl-6.abp@PrompTugal.dinis: log editor's apt install, no host added",
+    "files": 1
+   },
+   {
+    "sha": "ffa64bc",
+    "subject": "cl-6.abp@PrompTugal.dinis: ruling on the three places' RSS host reads",
+    "files": 1
+   },
+   {
+    "sha": "be4853e",
+    "subject": "cl-6.abp@PrompTugal.dinis: log editor-in-chief start record, no policy change",
+    "files": 1
+   },
+   {
+    "sha": "0f10a59",
+    "subject": "cl-6.abp@PrompTugal.dinis: cl-6.algarve and cl-6.lvt active from record 2864300, policy v1.7.46",
+    "files": 59
+   },
+   {
+    "sha": "0e9117a",
+    "subject": "cl-6.abp@PrompTugal.dinis: draft region leads cl-6.algarve and cl-6.lvt (not active), policy v1.7.45",
+    "files": 57
+   },
+   {
+    "sha": "4a547a6",
+    "subject": "cl-6.abp@PrompTugal.dinis: cl-6.search active (own home only, no host), policy v1.7.44",
+    "files": 57
+   },
+   {
+    "sha": "28a9499",
+    "subject": "cl-6.abp@PrompTugal.dinis: draft cl-6.search and P28 (not active), exclusive host note, policy v1.7.43",
+    "files": 56
+   },
+   {
+    "sha": "53be4c7",
+    "subject": "cl-6.abp@PrompTugal.dinis: log data.london attach and push outside its grant",
+    "files": 1
+   },
+   {
+    "sha": "d598a0a",
+    "subject": "cl-6.abp@PrompTugal.dinis: P27 key file path is site/keys/cl-6.<role>.json, policy v1.7.42",
+    "files": 56
+   },
+   {
+    "sha": "a8a43bf",
+    "subject": "cl-6.abp@PrompTugal.dinis: remove an unsourced time from P27 text, policy v1.7.41",
+    "files": 56
+   },
+   {
+    "sha": "ada3c78",
+    "subject": "cl-6.abp@PrompTugal.dinis: apply P27 (six website roles publish own key entry), policy v1.7.40",
+    "files": 57
+   },
+   {
+    "sha": "5d37e72",
+    "subject": "cl-6.abp@PrompTugal.dinis: draft P27 (six website roles publish own key entry), policy v1.7.39",
+    "files": 56
+   },
+   {
+    "sha": "54c9ce2",
+    "subject": "cl-6.abp@PrompTugal.dinis: log answers on stashes and the place sync",
+    "files": 1
+   },
+   {
+    "sha": "38b0558",
+    "subject": "cl-6.abp@PrompTugal.dinis: apply P26 (one add_repo at successor start for seven roles), policy v1.7.38",
+    "files": 57
+   },
+   {
+    "sha": "bf3e37d",
+    "subject": "cl-6.abp@PrompTugal.dinis: new decisions key confirmed by Dinis, draft P26 (add_repo for successors), policy v1.7.37",
+    "files": 56
+   },
+   {
+    "sha": "0c76dc5",
+    "subject": "cl-6.abp@PrompTugal.dinis: hold records from the new decisions key until verified",
+    "files": 1
+   },
+   {
+    "sha": "3a54331",
+    "subject": "cl-6.abp@PrompTugal.dinis: places record revision 3, security's conditions, policy v1.7.36",
+    "files": 56
+   },
+   {
+    "sha": "708030b",
+    "subject": "cl-6.abp@PrompTugal.dinis: roles cl-6.place.loule, .faro, .lisboa from record c1d0fb2, policy v1.7.35",
+    "files": 56
+   },
+   {
+    "sha": "ce68f27",
+    "subject": "cl-6.abp@PrompTugal.dinis: ruling on cl-6.london wake (R4)",
+    "files": 1
+   },
+   {
+    "sha": "d71ec32",
+    "subject": "cl-6.abp@PrompTugal.dinis: cl-6.london active, place.london adds News__London, policy v1.7.34",
+    "files": 54
+   },
+   {
+    "sha": "ee9bf1f",
+    "subject": "cl-6.abp@PrompTugal.dinis: draft cl-6.london (not active), policy v1.7.33",
+    "files": 52
+   },
+   {
+    "sha": "e377cd2",
+    "subject": "cl-6.abp@PrompTugal.dinis: fix key-branch PR condition text for eight section roles, policy v1.7.32",
+    "files": 52
+   },
+   {
+    "sha": "1b1fe4d",
+    "subject": "cl-6.abp@PrompTugal.dinis: log joint ruling with security and the re-sign ruling",
+    "files": 1
+   },
+   {
+    "sha": "50b75fe",
+    "subject": "cl-6.abp@PrompTugal.dinis: ruling on cl-6.higgsfield writes in the website",
+    "files": 1
+   },
+   {
+    "sha": "b86d2d4",
+    "subject": "cl-6.abp@PrompTugal.dinis: ruling on cl-6.video key entry in board/keys.json",
+    "files": 1
+   },
+   {
+    "sha": "c5cf92f",
+    "subject": "cl-6.abp@PrompTugal.dinis: narrow cl-6.higgsfield writes to higgsfield/**, policy v1.7.31",
+    "files": 52
+   },
+   {
+    "sha": "134419d",
+    "subject": "cl-6.abp@PrompTugal.dinis: cells record revision 2 (higgsfield home), policy v1.7.30",
+    "files": 52
+   },
+   {
+    "sha": "ea97c1d",
+    "subject": "cl-6.abp@PrompTugal.dinis: roles cl-6.homepage, cl-6.video, cl-6.higgsfield from record f78e579, policy v1.7.29",
+    "files": 52
+   },
+   {
+    "sha": "a5a4645",
+    "subject": "cl-6.abp@PrompTugal.dinis: ruling on maestro.c trigger (R4) and key-rotation order",
+    "files": 1
+   },
+   {
+    "sha": "6255777",
+    "subject": "cl-6.abp@PrompTugal.dinis: ruling on the ws-citations baseline path (stays with dev), 415a2968f logged as a gap",
+    "files": 1
+   },
+   {
+    "sha": "771550b",
+    "subject": "cl-6.abp@PrompTugal.dinis: log the observability role-holder record",
+    "files": 1
+   },
+   {
+    "sha": "b00c455",
+    "subject": "cl-6.abp@PrompTugal.dinis: cl-6.social focus cites the new record, policy v1.7.28",
+    "files": 49
+   },
+   {
+    "sha": "a89043c",
+    "subject": "cl-6.abp@PrompTugal.dinis: cl-6.social is a role, policy v1.7.27 (record 63d32cc, security passed)",
+    "files": 49
+   }
+  ]
+ },
+ "reach": {
+  "attempts": 1,
+  "blocked": 0,
+  "observed": 1,
+  "denied": [
+   {
+    "t": "2026-12-01T21:45:27.216Z",
+    "tool": "Bash",
+    "rule": "R6",
+    "kind": "shell",
+    "target_chars": 627,
+    "target_sha256": "0f51465a6f7d4467"
+   }
+  ]
+ },
+ "breaches": [],
+ "counts": {
+  "requests": 90,
+  "tool_calls": 298,
+  "in_mandate": 297,
+  "out_of_mandate": 1,
+  "attempts": 1,
+  "breaches": 0
+ }
+}
