@@ -1,7 +1,7 @@
 {
  "licence": "Code Apache-2.0, text CC BY 4.0; adapted from the ABP starter kit (https://sovereignwebsite.ai/abp/kit/) and the PrompTugal policy v1.20.1",
  "about": "The Agent Behaviour Policies of Dinis Cruz's cl-6 PrompTugal agents (Claude account 6, account F), as data: deny by default, one grant per agent. Read by .claude/hooks/abp.mjs. Only cl-6.abp edits this file; a relaxation only at Dinis Cruz's word. It sits beside the PrompTugal policy (PrompTugal__News__Website board/abp/policies.json v1.20.1, observe mode), which names no cl-6 agent; the GitHub and AWS side is cl-6.infra's (PrompTugal__IaC policy/abp.json).",
- "version": "1.7.55",
+ "version": "1.7.56",
  "operator": "Dinis Cruz",
  "kept_by": "cl-6.abp",
  "identity": {
@@ -2601,6 +2601,24 @@
      "expires 2026-12-09T23:59:59Z"
     ],
     "needs": "cl-6.security's read; cl-6.rights' view on reading the robots files; Dinis's own words by reference to this grant_text at a commit (via cl-6.decisions) or in my session; nothing applied",
+    "status": "proposed, nothing applied"
+   },
+   {
+    "id": "P36",
+    "since": "2026-12-02",
+    "role": "cl-6.place.lisboa and cl-6.place.loule",
+    "proposal": "network, step one of the sourced-local-news mode for two place agents: robots.txt URLs only, GET only, so rights can class each host with its robots in hand",
+    "grant_text": "cl-6.place.lisboa may make one GET request, and only GET, to each of exactly these three robots.txt URLs, once each per run: https://www.ulisboa.pt/robots.txt; https://www.ccdr-lvt.pt/robots.txt; https://unicornfactorylisboa.com/robots.txt. cl-6.place.loule may do the same for exactly these ten: https://diariodarepublica.pt/robots.txt; https://www.ine.pt/robots.txt; https://dados.gov.pt/robots.txt; https://www.wikidata.org/robots.txt; https://nera.pt/robots.txt; https://www.ccdr-alg.pt/robots.txt; https://algarvemarathon.com/robots.txt; https://algarvetechhub.com/robots.txt; https://www.vilamoura.net/robots.txt; https://www.louledesporto.com/robots.txt. Nothing else on any of these hosts: no page, feed, sitemap, API or listing, no link followed, no redirect to another host (a redirect is a gap, not followed), no search, no login, no browser, fetch service or web search tool. Each sends an honest user agent that names the project and its public site only. Each keeps from each file only notes of the disallow groups (whether the host names Claude, anthropic-ai, ClaudeBot, Claude-Web or Claude-User, a Content-Signal line, a Crawl-delay, a sitemap line) and the read date, in its own home; not a copy of the file. Each lists every host in its run report. Expires 2026-12-09T23:59:59Z.",
+    "evidence": "cl-6.place.lisboa (2 Dec 03:36Z, relayed, in its message to me) and cl-6.place.loule (03:36Z, same): host lists in their own words. Left out of Lisboa's: tecnico.ulisboa.pt (rights ruled it class C, link-only, in lets-batch-1.md at c91d80b: a robots read serves no purpose); www.lisboa.pt, iscte-iul.pt, unl.pt, inesc-id.pt (not requested; lisboa.pt names Claude in its robots). Left out of Loule's: every API and page URL (indicator API of INE, wikidata w/api.php, nera feed, algarvemarathon.com/en/, home pages) until robots and rights' classes are known; cm-loule.pt, loule.pt, visitloule.com, louleconcelhoglobal.pt, cineteatrolouletano.pt (refused, per Loule). I have read none of the ten robots files; the spellings are the agents'",
+    "would_change": "two place agents' network.allow (13 exact robots.txt URLs): a network widening, Dinis's alone; the phase is capture",
+    "conditions": [
+     "robots.txt only; any other path is a finding",
+     "GET once each; no redirect followed",
+     "notes of the disallow groups, not a copy",
+     "step two (feeds, sitemaps, listings by exact URL) is a later proposal per host after rights' class",
+     "expires 2026-12-09T23:59:59Z"
+    ],
+    "needs": "cl-6.security's read; cl-6.rights' view; Dinis's own words by reference to this grant_text at a commit (via cl-6.decisions) or in my session; nothing applied",
     "status": "proposed, nothing applied"
    }
   ]
