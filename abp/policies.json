@@ -1,7 +1,7 @@
 {
  "licence": "Code Apache-2.0, text CC BY 4.0; adapted from the ABP starter kit (https://sovereignwebsite.ai/abp/kit/) and the PrompTugal policy v1.20.1",
  "about": "The Agent Behaviour Policies of Dinis Cruz's cl-6 PrompTugal agents (Claude account 6, account F), as data: deny by default, one grant per agent. Read by .claude/hooks/abp.mjs. Only cl-6.abp edits this file; a relaxation only at Dinis Cruz's word. It sits beside the PrompTugal policy (PrompTugal__News__Website board/abp/policies.json v1.20.1, observe mode), which names no cl-6 agent; the GitHub and AWS side is cl-6.infra's (PrompTugal__IaC policy/abp.json).",
- "version": "1.7.65",
+ "version": "1.7.66",
  "operator": "Dinis Cruz",
  "kept_by": "cl-6.abp",
  "identity": {
@@ -2041,7 +2041,61 @@
    "model": "sonnet",
    "first_prompt_must_state": "its grant (abp/cl-6.reader.md): its own home only; no connector, no posting, no add_repo, no session, no schedule, no sub-agent, no website write; hosts only as P40 grants once in force (until then github.com only); client name PrompTugalReader/0.1 (+https://promptugal.news) only; robots groups naming Claude obeyed; a refusal is a gap; its own key alone first in its own home with a local signer",
    "started_by": "cl-6.maestro, in its own session on Dinis's word (R4); this entry is the grant, not the start; the session waits for its home (IaC, Dinis's merge); no wake",
-   "authority": "record 2026-12-02__reader-start (9f43614, SovereignWebsite/Site__Agent__Decisions): signature verified against the cl-6.decisions key confirmed by Dinis in my session, revoked.json empty; Dinis's own words with session and event_uuid (17725d1d-21e8-4c32-8b72-1d55e736ed42, cl-6.maestro's session, 2026-12-02T12:04:15Z): \"start cl-6.reader on Sonnet, its own home, for the batch 2 pass\"; not covered: the access grant (P40: Dinis's yes in my session and rights), the home repository, a wake"
+   "authority": "record 2026-12-02__reader-start (9f43614, SovereignWebsite/Site__Agent__Decisions): signature verified against the cl-6.decisions key confirmed by Dinis in my session, revoked.json empty; Dinis's own words with session and event_uuid (17725d1d-21e8-4c32-8b72-1d55e736ed42, cl-6.maestro's session, 2026-12-02T12:04:15Z): \"start cl-6.reader on Sonnet, its own home, for the batch 2 pass\"; not covered: the access grant (P40: Dinis's yes in my session and rights), the home repository, a wake",
+   "network": {
+    "allow": [
+     "https://query.wikidata.org/sparql",
+     "https://pt.wikipedia.org/w/api.php",
+     "https://en.wikipedia.org/w/api.php",
+     "https://overpass-api.de/api/interpreter",
+     "https://cordis.europa.eu/robots.txt",
+     "https://cordis.europa.eu/data/cordis-HORIZONprojects-csv.zip",
+     "https://cordis.europa.eu/data/cordis-h2020projects-csv.zip",
+     "https://kohesio.ec.europa.eu/robots.txt",
+     "https://kohesio.ec.europa.eu/en/data",
+     "https://dados.gov.pt/api/1/datasets/ (q=<town>, page_size=50)",
+     "https://dados.gov.pt/api/1/datasets/<id>/",
+     "https://diariodarepublica.pt/robots.txt",
+     "https://repositorium.sdum.uminho.pt/robots.txt",
+     "https://repositorium.sdum.uminho.pt/oai/request (verb=ListRecords, metadataPrefix=oai_dc, from=2026-01-01)",
+     "https://repositorio-aberto.up.pt/robots.txt",
+     "https://repositorio-aberto.up.pt/oai/request (verb=ListRecords, metadataPrefix=oai_dc, from=2026-01-01)",
+     "https://ria.ua.pt/robots.txt",
+     "https://ria.ua.pt/oai/request (verb=ListRecords, metadataPrefix=oai_dc, from=2026-01-01)",
+     "https://estudogeral.uc.pt/robots.txt",
+     "https://estudogeral.uc.pt/oai/request (verb=ListRecords, metadataPrefix=oai_dc, from=2026-01-01)",
+     "https://dspace.uevora.pt/robots.txt",
+     "https://dspace.uevora.pt/oai/request (verb=ListRecords, metadataPrefix=oai_dc, from=2026-01-01)",
+     "https://sapientia.ualg.pt/robots.txt",
+     "https://sapientia.ualg.pt/oai/request (verb=ListRecords, metadataPrefix=oai_dc, from=2026-01-01)",
+     "https://repositorio.ul.pt/robots.txt",
+     "https://repositorio.ul.pt/oai/request (verb=ListRecords, metadataPrefix=oai_dc, from=2026-01-01)",
+     "https://run.unl.pt/robots.txt",
+     "https://run.unl.pt/oai/request (verb=ListRecords, metadataPrefix=oai_dc, from=2026-01-01)",
+     "https://ubibliorum.ubi.pt/robots.txt",
+     "https://ubibliorum.ubi.pt/oai/request (verb=ListRecords, metadataPrefix=oai_dc, from=2026-01-01)",
+     "https://digituma.uma.pt/robots.txt",
+     "https://digituma.uma.pt/oai/request (verb=ListRecords, metadataPrefix=oai_dc, from=2026-01-01)",
+     "https://repositorio.uac.pt/robots.txt",
+     "https://repositorio.uac.pt/oai/request (verb=ListRecords, metadataPrefix=oai_dc, from=2026-01-01)",
+     "https://repositorio.ipv.pt/robots.txt",
+     "https://repositorio.ipv.pt/oai/request (verb=ListRecords, metadataPrefix=oai_dc, from=2026-01-01)",
+     "https://iconline.ipleiria.pt/robots.txt",
+     "https://iconline.ipleiria.pt/oai/request (verb=ListRecords, metadataPrefix=oai_dc, from=2026-01-01)",
+     "https://repositorio.utad.pt/robots.txt",
+     "https://repositorio.utad.pt/oai/request (verb=ListRecords, metadataPrefix=oai_dc, from=2026-01-01)"
+    ],
+    "rules": [
+     "GET only, client name 'PrompTugalReader/0.1 (+https://promptugal.news)' and nothing else in the user agent",
+     "limits: Wikidata 4 queries per town (56 in all) 5 s apart, never Q5; Wikipedia 300 requests per wiki 5 s apart, no person article; Overpass 14 queries 30 s apart, tags only; dados.gov.pt 14 searches and 200 records, 1 request a second, resources only of CC0, CC BY, OGL, ODbL or CC BY-SA datasets, at most 50 and under 20 MB; repositories at most 20 pages each, 2 s apart",
+     "no other URL or host, no link followed, no redirect to another host, no login, no form, no browser, fetch service or web search tool; no single act of the Diario da Republica and no terms page (a further proposal by exact URL)",
+     "robots.txt groups for * and every group naming Claude obeyed (CORDIS: no xml, pdf or rtf path); a refusal, 403, challenge or reset is a gap, never worked round",
+     "keeps only what rights ruled per host (register 686a463): Wikipedia text with title, link, CC BY-SA 4.0 and a note of change; OSM data in its own file credited '© OpenStreetMap contributors'; open-licence datasets with publisher, licence and read date; repository abstracts only where the item's rights field is CC BY, CC0 or CC BY-SA; no person, no private contact, no logo or image",
+     "overpass-api.de, cordis.europa.eu, kohesio.ec.europa.eu, the repositories and diariodarepublica.pt: the parts rights did not read start only after rights or a person confirms them in the register",
+     "lists every request in searches.json and its run report"
+    ],
+    "authority": "P40 (policies.json at 1460b53fa73838213290d2b4556b2311e86b89f4): Dinis Cruz, typed in cl-6.abp's own session, 2 Dec 2026, time not shown to me, before my apply: \"yes to P40 as written in policies.json at commit 1460b53fa73838213290d2b4556b2311e86b89f4\"; the grant_text at that commit is the one in force, unchanged; one pass; expires 2026-12-09T23:59:59Z; takes effect when the home exists and the session starts"
+   }
   },
   "cl-6.site": {
    "focus": "the structure of the public website other than the home page (navigation, section pages, area pages): it plans what those pages show and in what order, reviews them, and sends briefs to the agents that own the work (cl-6.dev builds and writes the code and data/site/nav.json, cl-6.designer designs, the correspondent and section agents write content, cl-6.editor decides what is news); cl-6.homepage keeps the home page; the home page itself is excluded from this role",
@@ -2757,7 +2811,7 @@
      "a start record for cl-6.reader quoting Dinis's words (R4), and its home to exist, before any read"
     ],
     "needs": "cl-6.security's read; Dinis's own words by reference to this grant_text at a commit (via cl-6.decisions) or in my session; the role cl-6.reader active; nothing applied",
-    "status": "proposed, nothing applied"
+    "status": "applied (Dinis's own words in cl-6.abp's session, 2 Dec 2026), policy v1.7.66; cl-6.security's read had been asked; in force when the reader's home exists and its session starts; the parts rights did not read wait for confirmation"
    }
   ]
  },
@@ -3117,6 +3171,19 @@
     "the start of cl-6.site"
    ],
    "verified": "signatures good (cl-6.decisions key confirmed by Dinis); revoked.json empty; his events 17725d1d and 0aba5886 read in the records"
+  },
+  {
+   "record": "P40 (by reference, 1460b53)",
+   "at": "2026-12-02T12:42Z",
+   "applied": [
+    "network.allow on cl-6.reader: the exact endpoints of P40 with its limits and rules; policy v1.7.66"
+   ],
+   "not_applied": [
+    "single Diario da Republica acts, batch-1 terms pages, any further URL",
+    "the parts rights did not read (until confirmed)",
+    "the home (IaC) and the start"
+   ],
+   "verified": "Dinis's line quotes the commit hash; grant_text at 1460b53 equals the policy's (compared by code)"
   }
  ],
  "findings": [
