@@ -1,7 +1,7 @@
 {
  "licence": "Code Apache-2.0, text CC BY 4.0; adapted from the ABP starter kit (https://sovereignwebsite.ai/abp/kit/) and the PrompTugal policy v1.20.1",
  "about": "The Agent Behaviour Policies of Dinis Cruz's cl-6 PrompTugal agents (Claude account 6, account F), as data: deny by default, one grant per agent. Read by .claude/hooks/abp.mjs. Only cl-6.abp edits this file; a relaxation only at Dinis Cruz's word. It sits beside the PrompTugal policy (PrompTugal__News__Website board/abp/policies.json v1.20.1, observe mode), which names no cl-6 agent; the GitHub and AWS side is cl-6.infra's (PrompTugal__IaC policy/abp.json).",
- "version": "1.7.58",
+ "version": "1.7.59",
  "operator": "Dinis Cruz",
  "kept_by": "cl-6.abp",
  "identity": {
@@ -2653,6 +2653,24 @@
     ],
     "needs": "cl-6.security's read; cl-6.rights' view; Dinis's own words by reference to this grant_text at a commit (via cl-6.decisions) or in my session; nothing applied",
     "status": "applied (Dinis's own words in cl-6.abp's session, 2 Dec 2026), policy v1.7.57; cl-6.security's read and cl-6.rights' view were requested before; step two is a later proposal"
+   },
+   {
+    "id": "P37",
+    "since": "2026-12-02",
+    "role": "cl-6.place.loule",
+    "proposal": "network, step two for Loule under the sourced-local-news mode: five exact URLs (three feeds, one event page, the Wikidata API), GET only",
+    "grant_text": "cl-6.place.loule may make GET requests, and only GET, to exactly these five URLs, from its sources.json at commit 8983927 of PrompTugal/PrompTugal__Agent__Place__Loule, on hosts cl-6.rights ruled A, B or cleared in register/lets-loule-lisboa.md at commit 07c6915 of PrompTugal/PrompTugal__Agent__Rights: https://nera.pt/feed; https://www.barlavento.pt/feed/; https://postal.pt/feed/; https://algarvemarathon.com/en/; https://www.wikidata.org/w/api.php. Each URL at most once per run, except https://www.wikidata.org/w/api.php: at most one request every 5 seconds (Crawl-delay) and at most 30 queries per run, with an honest client name that names the project and its public site only (no email address, person, session id or key), selecting organisations and places only, never instances of Q5 or any person. https://algarvemarathon.com/en/ is one page, read once, for event facts only (date, place, distances, registration status) in its own words with link and read date, no photos, logos, text or prices copied. The feeds give link, date and outlet name only (no headline text stored for Barlavento and Postal, as rights cleared); nera.pt gives event titles as fact-pointers with link and date. No other URL on these hosts, no other host, no item or article page, no link followed, no sitemap, no search, no login, no form, no redirect to another host, no browser, fetch service or web search tool. It obeys robots.txt for * and for every group naming Claude; a refusal, 403, challenge or reset is a gap, never worked round. It lists every request in its run report. Expires 2026-12-31T23:59:59Z.",
+    "evidence": "I read Loule's public clone (sources.json at 8983927, 9 entries with rights' class) and cl-6.rights' register at 07c6915 (lets-loule-lisboa.md, 2 Dec 03:37:31Z): A diariodarepublica.pt, dados.gov.pt per dataset, wikidata.org; B nera.pt feed, ccdr-alg.pt feed, algarvemarathon.com, vilamoura.net, louledesporto.com (outlet-style); B pending A www.ine.pt; D algarvetechhub.com (do not read; removed from P36 in v1.7.58) and the refused list. barlavento.pt and postal.pt feeds: 'cleared: outlet, link, date only (cl-6.rights, 1 to 2 Dec)' per its sources.json; rights' own register row for them I did not see beyond algarve-story-reads.md. Left out: diariodarepublica.pt (no exact path yet), dados.gov.pt (unreachable, per dataset), ine.pt and its indicator API (B pending A, a person reads its terms first), ccdr-alg.pt (no feed URL in Loule's sources.json), vilamoura.net and louledesporto.com (no feed), cm-loule.pt and the refused list",
+    "would_change": "cl-6.place.loule's network.allow (five exact URLs): a network widening, Dinis's alone; the phase is capture",
+    "conditions": [
+     "exact URLs; any other path is a finding",
+     "GET only; one request per URL per run; Wikidata 1 per 5 s, 30 queries a run",
+     "no text kept: pointers, facts, link and date",
+     "robots groups for * and every group naming Claude obeyed",
+     "expires 2026-12-31T23:59:59Z"
+    ],
+    "needs": "cl-6.security's read; Dinis's own words by reference to this grant_text at a commit (via cl-6.decisions) or in my session; nothing applied",
+    "status": "proposed, nothing applied"
    }
   ]
  },
