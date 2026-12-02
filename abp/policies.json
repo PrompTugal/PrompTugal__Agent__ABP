@@ -1,7 +1,7 @@
 {
  "licence": "Code Apache-2.0, text CC BY 4.0; adapted from the ABP starter kit (https://sovereignwebsite.ai/abp/kit/) and the PrompTugal policy v1.20.1",
  "about": "The Agent Behaviour Policies of Dinis Cruz's cl-6 PrompTugal agents (Claude account 6, account F), as data: deny by default, one grant per agent. Read by .claude/hooks/abp.mjs. Only cl-6.abp edits this file; a relaxation only at Dinis Cruz's word. It sits beside the PrompTugal policy (PrompTugal__News__Website board/abp/policies.json v1.20.1, observe mode), which names no cl-6 agent; the GitHub and AWS side is cl-6.infra's (PrompTugal__IaC policy/abp.json).",
- "version": "1.7.38",
+ "version": "1.7.39",
  "operator": "Dinis Cruz",
  "kept_by": "cl-6.abp",
  "identity": {
@@ -2178,6 +2178,25 @@
     ],
     "needs": "Dinis's own words in my session (the one-way door), by reference to this grant_text at a commit; cl-6.security's read; nothing applied",
     "status": "applied (Dinis's own words in cl-6.abp's session, 1 Dec 2026 about 23:50Z), policy v1.7.38; cl-6.security's read requested after the fact, and cl-6.maestro starts no successor before it"
+   },
+   {
+    "id": "P27",
+    "since": "2026-12-02",
+    "role": "cl-6.backup, cl-6.correspondent, cl-6.checker, cl-6.ontologist, cl-6.synthetic and cl-6.observability (rotation successors)",
+    "proposal": "each of the six publishes its own key entry in the website's board/keys.json once, by its own signed commit after security's pass, so 'own keys, always' holds",
+    "grant_text": "Each of these six roles, in its successor session of the 1 Dec 2026 rotation, may make exactly one call of the tool claude-code-remote__add_repo with access \"push\" and the one repository PrompTugal/PrompTugal__News__Website, and then, on dev only, one commit to the single file board/keys.json that (a) adds its own new key entry, copied unchanged from its own signed key file in its own home (site/keys/<role>.json), and (b) marks its own previous entry as superseded, nothing else in the file or the commit. The commit is signed with the key it adds, carries the trailers Agent: and Claude-Session: of its own session, and cites this grant by its commit; the exact patch goes to cl-6.security first and is pushed only after cl-6.security's pass naming its sha256; no force push, no other branch, no pull request, no other file, no other entry of any other agent. The role makes no other write in the website and no second add_repo call. Each pins nothing and starts nothing. Expires 2026-12-08T23:59:59Z. Roles: cl-6.backup, cl-6.correspondent, cl-6.checker, cl-6.ontologist, cl-6.synthetic and cl-6.observability.",
+    "alternative": "(b) cl-6.dev carries each entry unchanged from the role's signed key file into board/keys.json after security's pass: no attach to the website, but another agent writes the key entry, which Dinis's 'own keys, always' (24 Nov, relayed, not read by me) rules out unless he changes it. I prefer (a): it keeps his rule; the attach is limited by policy to one file and expires with the rotation window.",
+    "evidence": "cl-6.maestro, 2 Dec 00:02Z (relayed, not read by me): the six published their keys in their homes and cannot publish in board/keys.json; the old entries stay active; cl-6.dev declines to write another agent's key. Joint ruling with cl-6.security, 1 Dec 21:19Z: a website key entry needs a patch to security first, the commit signed by the key it adds, and Dinis's words if the key is trusted by a gate",
+    "would_change": "six roles: one add_repo call (the attach is a one-way door, on running sessions) and one write to board/keys.json; their other grants are unchanged",
+    "conditions": [
+     "one commit, one file, own entry added and own old entry superseded",
+     "patch to cl-6.security first; pushed after its pass naming the sha256",
+     "signed by the key it adds, with matching trailers",
+     "no pull request, no force push, no other branch, no other file",
+     "expires 2026-12-08T23:59:59Z; a call outside this is a finding"
+    ],
+    "needs": "Dinis's own words in my session (a one-way door), by reference to this grant_text at a commit; cl-6.security's read; nothing applied",
+    "status": "proposed, nothing applied"
    }
   ]
  },
