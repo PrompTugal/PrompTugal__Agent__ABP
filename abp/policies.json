@@ -1,7 +1,7 @@
 {
  "licence": "Code Apache-2.0, text CC BY 4.0; adapted from the ABP starter kit (https://sovereignwebsite.ai/abp/kit/) and the PrompTugal policy v1.20.1",
  "about": "The Agent Behaviour Policies of Dinis Cruz's cl-6 PrompTugal agents (Claude account 6, account F), as data: deny by default, one grant per agent. Read by .claude/hooks/abp.mjs. Only cl-6.abp edits this file; a relaxation only at Dinis Cruz's word. It sits beside the PrompTugal policy (PrompTugal__News__Website board/abp/policies.json v1.20.1, observe mode), which names no cl-6 agent; the GitHub and AWS side is cl-6.infra's (PrompTugal__IaC policy/abp.json).",
- "version": "1.7.63",
+ "version": "1.7.64",
  "operator": "Dinis Cruz",
  "kept_by": "cl-6.abp",
  "identity": {
@@ -2706,6 +2706,25 @@
      "the Editor decides what is shown; dev builds"
     ],
     "needs": "Dinis's own words by reference to this grant_text at a commit (via cl-6.decisions) or in my session; cl-6.security's read; nothing applied",
+    "status": "withdrawn by me, 2 Dec 12:05Z: Dinis said (relayed by cl-6.maestro, about 12:04Z in its session) that cl-6.homepage stays focused on the home page and a cl-6.site takes the rest of the site; see draft_roles.cl-6.site"
+   },
+   {
+    "id": "P40",
+    "since": "2026-12-02",
+    "role": "cl-6.reader (draft role, one pass, batch 2: content-licensed sources, 14 towns)",
+    "proposal": "network: exact endpoints and per-run limits for the batch-2 pass (class A hosts), for one named reader",
+    "grant_text": "cl-6.reader, one named reader for one pass, may make GET requests, and only GET, with the client name 'PrompTugalReader/0.1 (+https://promptugal.news)' and nothing else in the user agent, to exactly these endpoints (the Editor's file strategy/2026-12-02__batch-2-endpoints.json at commit 2837876 of PrompTugal/PrompTugal__Agent__Editor, hosts ruled class A in register/lets-content-licensed.md at commit 686a463 of PrompTugal/PrompTugal__Agent__Rights): (1) https://query.wikidata.org/sparql, the three templates of that file (resolve municipality, organisations, institutions), never instances of Q5, at most 4 queries per town and 56 in all, 5 seconds apart; (2) https://pt.wikipedia.org/w/api.php and https://en.wikipedia.org/w/api.php, action=query with extracts, info and pageprops for the town article and the organisation articles found on Wikidata, never a person article, at most 300 requests per wiki, 5 seconds apart; (3) https://overpass-api.de/api/interpreter, one query per town (14), 30 seconds apart, the template of that file, tags only; (4) https://cordis.europa.eu/robots.txt, https://cordis.europa.eu/data/cordis-HORIZONprojects-csv.zip and https://cordis.europa.eu/data/cordis-h2020projects-csv.zip; (5) https://kohesio.ec.europa.eu/robots.txt and https://kohesio.ec.europa.eu/en/data, and no other URL on that host; (6) https://dados.gov.pt/api/1/datasets/ with q=<town name> and page_size=50, one search per town (14), and https://dados.gov.pt/api/1/datasets/<id>/ for at most 200 records, one request a second; resources only of datasets whose own licence line is CC0, CC BY, OGL, ODbL or CC BY-SA, at most 50 and under 20 MB each; (7) for each of these fourteen open-access repositories, first https://<host>/robots.txt, then https://<host>/oai/request with verb=ListRecords, metadataPrefix=oai_dc and from=2026-01-01, at most 20 pages per repository, 2 seconds apart: repositorium.sdum.uminho.pt, repositorio-aberto.up.pt, ria.ua.pt, estudogeral.uc.pt, dspace.uevora.pt, sapientia.ualg.pt, repositorio.ul.pt, run.unl.pt, ubibliorum.ubi.pt, digituma.uma.pt, repositorio.uac.pt, repositorio.ipv.pt, iconline.ipleiria.pt, repositorio.utad.pt; (8) https://diariodarepublica.pt/robots.txt only. Nothing else: no other URL or host, no link followed, no search outside the endpoints above, no login, no form, no redirect to another host, no browser, fetch service or web search tool, no batch-1 official site, no single act of the Diario da Republica, no terms page (those need a further proposal by exact URL). robots.txt groups for * and for every group naming Claude are obeyed (CORDIS: no xml, pdf or rtf path); a refusal, 403, challenge or reset is a gap, never worked round. It keeps only what rights ruled for each host: Wikipedia text with title, link, CC BY-SA 4.0 and a note of change; OpenStreetMap data in its own file credited '© OpenStreetMap contributors'; open-licence datasets with publisher, licence and read date; repository abstracts only where the item's own rights field is CC BY, CC0 or CC BY-SA; no person, no private contact, no logo or image. Each of overpass-api.de, cordis.europa.eu, kohesio.ec.europa.eu, rcaap repositories and diariodarepublica.pt (the parts cl-6.rights did not read) starts only after cl-6.rights or a person confirms its legal notice in the register. It lists every request in searches.json and its run report. Expires 2026-12-09T23:59:59Z.",
+    "evidence": "I read the Editor's endpoint file at 2837876 and cl-6.rights' register 686a463 (lets-content-licensed.md, 2 Dec 11:46:35Z): all eight sources class A (Wikidata CC0; Wikipedia CC BY-SA 4.0; Overpass/OSM ODbL; CORDIS and Kohesio EU reuse, to confirm; dados.gov.pt per dataset; RCAAP per item; Diario da Republica official acts). Rights did NOT read overpass-api.de, rcaap.pt, kohesio's and CORDIS's legal notices (unreachable or script-rendered): those parts need confirmation by a person or a reachable agent, which the grant makes a condition. Left out as open-ended: single Diario da Republica acts (paths unknown), the 34 batch-1 terms pages (found at run time), and any further Kohesio URL. cl-6.reader is cl-6.maestro's relay (2 Dec 12:05Z, Dinis about 12:00Z in maestro's session, not read by me); its home PrompTugal__Agent__Reader is asked of cl-6.infra, not yet seen",
+    "would_change": "the reader's network.allow (about forty exact endpoints): a network widening, Dinis's alone; the phase is capture",
+    "conditions": [
+     "exact endpoints; any other path or host is a finding",
+     "GET only; per-run limits as written",
+     "rights' class conditions kept (share-alike, ODbL file separate, open-licence datasets only)",
+     "the parts rights did not read start only after confirmation",
+     "one pass; expires 2026-12-09T23:59:59Z",
+     "a start record for cl-6.reader quoting Dinis's words (R4), and its home to exist, before any read"
+    ],
+    "needs": "cl-6.security's read; Dinis's own words by reference to this grant_text at a commit (via cl-6.decisions) or in my session; the role cl-6.reader active; nothing applied",
     "status": "proposed, nothing applied"
    }
   ]
@@ -3644,6 +3663,36 @@
      ],
      "authority": "P32 (policies.json at dde02e4a2ad97a0a879521ab195ed09bf09fb765): Dinis Cruz, typed in cl-6.abp's own session, 2 Dec 2026, time not shown to me, before 11:43:27Z (my apply): \"yes to P32 as written in policies.json at commit dde02e4a2ad97a0a879521ab195ed09bf09fb765\"; the grant_text at that commit is the one in force, unchanged; expires 2026-12-31T23:59:59Z; the grant takes effect for a town agent only when that role is active (start record, R4) | P33 (policies.json at 6929e42441a39c44b8bb08cc3e04fb06c32e7134): Dinis Cruz, typed in cl-6.abp's own session, 2 Dec 2026, time not shown to me, before my apply: \"yes to P33 as written in policies.json at commit 6929e42441a39c44b8bb08cc3e04fb06c32e7134\"; the grant_text at that commit is the one in force, unchanged; every P32 rule applies; expires 2026-12-31T23:59:59Z; takes effect when the role is active (start record, R4)"
     }
+   },
+   "cl-6.reader": {
+    "focus": "the reader of the batch-2 pass: GET-only reads of the class A content-licensed sources listed in P40 (Wikidata, Wikipedia API, Overpass, CORDIS, Kohesio, dados.gov.pt, open-access repositories, Diario da Republica robots), one pass for the fourteen towns, written into its own home as dated, sourced records with their licence lines; Sonnet; hosts only under P40 once in force",
+    "writes": [
+     "**"
+    ],
+    "writes_note": "'**' means inside its own home PrompTugal/PrompTugal__Agent__Reader only; the common protected paths still apply; no .github/**",
+    "subagents": false,
+    "repos": [
+     "PrompTugal/PrompTugal__Agent__Reader"
+    ],
+    "never": "uses any connector, posts or sends anything outside, attaches a repository (no add_repo), starts a session or a scheduled task, uses a sub-agent, writes outside its own home, writes any website file or board/keys.json (its key goes in its own home, site/keys/<role>.json, alone in its first commit), writes any workflow or .github file, holds a key or token anywhere, reads a host beyond github.com except under a proposal in force, works round a refusal, names a private person, publishes data whose licence is unclear; no browser, fetch service or web search tool; no new host",
+    "model": "sonnet",
+    "not_active": "DRAFT: nothing applies until a signed cl-6.decisions start record quotes Dinis's own words (session and event_uuid) naming this agent and its home; then the role moves to roles in one step. The home is asked of cl-6.infra and may not exist yet. cl-6.maestro's relay (2 Dec 12:05Z), not read from a record",
+    "first_prompt_must_state": "its grant (abp/cl-6.reader.md): its own home only; no connector, no posting, no add_repo, no session, no schedule, no sub-agent, no website write; hosts only as P40 grants once in force (until then github.com only); client name PrompTugalReader/0.1 (+https://promptugal.news) only; robots groups naming Claude obeyed; a refusal is a gap; its own key alone first in its own home with a local signer"
+   },
+   "cl-6.site": {
+    "focus": "the structure of the public website other than the home page (navigation, section pages, area pages): it plans what those pages show and in what order, reviews them, and sends briefs to the agents that own the work (cl-6.dev builds and writes the code and data/site/nav.json, cl-6.designer designs, the correspondent and section agents write content, cl-6.editor decides what is news); cl-6.homepage keeps the home page; the home page itself is excluded from this role",
+    "writes": [
+     "**"
+    ],
+    "writes_note": "'**' means inside its own home PrompTugal/PrompTugal__Agent__Site only; the common protected paths still apply; no .github/**. It holds no website write: the website's pages reach the site only through the roles that already hold those writes (the same access as cl-6.homepage: none)",
+    "subagents": false,
+    "repos": [
+     "PrompTugal/PrompTugal__Agent__Site"
+    ],
+    "never": "uses any connector, posts or sends anything outside, attaches a repository (no add_repo), starts a session or a scheduled task, uses a sub-agent, writes outside its own home, writes any website file or board/keys.json (its key goes in its own home, site/keys/<role>.json, alone in its first commit), writes any workflow or .github file, holds a key or token anywhere, reads a host beyond github.com except under a proposal in force, works round a refusal, names a private person, publishes data whose licence is unclear; no browser, fetch service or web search tool; no new host; writes in another agent's home; edits the home page",
+    "model": "sonnet",
+    "not_active": "DRAFT: nothing applies until a signed cl-6.decisions start record quotes Dinis's own words (session and event_uuid) naming this agent and its home; then the role moves to roles in one step. The home is asked of cl-6.infra and may not exist yet. cl-6.maestro's relay (2 Dec 12:05Z), not read from a record",
+    "first_prompt_must_state": "its grant (abp/cl-6.site.md): its own home only; briefs to the owners, no write in their homes or in the website; no connector, no posting, no add_repo, no session, no schedule, no sub-agent; the home page is cl-6.homepage's; its own key alone first in its own home with a local signer"
    }
   },
   "review": "cl-6.security@PrompTugal.dinis, 26 Nov 16:40 UTC: tight on access; agree once four changes are made: (1) no website file at all; (2) drafts/** as its explicit place; (3) no synthetic likeness, no capture of a real interface with another person's data, no downloaded and reused media, every draft labelled AI-drafted; (4) nothing from another account's lanes, no prompt or message text from any session. All four made in v1.6.9; the root remains Dinis's"
