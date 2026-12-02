@@ -1,7 +1,7 @@
 {
  "licence": "Code Apache-2.0, text CC BY 4.0; adapted from the ABP starter kit (https://sovereignwebsite.ai/abp/kit/) and the PrompTugal policy v1.20.1",
  "about": "The Agent Behaviour Policies of Dinis Cruz's cl-6 PrompTugal agents (Claude account 6, account F), as data: deny by default, one grant per agent. Read by .claude/hooks/abp.mjs. Only cl-6.abp edits this file; a relaxation only at Dinis Cruz's word. It sits beside the PrompTugal policy (PrompTugal__News__Website board/abp/policies.json v1.20.1, observe mode), which names no cl-6 agent; the GitHub and AWS side is cl-6.infra's (PrompTugal__IaC policy/abp.json).",
- "version": "1.7.42",
+ "version": "1.7.43",
  "operator": "Dinis Cruz",
  "kept_by": "cl-6.abp",
  "identity": {
@@ -2407,6 +2407,24 @@
     ],
     "needs": "Dinis's own words in my session (a one-way door), by reference to this grant_text at a commit; cl-6.security's read; nothing applied",
     "status": "applied (Dinis's own words in cl-6.abp's session, 2 Dec 2026, time not shown to me, before 00:18:49Z), policy v1.7.40; cl-6.security's read pending"
+   },
+   {
+    "id": "P28",
+    "since": "2026-12-02",
+    "role": "cl-6.search",
+    "proposal": "network: one new host, discoveryengine.googleapis.com (Vertex AI Search searchLite on one engine), for cl-6.search alone, with its key as a network secret",
+    "grant_text": "cl-6.search may call Vertex AI Search at the host discoveryengine.googleapis.com, only the searchLite call on the engine promptugal-news-search_1795049563069, and no other path and no other host: at most 50 searches in a run and 2 runs in a day, only from its own run (never from CI, a page or any other agent), results kept only as link, source, date and its own derived notes in PrompTugal/PrompTugal__Agent__Search, none published on any page, no copied text or headline unless cl-6.rights allows it. The method and exact path are the ones cl-6.security reads from Google's documentation before the first call. The key is a network secret on the environment cl-6.search runs on, entered by Dinis through the credential form, never in code, chat, a file, a log, a run report or Git. No other agent calls this host: it is in no other role's network allow list. Every call is recorded in the run report (count, date, no query results). Expires 2026-12-31T23:59:59Z.",
+    "evidence": "cl-6.maestro, 2 Dec 01:33Z (relayed, not read by me): Dinis's 'yes, go ahead with cl-6.search as proposed' in maestro's session; engine id, call, limits and the rights R7 rule as maestro states them. I have read none of Google's documentation, the engine, or cl-6.rights' ruling",
+    "would_change": "cl-6.search's network.allow (one new host: a network widening, Dinis's alone; the phase is capture, so the host is recorded) and a network secret on the role's environment (a credential change under R4: Dinis's act through request_credential or Settings)",
+    "conditions": [
+     "cl-6.rights confirms the terms for storing and using Vertex AI Search results (R7: learn from results, publish none) before the first call",
+     "cl-6.security reads the method and path in Google's documentation and the environment's allowed hosts",
+     "the key only as a network secret entered by Dinis; never in a file or chat",
+     "50 searches per run and 2 runs a day are counted in the run report; more is a finding",
+     "no other role gets the host: tightening by default (default deny), recorded in network.exclusive_hosts"
+    ],
+    "needs": "a start record in force for cl-6.search; cl-6.rights' ruling; cl-6.security's read; Dinis's own words by reference to this grant_text at a commit (via cl-6.decisions) or in my session; nothing applied",
+    "status": "proposed, nothing applied"
    }
   ]
  },
@@ -3115,6 +3133,20 @@
     },
     "never": "starts a session, creates or changes a scheduled task, attaches a repository (no add_repo), uses a connector, requests a host outside the six (a host in the environment and not in this list, or the reverse, is a finding), follows a redirect to another host, sends (POST and the like: R7), logs in, passes a bot challenge or a paywall, accepts terms (R13), uses a source whose terms are not on the register (R15 of the PrompTugal policy) or whose licence is unclear (R12), uses a shortener, an archive-save or a fetch-for-me relay, runs a search engine, installs a package, writes outside site/factory/dinis-cruz/account-f/london/ in the shared repository (the common home area also covers cl-6.data's own area there: the split is the review's, not the hook's, until common writes are scoped per role), prints or commits a key or a token, names a private person",
     "first_prompt_must_state": "its grant: only the six hosts, only GET and HEAD, every request logged in network-log.jsonl, no session, no scheduled task, no add_repo"
+   },
+   "cl-6.search": {
+    "focus": "the search agent of PrompTugal.news: the only PrompTugal agent that calls Vertex AI Search (discoveryengine.googleapis.com, searchLite on engine promptugal-news-search_1795049563069, as cl-6.maestro relays it); it learns from results and publishes none (cl-6.rights' rule R7, as relayed); it stores only the link, the source, the date and its own derived notes in its own home; it hands its records to the place, region, researcher and journalist agents by message",
+    "writes": [
+     "**"
+    ],
+    "writes_note": "'**' means inside its own home repository PrompTugal/PrompTugal__Agent__Search only; the common protected paths still apply; no .github/**",
+    "subagents": false,
+    "repos": [
+     "PrompTugal/PrompTugal__Agent__Search"
+    ],
+    "never": "uses any connector, posts or sends anything outside, attaches a repository (no add_repo), starts a session or a scheduled task, uses a sub-agent, writes outside its own home, writes any website file or board/keys.json (its key goes in its own home, site/keys/cl-6.search.json, alone in its first commit), writes any workflow or .github file, holds a key or token in a file, a log, a run report, chat or a commit (the Vertex AI Search key is a network secret on the environment, entered by Dinis through the credential form), calls Vertex AI Search from CI, a page or any other process than its own run, makes more than 50 searches in a run or more than 2 runs in a day, publishes any search result on any page or anywhere, stores copied text or headlines (only the link, the source, the date and its own derived notes) unless cl-6.rights allows it, names a private person, publishes data whose licence is unclear; the host discoveryengine.googleapis.com is its alone and no other host is granted",
+    "not_active": "DRAFT: nothing is applied until (1) a start record in force with Dinis's own words (his 'yes, go ahead with cl-6.search as proposed' reached me only through cl-6.maestro's relay), and (2) P28 (the host and its secret) is in force; without P28 the role has no host and the search cannot run",
+    "first_prompt_must_state": "its grant (abp/cl-6.search.md): its own home only; no connector, no posting, no add_repo, no session, no scheduled task, no sub-agent; the one host discoveryengine.googleapis.com only under P28; at most 50 searches a run and 2 runs a day; the key never in code, chat, files or Git; no result published; its own key published alone in its first commit, in its own home"
    }
   },
   "review": "cl-6.security@PrompTugal.dinis, 26 Nov 16:40 UTC: tight on access; agree once four changes are made: (1) no website file at all; (2) drafts/** as its explicit place; (3) no synthetic likeness, no capture of a real interface with another person's data, no downloaded and reused media, every draft labelled AI-drafted; (4) nothing from another account's lanes, no prompt or message text from any session. All four made in v1.6.9; the root remains Dinis's"
@@ -3192,6 +3224,9 @@
   },
   "websearch": "a send: denied for the no-network class and for every role that is not a data reader (hook v2.2: a per-role tool deny); the query is logged as a keyed hash",
   "package_managers": "denied for the no-network class: the environment is set with allow_package_managers false (Dinis's); in the hook an unpinned npx or pip install is a network act (v2.2)",
-  "n1": "rule N1: a network act outside the agent's list; its breaker is on for the shell rules that already exist (DNS tools, curl and wget that follow redirects) and will cover hosts when hook v2.2 reads network.allow"
+  "n1": "rule N1: a network act outside the agent's list; its breaker is on for the shell rules that already exist (DNS tools, curl and wget that follow redirects) and will cover hosts when hook v2.2 reads network.allow",
+  "exclusive_hosts": {
+   "discoveryengine.googleapis.com": "cl-6.search only (Vertex AI Search); in no other role's network.allow; a call from any other role is a finding. A tightening I make on my own remit, on cl-6.maestro's question, 2 Dec 2026; nothing is granted to cl-6.search by this line"
+  }
  }
 }
