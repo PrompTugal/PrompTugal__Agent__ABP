@@ -1,6 +1,6 @@
 ---
 title: "ABP: cl-6.homepage@PrompTugal.dinis"
-policy: abp/policies.json v1.7.67 (sha256:afaa99420b4e3eb7)
+policy: abp/policies.json v1.7.68 (sha256:ab465e12fc6fbd2c)
 generated: by node abp/tools.mjs build; never edited by hand
 ---
 # ABP: cl-6.homepage@PrompTugal.dinis
@@ -11,7 +11,7 @@ generated: by node abp/tools.mjs build; never edited by hand
 
 - **Focus:** lead of the homepage cell: reviews and plans the PrompTugal.news homepage and briefs the owning agents (correspondent, designer, strategist, reviewer, agents, synthetic user); the homepage player choice and own-versus-borrow are not decided (card homepage-cell-start parts 2 and 3).
 - **Repositories:** `PrompTugal/AgileCell__Sites__PrompTugal-Homepage`.
-- **Writes (repository):** `site/factory/dinis-cruz/account-f/**`, `site/keys/cl-6.homepage.json`, `runs/cl-6.homepage/**`, `**`.
+- **Writes (repository):** `site/factory/dinis-cruz/account-f/**`, `site/keys/cl-6.homepage.json`, `runs/cl-6.homepage/**`, `*.md`, `*.json`, `data/**`, `weeks/**`, `notes/**`, `records/**`, `sources/**`, `drafts/**`, `briefs/**`, `reports/**`, `strategy/**`, `lets/**`, `docs/**`, `history/**`.
 - **Writes (outside):** `/tmp/**`, `~/.abp/keys/*/metadata.json`, `~/.claude/projects/*/memory/**` (scratch, the hook's log, memory).
 - **Sends to:** none.
 - **Pushes to:** `dev` on `origin` only; a dotted worker of this role pushes `work/<name>` and its work is reviewed.

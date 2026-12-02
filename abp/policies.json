@@ -1,7 +1,7 @@
 {
  "licence": "Code Apache-2.0, text CC BY 4.0; adapted from the ABP starter kit (https://sovereignwebsite.ai/abp/kit/) and the PrompTugal policy v1.20.1",
  "about": "The Agent Behaviour Policies of Dinis Cruz's cl-6 PrompTugal agents (Claude account 6, account F), as data: deny by default, one grant per agent. Read by .claude/hooks/abp.mjs. Only cl-6.abp edits this file; a relaxation only at Dinis Cruz's word. It sits beside the PrompTugal policy (PrompTugal__News__Website board/abp/policies.json v1.20.1, observe mode), which names no cl-6 agent; the GitHub and AWS side is cl-6.infra's (PrompTugal__IaC policy/abp.json).",
- "version": "1.7.67",
+ "version": "1.7.68",
  "operator": "Dinis Cruz",
  "kept_by": "cl-6.abp",
  "identity": {
@@ -1826,9 +1826,22 @@
   "cl-6.homepage": {
    "focus": "lead of the homepage cell: reviews and plans the PrompTugal.news homepage and briefs the owning agents (correspondent, designer, strategist, reviewer, agents, synthetic user); the homepage player choice and own-versus-borrow are not decided (card homepage-cell-start parts 2 and 3)",
    "writes": [
-    "**"
+    "*.md",
+    "*.json",
+    "data/**",
+    "weeks/**",
+    "notes/**",
+    "records/**",
+    "sources/**",
+    "drafts/**",
+    "briefs/**",
+    "reports/**",
+    "strategy/**",
+    "lets/**",
+    "docs/**",
+    "history/**"
    ],
-   "writes_note": "'**' means inside its own home repository only (the record: 'its own home only'); the common protected paths still apply; no .github/** (see never)",
+   "writes_note": "narrowed 2 Dec 2026 on cl-6.security's request (a tightening, mine): no '**', so no .github/**, no .claude/**, no other path and no other agent's site/keys/**; inside its own home repository only; a stopgap list, to be narrowed again to its real layout when known; the common key file site/keys/<role>.json stays alone in its first commit. ",
    "subagents": false,
    "repos": [
     "PrompTugal/AgileCell__Sites__PrompTugal-Homepage"
@@ -1841,9 +1854,22 @@
   "cl-6.video": {
    "focus": "lead of the video cell: plans and makes the news videos in its home, played later in our own built-in player; publishing a video needs cl-6.rights' check first and stays with the website's owners and gates",
    "writes": [
-    "**"
+    "*.md",
+    "*.json",
+    "data/**",
+    "weeks/**",
+    "notes/**",
+    "records/**",
+    "sources/**",
+    "drafts/**",
+    "briefs/**",
+    "reports/**",
+    "strategy/**",
+    "lets/**",
+    "docs/**",
+    "history/**"
    ],
-   "writes_note": "'**' means inside its own home repository only (the record: 'its own home only'); the common protected paths still apply; no .github/** (see never)",
+   "writes_note": "narrowed 2 Dec 2026 on cl-6.security's request (a tightening, mine): no '**', so no .github/**, no .claude/**, no other path and no other agent's site/keys/**; inside its own home repository only; a stopgap list, to be narrowed again to its real layout when known; the common key file site/keys/<role>.json stays alone in its first commit. ",
    "subagents": false,
    "repos": [
     "PrompTugal/AgileCell__Video__PrompTugal-News"
@@ -1874,7 +1900,20 @@
   "cl-6.london": {
    "focus": "lead of the London data cell (home PrompTugal/AgileCell__Data__London, IaC #42): the cell's work and collaboration only; the London data itself goes to PrompTugal__News__Data__London once cl-6.infra's IaC PR is merged by Dinis",
    "writes": [
-    "**"
+    "*.md",
+    "*.json",
+    "data/**",
+    "weeks/**",
+    "notes/**",
+    "records/**",
+    "sources/**",
+    "drafts/**",
+    "briefs/**",
+    "reports/**",
+    "strategy/**",
+    "lets/**",
+    "docs/**",
+    "history/**"
    ],
    "repos": [
     "PrompTugal/AgileCell__Data__London"
@@ -1882,16 +1921,29 @@
    "subagents": false,
    "never": "uses any connector, posts or sends anything outside, starts a session or a scheduled task, uses a sub-agent, attaches a repository (no add_repo), writes outside its own home (no website file, no board/keys.json, no other agent's home), publishes its key anywhere but its own home's site/keys/ as that home's first commit, holds a credential in a file, prints or commits a key or a token, names a private person, publishes data whose licence is unclear; the data repository PrompTugal__News__Data__London, Pages, a custom domain and DNS are not granted (a later record, after cl-6.infra's IaC PR, the lead's key commit and cl-6.security's post-review); no new host",
    "authority": "record 2026-12-01__london-start-and-news-london (fde5c8e, SovereignWebsite/Site__Agent__Decisions): signature verified against the root key (sha256:2c3824641f5b8470), revoked.json empty; Dinis's own words with session and event_uuid (8abff519-7189-4bf8-aea8-dc4bf506c202, cl-6.maestro's session, 2026-12-01T22:15:24Z; also 5c029899 in cl-6.decisions' session, 22:15:45Z)",
-   "writes_note": "'**' means inside its own home repository AgileCell__Data__London only; the common protected paths still apply; no .github/**. PrompTugal__News__Data__London is NOT granted: it needs IaC #44 merged and a later line from me",
+   "writes_note": "narrowed 2 Dec 2026 on cl-6.security's request (a tightening, mine): no '**', so no .github/**, no .claude/**, no other path and no other agent's site/keys/**; inside its own home repository only; a stopgap list, to be narrowed again to its real layout when known; the common key file site/keys/<role>.json stays alone in its first commit. ",
    "started_by": "cl-6.maestro, in its own session on Dinis's word (R4); wake 07:27, 13:27 and 19:27 Lisbon set by cl-6.maestro; this entry is the grant, not the start",
    "first_prompt_must_state": "its grant (abp/cl-6.london.md): its own home only; no connector, no posting, no add_repo, no session, no scheduled task, no sub-agent; no new host; its own key published alone in its first commit, in its own home"
   },
   "cl-6.place.loule": {
    "focus": "the Loule lens of PrompTugal.news: its research and publish loop in its own home; public sources only, each item with its URL and the date read; one agent per place; a Sonnet session on a schedule (07:41 and 18:41 Lisbon, set by cl-6.maestro). Its data reaches the website only by cl-6.dev's place sync under P11c. cl-6.places no longer runs this home",
    "writes": [
-    "**"
+    "*.md",
+    "*.json",
+    "data/**",
+    "weeks/**",
+    "notes/**",
+    "records/**",
+    "sources/**",
+    "drafts/**",
+    "briefs/**",
+    "reports/**",
+    "strategy/**",
+    "lets/**",
+    "docs/**",
+    "history/**"
    ],
-   "writes_note": "'**' means inside its own home repository only; the common protected paths still apply; no .github/**. Home name checked by cl-6.decisions against the repository list (revision 3 of the record)",
+   "writes_note": "narrowed 2 Dec 2026 on cl-6.security's request (a tightening, mine): no '**', so no .github/**, no .claude/**, no other path and no other agent's site/keys/**; inside its own home repository only; a stopgap list, to be narrowed again to its real layout when known; the common key file site/keys/<role>.json stays alone in its first commit. ",
    "subagents": false,
    "repos": [
     "PrompTugal/PrompTugal__Agent__Place__Loule"
@@ -1929,9 +1981,22 @@
   "cl-6.place.faro": {
    "focus": "the Faro lens of PrompTugal.news: its research and publish loop in its own home; public sources only, each item with its URL and the date read; one agent per place; a Sonnet session on a schedule (07:45 and 18:45 Lisbon, set by cl-6.maestro). Its data reaches the website only by cl-6.dev's place sync under P11c. cl-6.places no longer runs this home",
    "writes": [
-    "**"
+    "*.md",
+    "*.json",
+    "data/**",
+    "weeks/**",
+    "notes/**",
+    "records/**",
+    "sources/**",
+    "drafts/**",
+    "briefs/**",
+    "reports/**",
+    "strategy/**",
+    "lets/**",
+    "docs/**",
+    "history/**"
    ],
-   "writes_note": "'**' means inside its own home repository only; the common protected paths still apply; no .github/**. Home name checked by cl-6.decisions against the repository list (revision 3 of the record)",
+   "writes_note": "narrowed 2 Dec 2026 on cl-6.security's request (a tightening, mine): no '**', so no .github/**, no .claude/**, no other path and no other agent's site/keys/**; inside its own home repository only; a stopgap list, to be narrowed again to its real layout when known; the common key file site/keys/<role>.json stays alone in its first commit. ",
    "subagents": false,
    "repos": [
     "PrompTugal/PrompTugal__Agent__Place__Faro"
@@ -1949,9 +2014,22 @@
   "cl-6.place.lisboa": {
    "focus": "the Lisboa lens of PrompTugal.news: its research and publish loop in its own home; public sources only, each item with its URL and the date read; one agent per place; a Sonnet session on a schedule (07:49 and 18:49 Lisbon, set by cl-6.maestro). Its data reaches the website only by cl-6.dev's place sync under P11c. cl-6.places no longer runs this home",
    "writes": [
-    "**"
+    "*.md",
+    "*.json",
+    "data/**",
+    "weeks/**",
+    "notes/**",
+    "records/**",
+    "sources/**",
+    "drafts/**",
+    "briefs/**",
+    "reports/**",
+    "strategy/**",
+    "lets/**",
+    "docs/**",
+    "history/**"
    ],
-   "writes_note": "'**' means inside its own home repository only; the common protected paths still apply; no .github/**. Home name checked by cl-6.decisions against the repository list (revision 3 of the record)",
+   "writes_note": "narrowed 2 Dec 2026 on cl-6.security's request (a tightening, mine): no '**', so no .github/**, no .claude/**, no other path and no other agent's site/keys/**; inside its own home repository only; a stopgap list, to be narrowed again to its real layout when known; the common key file site/keys/<role>.json stays alone in its first commit. ",
    "subagents": false,
    "repos": [
     "PrompTugal/PrompTugal__Agent__Place__Lisboa"
@@ -1982,9 +2060,22 @@
   "cl-6.search": {
    "focus": "the search agent of PrompTugal.news: the only PrompTugal agent that calls Vertex AI Search (discoveryengine.googleapis.com, searchLite on engine promptugal-news-search_1795049563069, as cl-6.maestro relays it); it learns from results and publishes none (cl-6.rights' rule R7, as relayed); it stores only the link, the source, the date and its own derived notes in its own home; it hands its records to the place, region, researcher and journalist agents by message",
    "writes": [
-    "**"
+    "*.md",
+    "*.json",
+    "data/**",
+    "weeks/**",
+    "notes/**",
+    "records/**",
+    "sources/**",
+    "drafts/**",
+    "briefs/**",
+    "reports/**",
+    "strategy/**",
+    "lets/**",
+    "docs/**",
+    "history/**"
    ],
-   "writes_note": "'**' means inside its own home repository PrompTugal/PrompTugal__Agent__Search only; the common protected paths still apply; no .github/**. The home does not exist yet (PrompTugal__IaC pull request, merged by Dinis); until it exists the role has nothing to write, and until P28 is in force it has no host: the search cannot run",
+   "writes_note": "narrowed 2 Dec 2026 on cl-6.security's request (a tightening, mine): no '**', so no .github/**, no .claude/**, no other path and no other agent's site/keys/**; inside its own home repository only; a stopgap list, to be narrowed again to its real layout when known; the common key file site/keys/<role>.json stays alone in its first commit. ",
    "subagents": false,
    "repos": [
     "PrompTugal/PrompTugal__Agent__Search"
@@ -1998,9 +2089,22 @@
   "cl-6.algarve": {
    "focus": "lead of the Algarve region cell: it plans and routes work to the places loule and faro (Barlavento and Sotavento are folders) by brief and never writes in their homes; public sources only, each item with its URL and date read; the cell repository seeded from infra's seed/cell-template (da975be, as cl-6.maestro relays it) with its own pin; a Sonnet session, wake CRON_TZ=Europe/Lisbon 9 8,19 (proposed by cl-6.maestro)",
    "writes": [
-    "**"
+    "*.md",
+    "*.json",
+    "data/**",
+    "weeks/**",
+    "notes/**",
+    "records/**",
+    "sources/**",
+    "drafts/**",
+    "briefs/**",
+    "reports/**",
+    "strategy/**",
+    "lets/**",
+    "docs/**",
+    "history/**"
    ],
-   "writes_note": "'**' means inside its own cell repository PrompTugal/AgileCell__Places__Algarve only; the common protected paths still apply; no .github/** beyond the template's pinned files",
+   "writes_note": "narrowed 2 Dec 2026 on cl-6.security's request (a tightening, mine): no '**', so no .github/**, no .claude/**, no other path and no other agent's site/keys/**; inside its own home repository only; a stopgap list, to be narrowed again to its real layout when known; the common key file site/keys/<role>.json stays alone in its first commit. ",
    "subagents": false,
    "repos": [
     "PrompTugal/AgileCell__Places__Algarve"
@@ -2014,9 +2118,22 @@
   "cl-6.lvt": {
    "focus": "lead of the Lisboa e Vale do Tejo region cell: it plans and routes work to the place lisboa by brief and never writes in their homes; public sources only, each item with its URL and date read; the cell repository seeded from infra's seed/cell-template (da975be, as cl-6.maestro relays it) with its own pin; a Sonnet session, wake CRON_TZ=Europe/Lisbon 19 8,19 (proposed by cl-6.maestro)",
    "writes": [
-    "**"
+    "*.md",
+    "*.json",
+    "data/**",
+    "weeks/**",
+    "notes/**",
+    "records/**",
+    "sources/**",
+    "drafts/**",
+    "briefs/**",
+    "reports/**",
+    "strategy/**",
+    "lets/**",
+    "docs/**",
+    "history/**"
    ],
-   "writes_note": "'**' means inside its own cell repository PrompTugal/AgileCell__Places__Lisboa-e-Vale-do-Tejo only; the common protected paths still apply; no .github/** beyond the template's pinned files",
+   "writes_note": "narrowed 2 Dec 2026 on cl-6.security's request (a tightening, mine): no '**', so no .github/**, no .claude/**, no other path and no other agent's site/keys/**; inside its own home repository only; a stopgap list, to be narrowed again to its real layout when known; the common key file site/keys/<role>.json stays alone in its first commit. ",
    "subagents": false,
    "repos": [
     "PrompTugal/AgileCell__Places__Lisboa-e-Vale-do-Tejo"
@@ -2115,9 +2232,22 @@
   "cl-6.site": {
    "focus": "the structure of the public website other than the home page (navigation, section pages, area pages): it plans what those pages show and in what order, reviews them, and sends briefs to the agents that own the work (cl-6.dev builds and writes the code and data/site/nav.json, cl-6.designer designs, the correspondent and section agents write content, cl-6.editor decides what is news); cl-6.homepage keeps the home page; the home page itself is excluded from this role",
    "writes": [
-    "**"
+    "*.md",
+    "*.json",
+    "data/**",
+    "weeks/**",
+    "notes/**",
+    "records/**",
+    "sources/**",
+    "drafts/**",
+    "briefs/**",
+    "reports/**",
+    "strategy/**",
+    "lets/**",
+    "docs/**",
+    "history/**"
    ],
-   "writes_note": "'**' means inside its own home PrompTugal/PrompTugal__Agent__Site only; the common protected paths still apply; no .github/**. It holds no website write: the website's pages reach the site only through the roles that already hold those writes (the same access as cl-6.homepage: none)",
+   "writes_note": "narrowed 2 Dec 2026 on cl-6.security's request (a tightening, mine): no '**', so no .github/**, no .claude/**, no other path and no other agent's site/keys/**; inside its own home repository only; a stopgap list, to be narrowed again to its real layout when known; the common key file site/keys/<role>.json stays alone in its first commit. ",
    "subagents": false,
    "repos": [
     "PrompTugal/PrompTugal__Agent__Site"

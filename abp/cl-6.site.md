@@ -1,6 +1,6 @@
 ---
 title: "ABP: cl-6.site@PrompTugal.dinis"
-policy: abp/policies.json v1.7.67 (sha256:afaa99420b4e3eb7)
+policy: abp/policies.json v1.7.68 (sha256:ab465e12fc6fbd2c)
 generated: by node abp/tools.mjs build; never edited by hand
 ---
 # ABP: cl-6.site@PrompTugal.dinis
@@ -11,7 +11,7 @@ generated: by node abp/tools.mjs build; never edited by hand
 
 - **Focus:** the structure of the public website other than the home page (navigation, section pages, area pages): it plans what those pages show and in what order, reviews them, and sends briefs to the agents that own the work (cl-6.dev builds and writes the code and data/site/nav.json, cl-6.designer designs, the correspondent and section agents write content, cl-6.editor decides what is news); cl-6.homepage keeps the home page; the home page itself is excluded from this role.
 - **Repositories:** `PrompTugal/PrompTugal__Agent__Site`.
-- **Writes (repository):** `site/factory/dinis-cruz/account-f/**`, `site/keys/cl-6.site.json`, `runs/cl-6.site/**`, `**`.
+- **Writes (repository):** `site/factory/dinis-cruz/account-f/**`, `site/keys/cl-6.site.json`, `runs/cl-6.site/**`, `*.md`, `*.json`, `data/**`, `weeks/**`, `notes/**`, `records/**`, `sources/**`, `drafts/**`, `briefs/**`, `reports/**`, `strategy/**`, `lets/**`, `docs/**`, `history/**`.
 - **Writes (outside):** `/tmp/**`, `~/.abp/keys/*/metadata.json`, `~/.claude/projects/*/memory/**` (scratch, the hook's log, memory).
 - **Sends to:** none.
 - **Pushes to:** `dev` on `origin` only; a dotted worker of this role pushes `work/<name>` and its work is reviewed.

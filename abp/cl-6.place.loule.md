@@ -1,6 +1,6 @@
 ---
 title: "ABP: cl-6.place.loule@PrompTugal.dinis"
-policy: abp/policies.json v1.7.67 (sha256:afaa99420b4e3eb7)
+policy: abp/policies.json v1.7.68 (sha256:ab465e12fc6fbd2c)
 generated: by node abp/tools.mjs build; never edited by hand
 ---
 # ABP: cl-6.place.loule@PrompTugal.dinis
@@ -11,7 +11,7 @@ generated: by node abp/tools.mjs build; never edited by hand
 
 - **Focus:** the Loule lens of PrompTugal.news: its research and publish loop in its own home; public sources only, each item with its URL and the date read; one agent per place; a Sonnet session on a schedule (07:41 and 18:41 Lisbon, set by cl-6.maestro). Its data reaches the website only by cl-6.dev's place sync under P11c. cl-6.places no longer runs this home.
 - **Repositories:** `PrompTugal/PrompTugal__Agent__Place__Loule`.
-- **Writes (repository):** `site/factory/dinis-cruz/account-f/**`, `site/keys/cl-6.place.loule.json`, `runs/cl-6.place.loule/**`, `**`.
+- **Writes (repository):** `site/factory/dinis-cruz/account-f/**`, `site/keys/cl-6.place.loule.json`, `runs/cl-6.place.loule/**`, `*.md`, `*.json`, `data/**`, `weeks/**`, `notes/**`, `records/**`, `sources/**`, `drafts/**`, `briefs/**`, `reports/**`, `strategy/**`, `lets/**`, `docs/**`, `history/**`.
 - **Writes (outside):** `/tmp/**`, `~/.abp/keys/*/metadata.json`, `~/.claude/projects/*/memory/**` (scratch, the hook's log, memory).
 - **Sends to:** none.
 - **Pushes to:** `dev` on `origin` only; a dotted worker of this role pushes `work/<name>` and its work is reviewed.

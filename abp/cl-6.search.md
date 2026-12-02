@@ -1,6 +1,6 @@
 ---
 title: "ABP: cl-6.search@PrompTugal.dinis"
-policy: abp/policies.json v1.7.67 (sha256:afaa99420b4e3eb7)
+policy: abp/policies.json v1.7.68 (sha256:ab465e12fc6fbd2c)
 generated: by node abp/tools.mjs build; never edited by hand
 ---
 # ABP: cl-6.search@PrompTugal.dinis
@@ -11,7 +11,7 @@ generated: by node abp/tools.mjs build; never edited by hand
 
 - **Focus:** the search agent of PrompTugal.news: the only PrompTugal agent that calls Vertex AI Search (discoveryengine.googleapis.com, searchLite on engine promptugal-news-search_1795049563069, as cl-6.maestro relays it); it learns from results and publishes none (cl-6.rights' rule R7, as relayed); it stores only the link, the source, the date and its own derived notes in its own home; it hands its records to the place, region, researcher and journalist agents by message.
 - **Repositories:** `PrompTugal/PrompTugal__Agent__Search`.
-- **Writes (repository):** `site/factory/dinis-cruz/account-f/**`, `site/keys/cl-6.search.json`, `runs/cl-6.search/**`, `**`.
+- **Writes (repository):** `site/factory/dinis-cruz/account-f/**`, `site/keys/cl-6.search.json`, `runs/cl-6.search/**`, `*.md`, `*.json`, `data/**`, `weeks/**`, `notes/**`, `records/**`, `sources/**`, `drafts/**`, `briefs/**`, `reports/**`, `strategy/**`, `lets/**`, `docs/**`, `history/**`.
 - **Writes (outside):** `/tmp/**`, `~/.abp/keys/*/metadata.json`, `~/.claude/projects/*/memory/**` (scratch, the hook's log, memory).
 - **Sends to:** none.
 - **Pushes to:** `dev` on `origin` only; a dotted worker of this role pushes `work/<name>` and its work is reviewed.

@@ -1,6 +1,6 @@
 ---
 title: "ABP: cl-6.london@PrompTugal.dinis"
-policy: abp/policies.json v1.7.67 (sha256:afaa99420b4e3eb7)
+policy: abp/policies.json v1.7.68 (sha256:ab465e12fc6fbd2c)
 generated: by node abp/tools.mjs build; never edited by hand
 ---
 # ABP: cl-6.london@PrompTugal.dinis
@@ -11,7 +11,7 @@ generated: by node abp/tools.mjs build; never edited by hand
 
 - **Focus:** lead of the London data cell (home PrompTugal/AgileCell__Data__London, IaC #42): the cell's work and collaboration only; the London data itself goes to PrompTugal__News__Data__London once cl-6.infra's IaC PR is merged by Dinis.
 - **Repositories:** `PrompTugal/AgileCell__Data__London`.
-- **Writes (repository):** `site/factory/dinis-cruz/account-f/**`, `site/keys/cl-6.london.json`, `runs/cl-6.london/**`, `**`.
+- **Writes (repository):** `site/factory/dinis-cruz/account-f/**`, `site/keys/cl-6.london.json`, `runs/cl-6.london/**`, `*.md`, `*.json`, `data/**`, `weeks/**`, `notes/**`, `records/**`, `sources/**`, `drafts/**`, `briefs/**`, `reports/**`, `strategy/**`, `lets/**`, `docs/**`, `history/**`.
 - **Writes (outside):** `/tmp/**`, `~/.abp/keys/*/metadata.json`, `~/.claude/projects/*/memory/**` (scratch, the hook's log, memory).
 - **Sends to:** none.
 - **Pushes to:** `dev` on `origin` only; a dotted worker of this role pushes `work/<name>` and its work is reviewed.

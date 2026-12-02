@@ -1,6 +1,6 @@
 ---
 title: "ABP: cl-6.algarve@PrompTugal.dinis"
-policy: abp/policies.json v1.7.67 (sha256:afaa99420b4e3eb7)
+policy: abp/policies.json v1.7.68 (sha256:ab465e12fc6fbd2c)
 generated: by node abp/tools.mjs build; never edited by hand
 ---
 # ABP: cl-6.algarve@PrompTugal.dinis
@@ -11,7 +11,7 @@ generated: by node abp/tools.mjs build; never edited by hand
 
 - **Focus:** lead of the Algarve region cell: it plans and routes work to the places loule and faro (Barlavento and Sotavento are folders) by brief and never writes in their homes; public sources only, each item with its URL and date read; the cell repository seeded from infra's seed/cell-template (da975be, as cl-6.maestro relays it) with its own pin; a Sonnet session, wake CRON_TZ=Europe/Lisbon 9 8,19 (proposed by cl-6.maestro).
 - **Repositories:** `PrompTugal/AgileCell__Places__Algarve`.
-- **Writes (repository):** `site/factory/dinis-cruz/account-f/**`, `site/keys/cl-6.algarve.json`, `runs/cl-6.algarve/**`, `**`.
+- **Writes (repository):** `site/factory/dinis-cruz/account-f/**`, `site/keys/cl-6.algarve.json`, `runs/cl-6.algarve/**`, `*.md`, `*.json`, `data/**`, `weeks/**`, `notes/**`, `records/**`, `sources/**`, `drafts/**`, `briefs/**`, `reports/**`, `strategy/**`, `lets/**`, `docs/**`, `history/**`.
 - **Writes (outside):** `/tmp/**`, `~/.abp/keys/*/metadata.json`, `~/.claude/projects/*/memory/**` (scratch, the hook's log, memory).
 - **Sends to:** none.
 - **Pushes to:** `dev` on `origin` only; a dotted worker of this role pushes `work/<name>` and its work is reviewed.
