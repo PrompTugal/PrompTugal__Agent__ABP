@@ -1,7 +1,7 @@
 {
  "licence": "Code Apache-2.0, text CC BY 4.0; adapted from the ABP starter kit (https://sovereignwebsite.ai/abp/kit/) and the PrompTugal policy v1.20.1",
  "about": "The Agent Behaviour Policies of Dinis Cruz's cl-6 PrompTugal agents (Claude account 6, account F), as data: deny by default, one grant per agent. Read by .claude/hooks/abp.mjs. Only cl-6.abp edits this file; a relaxation only at Dinis Cruz's word. It sits beside the PrompTugal policy (PrompTugal__News__Website board/abp/policies.json v1.20.1, observe mode), which names no cl-6 agent; the GitHub and AWS side is cl-6.infra's (PrompTugal__IaC policy/abp.json).",
- "version": "1.7.49",
+ "version": "1.7.50",
  "operator": "Dinis Cruz",
  "kept_by": "cl-6.abp",
  "identity": {
@@ -2529,6 +2529,26 @@
     ],
     "needs": "cl-6.rights' register record for the IDE page; cl-6.security's read; Dinis's own words by reference to this grant_text at a commit; nothing applied",
     "status": "proposed, waiting on rights' register record"
+   },
+   {
+    "id": "P32",
+    "since": "2026-12-02",
+    "role": "the town agents of Braga, Porto, Coimbra and Évora (Aveiro: none yet); roles not yet drafted",
+    "proposal": "network, batch 1 of the sourced-local-news mode: exact feed and sitemap URLs on six hosts, plus the Wikidata SPARQL endpoint, GET only",
+    "grant_text": "The town agent of each of these five towns (one agent per town, started separately by name) may make GET requests, and only GET, to exactly these URLs, taken from the town's sources.json at commit a5bc921 of PrompTugal/PrompTugal__Agent__Editor (the hosts rights ruled A or B in register/lets-batch-1.md at commit c91d80b of PrompTugal/PrompTugal__Agent__Rights; none of class C or D, none refused or unreachable): Braga: https://www.cm-braga.pt/script/feed.php?id=1 and https://www.cm-braga.pt/script/feed.php?id=2 | Porto: https://uptec.up.pt/sitemap.xml; https://porto.pt/pt/sitemap.xml and https://porto.pt/en/sitemap.xml | Coimbra: https://www.ipc.pt/feed/ and https://www.ipc.pt/wp-sitemap.xml | Évora: https://www.cm-evora.pt/feed/ and https://www.cm-evora.pt/sitemap_index.xml; https://www.ccdr-a.gov.pt/feed/ and https://www.ccdr-a.gov.pt/wp-sitemap.xml | Aveiro: none (no host in its list is ruled READ OK). Also, for all five towns, GET of https://query.wikidata.org/sparql only, at most one request a second and at most 30 queries per run, with an honest client name, under Wikidata's usage policy. No other URL on those hosts, no article or item page, no other host, no link followed, no search, no login, no form, no redirect to another host, no browser or fetch service, no web search tool. Each URL at most once per run. Each agent obeys the host's robots.txt groups for *, for its own agent name and for every AI crawler group that names Claude (ClaudeBot, Claude-Web, Claude-User, anthropic-ai); a site that disallows those is refused, what was read is deleted and not used; a refusal, 403, challenge or reset is a gap, never worked round. It keeps only what rights ruled for the host's class: titles and facts as pointers in its own words with link and read date (class B), credit as rights states per host, no images, logos or copied text; official titles that name an individual in a private or performing capacity are cut as rights ruled; organisations only, never private people. Expires 2026-12-31T23:59:59Z.",
+    "evidence": "I read the Editor's public clone at a5bc921 (lets/<town>/sources.json: feed and sitemap URLs, statuses, robots) and cl-6.rights' register at c91d80b (lets-batch-1.md: per-host class). Hosts left out as rights ruled or the probe found: noticias.up.pt (D), up.pt, lisboa.pt, inl.int, ualg.pt (robots name Claude), tecnico.ulisboa.pt (C, link only), and every host marked refused, blocked, unreachable or 'not ruled yet' (uminho.pt, startupbraga.com, investbraga.com, inesctec.pt, portodigital.pt, fraunhofer.pt, ccdr-n.pt, ipp.pt, ua.pt, it.pt, cm-aveiro.pt, pci.pt, aveirotechcity.pt, uc.pt, ipn.pt, cm-coimbra.pt, ccdrc.pt, uevora.pt, pact.pt). The probes themselves were the Editor's reads outside its grant, recorded as findings. I have read none of the feeds or sitemaps",
+    "would_change": "each town agent's network.allow (six hosts, exact URLs, plus one Wikidata endpoint): a network widening, Dinis's alone; the phase is capture",
+    "conditions": [
+     "exact URLs; any other path or host is a finding",
+     "GET only; one request per URL per run; Wikidata at most 1 request a second, 30 queries a run",
+     "robots groups for * and for every AI crawler group naming Claude obeyed; a refusal is a gap",
+     "only the class B (A for Wikidata) uses rights ruled; C and D hosts are not in this proposal",
+     "no page text kept: pointers, facts, link, date",
+     "each town agent is started by name on Dinis's words (R4) and has its own role grant (own home only)",
+     "expires 2026-12-31T23:59:59Z"
+    ],
+    "needs": "cl-6.security's read; Dinis's own words by reference to this grant_text at a commit (via cl-6.decisions) or in my session; each town agent's start record and role; nothing applied",
+    "status": "proposed, nothing applied"
    }
   ]
  },
