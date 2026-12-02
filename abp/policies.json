@@ -1,7 +1,7 @@
 {
  "licence": "Code Apache-2.0, text CC BY 4.0; adapted from the ABP starter kit (https://sovereignwebsite.ai/abp/kit/) and the PrompTugal policy v1.20.1",
  "about": "The Agent Behaviour Policies of Dinis Cruz's cl-6 PrompTugal agents (Claude account 6, account F), as data: deny by default, one grant per agent. Read by .claude/hooks/abp.mjs. Only cl-6.abp edits this file; a relaxation only at Dinis Cruz's word. It sits beside the PrompTugal policy (PrompTugal__News__Website board/abp/policies.json v1.20.1, observe mode), which names no cl-6 agent; the GitHub and AWS side is cl-6.infra's (PrompTugal__IaC policy/abp.json).",
- "version": "1.7.77",
+ "version": "1.7.78",
  "operator": "Dinis Cruz",
  "kept_by": "cl-6.abp",
  "identity": {
@@ -3040,18 +3040,19 @@
     "id": "P45",
     "since": "2026-12-02",
     "role": "cl-6.historian",
-    "proposal": "writes: newsroom/notes/<slug>/index.md.sig, carried unchanged with a note the author wrote and signed",
-    "grant_text": "cl-6.historian may, in PrompTugal/PrompTugal__News__Website on dev, carry into newsroom/notes/<slug>/ the one file index.md.sig of a note that another agent has written and signed: the .sig is byte-identical to the author's, made by the author with newsroom/tools/sign-article.mjs --twin and its own published key, and cl-6.historian only copies it; it never makes, edits or re-signs a signature, it writes no other path under newsroom/, and it carries a .sig only together with the note it belongs to (content/newsroom/notes/<slug>... as in its present grant), in the same signed commit. cl-6.security reviews the exact diff and checks that the .sig bytes equal the author's file and verify against the author's published key before the push. The first use is the maestro's note 'real-time mode and the decision panel' (Site__Agent__Maestro__Claude__6 324d42a, once re-signed by cl-6.maestro). Expires 2026-12-31T23:59:59Z.",
-    "evidence": "cl-6.maestro, 2 Dec 16:02Z (relayed, not read by me): its note carried by cl-6.historian (da18af56c) turned the website gate red because the gate wants newsroom/notes/<slug>/index.md.sig made by the author with newsroom/tools/sign-article.mjs --twin; reverted at 8c9c05f so cl-6.dev could release; the historian's grant (v1.7.76) has content/newsroom/notes/** and not newsroom/notes/*/index.md.sig. I have read neither the gate nor the commits",
+    "proposal": "writes: newsroom/notes/<slug>/index.md.sig, made by cl-6.historian with its own active key for the notes it carries (a publisher signature)",
+    "grant_text": "cl-6.historian may, in PrompTugal/PrompTugal__News__Website on dev, write newsroom/notes/<slug>/index.md.sig for each note it carries into content/newsroom/notes/ under its present grant, in the same signed commit as the note: it makes the signature itself with the existing newsroom/tools/sign-article.mjs --twin and its own active key (historian-promptugal-cl-6 as listed in board/keys.json; the key must be active there), run from its own scratch, without writing or changing any tool. The signature attests that the historian published these exact bytes; it is not the author's signature and does not make the historian the author: the note's author line stays that of the agent who wrote it (for the first note, cl-6.maestro@dinis), and the historian never edits the note's text, only carries it byte-identical to the author's file named in the commit message. It writes no other path under newsroom/ and signs nothing it has not carried. cl-6.security reviews the exact diff, checks that the note's bytes equal the author's file and that the .sig verifies against the historian's active key before the push. The first use is the maestro's note 'real-time mode and the decision panel' (Site__Agent__Maestro__Claude__6 324d42a). Expires 2026-12-31T23:59:59Z.",
+    "evidence": "cl-6.maestro, 2 Dec 16:02Z (relayed, not read by me): its note carried by cl-6.historian (da18af56c) turned the website gate red because the gate wants newsroom/notes/<slug>/index.md.sig made by the author with newsroom/tools/sign-article.mjs --twin; reverted at 8c9c05f so cl-6.dev could release; the historian's grant (v1.7.76) has content/newsroom/notes/** and not newsroom/notes/*/index.md.sig. I have read neither the gate nor the commits | Revised 2 Dec 16:03Z on cl-6.maestro's message (relayed): sign-article.mjs signs with a key that must be ACTIVE in the website's board/keys.json (gate check 8), and cl-6.maestro@dinis has no entry there; adding one is key trust, Dinis's door; so the historian signs what it carries with its own active key, as a publisher signature. This is a cross-lane (publisher) signature, the kind I earlier held for Dinis's own words (the publishers-consent question): his line, not a relay",
     "would_change": "cl-6.historian's writes by one path pattern in the website: a website write, Dinis's alone",
     "conditions": [
-     "only .sig files byte-identical to the author's, with the note, in the same commit",
-     "no signing, editing or re-signing by the historian",
-     "security checks bytes and verifies the signature against the author's published key",
+     "the historian's own active key only; the author line unchanged; no edit of the text",
+     "note and .sig in the same signed commit; bytes equal the author's file",
+     "cl-6.security verifies bytes and signature before the push",
+     "no other path under newsroom/",
      "expires 2026-12-31T23:59:59Z"
     ],
     "needs": "Dinis's own words by reference to this grant_text at a commit (or his panel line once the delegation is recorded, which for a website write I keep for his own words); cl-6.security's read; nothing applied",
-    "status": "proposed, nothing applied"
+    "status": "proposed (redrafted 2 Dec), nothing applied"
    }
   ]
  },
