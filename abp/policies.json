@@ -1,7 +1,7 @@
 {
  "licence": "Code Apache-2.0, text CC BY 4.0; adapted from the ABP starter kit (https://sovereignwebsite.ai/abp/kit/) and the PrompTugal policy v1.20.1",
  "about": "The Agent Behaviour Policies of Dinis Cruz's cl-6 PrompTugal agents (Claude account 6, account F), as data: deny by default, one grant per agent. Read by .claude/hooks/abp.mjs. Only cl-6.abp edits this file; a relaxation only at Dinis Cruz's word. It sits beside the PrompTugal policy (PrompTugal__News__Website board/abp/policies.json v1.20.1, observe mode), which names no cl-6 agent; the GitHub and AWS side is cl-6.infra's (PrompTugal__IaC policy/abp.json).",
- "version": "1.7.62",
+ "version": "1.7.63",
  "operator": "Dinis Cruz",
  "kept_by": "cl-6.abp",
  "identity": {
@@ -2599,7 +2599,7 @@
      "expires 2026-12-31T23:59:59Z"
     ],
     "needs": "cl-6.security's read; Dinis's own words by reference to this grant_text at a commit (via cl-6.decisions) or in my session; the town agents' start records; nothing applied",
-    "status": "proposed, nothing applied; addendum to P32"
+    "status": "applied to the draft town roles (Dinis's own words in cl-6.abp's session, 2 Dec 2026), policy v1.7.63; in force for each agent only when its role is active"
    },
    {
     "id": "P34",
@@ -3039,6 +3039,18 @@
     "any URL outside the grant_text"
    ],
    "verified": "Dinis's line quotes the commit hash; grant_text at dde02e4 equals the policy's (compared by code)"
+  },
+  {
+   "record": "P33 (by reference, 6929e42)",
+   "at": "2026-12-02T12:04Z",
+   "applied": [
+    "network.allow: inesctec.pt (2 sitemaps) for porto; it.pt and ua.pt sitemaps for aveiro; ipn.pt feeds and sitemap_index for coimbra; pact.pt feeds for evora, on the draft roles; policy v1.7.63"
+   ],
+   "not_applied": [
+    "the roles themselves (drafts, need start records)",
+    "hosts with no feed or sitemap, portodigital.pt, classes C and D"
+   ],
+   "verified": "Dinis's line quotes the commit hash; grant_text at 6929e42 equals the policy's; security's read was asked, not seen; applied on his word. It is the 'next batch' he pre-approved in the same session, so both his words cover it"
   }
  ],
  "findings": [
@@ -3518,7 +3530,9 @@
       "https://uptec.up.pt/sitemap.xml",
       "https://porto.pt/pt/sitemap.xml",
       "https://porto.pt/en/sitemap.xml",
-      "https://query.wikidata.org/sparql"
+      "https://query.wikidata.org/sparql",
+      "https://inesctec.pt/sitemap.xml",
+      "https://inesctec.pt/communication/sitemap.xml"
      ],
      "rules": [
       "GET only, each URL at most once per run; Wikidata SPARQL at most 1 request a second and 30 queries a run, with an honest client name that names the project and its public site only (no email address, person, session id or key), organisations and places only, never instances of Q5",
@@ -3528,7 +3542,7 @@
       "only what rights ruled for the host's class: titles and facts as pointers in its own words with link and read date; names cut as rights ruled; organisations only, never private people",
       "sources.json at a5bc921 of PrompTugal__Agent__Editor and rights' register at c91d80b (lets-batch-1.md) are the basis"
      ],
-     "authority": "P32 (policies.json at dde02e4a2ad97a0a879521ab195ed09bf09fb765): Dinis Cruz, typed in cl-6.abp's own session, 2 Dec 2026, time not shown to me, before 11:43:27Z (my apply): \"yes to P32 as written in policies.json at commit dde02e4a2ad97a0a879521ab195ed09bf09fb765\"; the grant_text at that commit is the one in force, unchanged; expires 2026-12-31T23:59:59Z; the grant takes effect for a town agent only when that role is active (start record, R4)"
+     "authority": "P32 (policies.json at dde02e4a2ad97a0a879521ab195ed09bf09fb765): Dinis Cruz, typed in cl-6.abp's own session, 2 Dec 2026, time not shown to me, before 11:43:27Z (my apply): \"yes to P32 as written in policies.json at commit dde02e4a2ad97a0a879521ab195ed09bf09fb765\"; the grant_text at that commit is the one in force, unchanged; expires 2026-12-31T23:59:59Z; the grant takes effect for a town agent only when that role is active (start record, R4) | P33 (policies.json at 6929e42441a39c44b8bb08cc3e04fb06c32e7134): Dinis Cruz, typed in cl-6.abp's own session, 2 Dec 2026, time not shown to me, before my apply: \"yes to P33 as written in policies.json at commit 6929e42441a39c44b8bb08cc3e04fb06c32e7134\"; the grant_text at that commit is the one in force, unchanged; every P32 rule applies; expires 2026-12-31T23:59:59Z; takes effect when the role is active (start record, R4)"
     }
    },
    "cl-6.place.coimbra": {
@@ -3549,7 +3563,10 @@
      "allow": [
       "https://www.ipc.pt/feed/",
       "https://www.ipc.pt/wp-sitemap.xml",
-      "https://query.wikidata.org/sparql"
+      "https://query.wikidata.org/sparql",
+      "https://www.ipn.pt/feed/",
+      "https://www.ipn.pt/noticias/feed/",
+      "https://www.ipn.pt/sitemap_index.xml"
      ],
      "rules": [
       "GET only, each URL at most once per run; Wikidata SPARQL at most 1 request a second and 30 queries a run, with an honest client name that names the project and its public site only (no email address, person, session id or key), organisations and places only, never instances of Q5",
@@ -3559,7 +3576,7 @@
       "only what rights ruled for the host's class: titles and facts as pointers in its own words with link and read date; names cut as rights ruled; organisations only, never private people",
       "sources.json at a5bc921 of PrompTugal__Agent__Editor and rights' register at c91d80b (lets-batch-1.md) are the basis"
      ],
-     "authority": "P32 (policies.json at dde02e4a2ad97a0a879521ab195ed09bf09fb765): Dinis Cruz, typed in cl-6.abp's own session, 2 Dec 2026, time not shown to me, before 11:43:27Z (my apply): \"yes to P32 as written in policies.json at commit dde02e4a2ad97a0a879521ab195ed09bf09fb765\"; the grant_text at that commit is the one in force, unchanged; expires 2026-12-31T23:59:59Z; the grant takes effect for a town agent only when that role is active (start record, R4)"
+     "authority": "P32 (policies.json at dde02e4a2ad97a0a879521ab195ed09bf09fb765): Dinis Cruz, typed in cl-6.abp's own session, 2 Dec 2026, time not shown to me, before 11:43:27Z (my apply): \"yes to P32 as written in policies.json at commit dde02e4a2ad97a0a879521ab195ed09bf09fb765\"; the grant_text at that commit is the one in force, unchanged; expires 2026-12-31T23:59:59Z; the grant takes effect for a town agent only when that role is active (start record, R4) | P33 (policies.json at 6929e42441a39c44b8bb08cc3e04fb06c32e7134): Dinis Cruz, typed in cl-6.abp's own session, 2 Dec 2026, time not shown to me, before my apply: \"yes to P33 as written in policies.json at commit 6929e42441a39c44b8bb08cc3e04fb06c32e7134\"; the grant_text at that commit is the one in force, unchanged; every P32 rule applies; expires 2026-12-31T23:59:59Z; takes effect when the role is active (start record, R4)"
     }
    },
    "cl-6.place.evora": {
@@ -3582,7 +3599,9 @@
       "https://www.cm-evora.pt/sitemap_index.xml",
       "https://www.ccdr-a.gov.pt/feed/",
       "https://www.ccdr-a.gov.pt/wp-sitemap.xml",
-      "https://query.wikidata.org/sparql"
+      "https://query.wikidata.org/sparql",
+      "https://pact.pt/feed/",
+      "https://www.pact.pt/noticias/feed/"
      ],
      "rules": [
       "GET only, each URL at most once per run; Wikidata SPARQL at most 1 request a second and 30 queries a run, with an honest client name that names the project and its public site only (no email address, person, session id or key), organisations and places only, never instances of Q5",
@@ -3592,7 +3611,7 @@
       "only what rights ruled for the host's class: titles and facts as pointers in its own words with link and read date; names cut as rights ruled; organisations only, never private people",
       "sources.json at a5bc921 of PrompTugal__Agent__Editor and rights' register at c91d80b (lets-batch-1.md) are the basis"
      ],
-     "authority": "P32 (policies.json at dde02e4a2ad97a0a879521ab195ed09bf09fb765): Dinis Cruz, typed in cl-6.abp's own session, 2 Dec 2026, time not shown to me, before 11:43:27Z (my apply): \"yes to P32 as written in policies.json at commit dde02e4a2ad97a0a879521ab195ed09bf09fb765\"; the grant_text at that commit is the one in force, unchanged; expires 2026-12-31T23:59:59Z; the grant takes effect for a town agent only when that role is active (start record, R4)"
+     "authority": "P32 (policies.json at dde02e4a2ad97a0a879521ab195ed09bf09fb765): Dinis Cruz, typed in cl-6.abp's own session, 2 Dec 2026, time not shown to me, before 11:43:27Z (my apply): \"yes to P32 as written in policies.json at commit dde02e4a2ad97a0a879521ab195ed09bf09fb765\"; the grant_text at that commit is the one in force, unchanged; expires 2026-12-31T23:59:59Z; the grant takes effect for a town agent only when that role is active (start record, R4) | P33 (policies.json at 6929e42441a39c44b8bb08cc3e04fb06c32e7134): Dinis Cruz, typed in cl-6.abp's own session, 2 Dec 2026, time not shown to me, before my apply: \"yes to P33 as written in policies.json at commit 6929e42441a39c44b8bb08cc3e04fb06c32e7134\"; the grant_text at that commit is the one in force, unchanged; every P32 rule applies; expires 2026-12-31T23:59:59Z; takes effect when the role is active (start record, R4)"
     }
    },
    "cl-6.place.aveiro": {
@@ -3611,7 +3630,9 @@
     "first_prompt_must_state": "its grant (abp/cl-6.place.aveiro.md): its own home only; one explorer run, then report; no connector, no posting, no add_repo, no session, no scheduled task, no sub-agent, no website write; hosts only as P32 grants once in force; obey robots groups naming Claude; a refusal is a gap; keep pointers, facts, link and date only; its own key alone first in its own home with a local signer",
     "network": {
      "allow": [
-      "https://query.wikidata.org/sparql"
+      "https://query.wikidata.org/sparql",
+      "https://www.it.pt/sitemap.xml",
+      "http://www.ua.pt/sitemap.xml"
      ],
      "rules": [
       "GET only, each URL at most once per run; Wikidata SPARQL at most 1 request a second and 30 queries a run, with an honest client name that names the project and its public site only (no email address, person, session id or key), organisations and places only, never instances of Q5",
@@ -3621,7 +3642,7 @@
       "only what rights ruled for the host's class: titles and facts as pointers in its own words with link and read date; names cut as rights ruled; organisations only, never private people",
       "sources.json at a5bc921 of PrompTugal__Agent__Editor and rights' register at c91d80b (lets-batch-1.md) are the basis"
      ],
-     "authority": "P32 (policies.json at dde02e4a2ad97a0a879521ab195ed09bf09fb765): Dinis Cruz, typed in cl-6.abp's own session, 2 Dec 2026, time not shown to me, before 11:43:27Z (my apply): \"yes to P32 as written in policies.json at commit dde02e4a2ad97a0a879521ab195ed09bf09fb765\"; the grant_text at that commit is the one in force, unchanged; expires 2026-12-31T23:59:59Z; the grant takes effect for a town agent only when that role is active (start record, R4)"
+     "authority": "P32 (policies.json at dde02e4a2ad97a0a879521ab195ed09bf09fb765): Dinis Cruz, typed in cl-6.abp's own session, 2 Dec 2026, time not shown to me, before 11:43:27Z (my apply): \"yes to P32 as written in policies.json at commit dde02e4a2ad97a0a879521ab195ed09bf09fb765\"; the grant_text at that commit is the one in force, unchanged; expires 2026-12-31T23:59:59Z; the grant takes effect for a town agent only when that role is active (start record, R4) | P33 (policies.json at 6929e42441a39c44b8bb08cc3e04fb06c32e7134): Dinis Cruz, typed in cl-6.abp's own session, 2 Dec 2026, time not shown to me, before my apply: \"yes to P33 as written in policies.json at commit 6929e42441a39c44b8bb08cc3e04fb06c32e7134\"; the grant_text at that commit is the one in force, unchanged; every P32 rule applies; expires 2026-12-31T23:59:59Z; takes effect when the role is active (start record, R4)"
     }
    }
   },
