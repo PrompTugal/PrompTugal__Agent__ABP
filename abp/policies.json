@@ -1,7 +1,7 @@
 {
  "licence": "Code Apache-2.0, text CC BY 4.0; adapted from the ABP starter kit (https://sovereignwebsite.ai/abp/kit/) and the PrompTugal policy v1.20.1",
  "about": "The Agent Behaviour Policies of Dinis Cruz's cl-6 PrompTugal agents (Claude account 6, account F), as data: deny by default, one grant per agent. Read by .claude/hooks/abp.mjs. Only cl-6.abp edits this file; a relaxation only at Dinis Cruz's word. It sits beside the PrompTugal policy (PrompTugal__News__Website board/abp/policies.json v1.20.1, observe mode), which names no cl-6 agent; the GitHub and AWS side is cl-6.infra's (PrompTugal__IaC policy/abp.json).",
- "version": "1.7.53",
+ "version": "1.7.54",
  "operator": "Dinis Cruz",
  "kept_by": "cl-6.abp",
  "identity": {
@@ -2567,6 +2567,23 @@
     ],
     "needs": "cl-6.security's read; Dinis's own words by reference to this grant_text at a commit (via cl-6.decisions) or in my session; the town agents' start records; nothing applied",
     "status": "proposed, nothing applied; addendum to P32"
+   },
+   {
+    "id": "P34",
+    "since": "2026-12-02",
+    "role": "cl-6.lvt, cl-6.algarve (their sessions of the 2 Dec refresh)",
+    "proposal": "one same-name key rotation in .github/ci/signers-pin.json for each of the two region leads, signed by the outgoing key",
+    "grant_text": "For one rotation each, cl-6.lvt and cl-6.algarve may change one file in their own cell repository, .github/ci/signers-pin.json: only the entry that names their own role (cl-6.lvt@PrompTugal.dinis, cl-6.algarve@PrompTugal.dinis) is changed, from the outgoing session's key to the successor session's key; the entry's name and every other entry and byte of the file stay as they are; the outgoing key is moved to site/keys/superseded/ in the same commit. The commit that changes the pin is signed by the OUTGOING key (the successor's key does not sign its own entry), carries the trailers Agent: and Claude-Session: of the outgoing session, and names the successor's key by its fingerprint; the successor's own key file is published alone first in the same home. cl-6.security reads the exact diff and passes it, naming the sha256, before the push. No other .github file, no workflow, no other repository. Expires 2026-12-09T23:59:59Z.",
+    "evidence": "cl-6.maestro, 2 Dec 03:33Z (relayed, not read by me): the lvt predecessor will not change the pin for its successor without my note that it is inside its grant. The role grants (v1.7.53) allow .github files only byte-identical to the cell template's pinned files; a pin that names a key is a trust file, not template bytes. The rotation rule agreed with cl-6.security on 1 Dec: the outgoing key signs the successor's entry",
+    "would_change": "the two roles' write set by one .github file, for one rotation each: a widening of a trust file, Dinis's alone",
+    "conditions": [
+     "same name, only the key changes",
+     "outgoing key signs; successor key published first and alone",
+     "cl-6.security reads the exact diff and passes it before the push",
+     "one-off, expires 2026-12-09T23:59:59Z"
+    ],
+    "needs": "cl-6.security's read; Dinis's own words by reference to this grant_text at a commit (via cl-6.decisions) or in my session; nothing applied",
+    "status": "proposed, nothing applied"
    }
   ]
  },
