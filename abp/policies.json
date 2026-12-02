@@ -1,7 +1,7 @@
 {
  "licence": "Code Apache-2.0, text CC BY 4.0; adapted from the ABP starter kit (https://sovereignwebsite.ai/abp/kit/) and the PrompTugal policy v1.20.1",
  "about": "The Agent Behaviour Policies of Dinis Cruz's cl-6 PrompTugal agents (Claude account 6, account F), as data: deny by default, one grant per agent. Read by .claude/hooks/abp.mjs. Only cl-6.abp edits this file; a relaxation only at Dinis Cruz's word. It sits beside the PrompTugal policy (PrompTugal__News__Website board/abp/policies.json v1.20.1, observe mode), which names no cl-6 agent; the GitHub and AWS side is cl-6.infra's (PrompTugal__IaC policy/abp.json).",
- "version": "1.7.68",
+ "version": "1.7.69",
  "operator": "Dinis Cruz",
  "kept_by": "cl-6.abp",
  "identity": {
@@ -3761,9 +3761,22 @@
    "cl-6.place.braga": {
     "focus": "the Braga town agent of the sourced-local-news mode: one explorer run into weeks/2026-W49/ in its own home, per the Editor's lets/SCHEMA.md (PrompTugal__Agent__Editor a5bc921), then it reports and is archived; no standing wake; Sonnet. Its reads of outside hosts are only those P32 grants for Braga once P32 is in force; until then it reads github.com only and works from what is in its home and the Editor's public files.",
     "writes": [
-     "**"
+     "*.md",
+     "*.json",
+     "data/**",
+     "weeks/**",
+     "notes/**",
+     "records/**",
+     "sources/**",
+     "drafts/**",
+     "briefs/**",
+     "reports/**",
+     "strategy/**",
+     "lets/**",
+     "docs/**",
+     "history/**"
     ],
-    "writes_note": "'**' means inside its own home PrompTugal/PrompTugal__Agent__Place__Braga only (the repository exists; it is also named in P23 for cl-6.places, which stops running it); the common protected paths still apply; no .github/**",
+    "writes_note": "narrowed 2 Dec 2026 on cl-6.security's request (a tightening, mine): no '**', no .github/**, no .claude/**; inside its own home only; stopgap list",
     "subagents": false,
     "repos": [
      "PrompTugal/PrompTugal__Agent__Place__Braga"
@@ -3792,9 +3805,22 @@
    "cl-6.place.porto": {
     "focus": "the Porto town agent of the sourced-local-news mode: one explorer run into weeks/2026-W49/ in its own home, per the Editor's lets/SCHEMA.md (PrompTugal__Agent__Editor a5bc921), then it reports and is archived; no standing wake; Sonnet. Its reads of outside hosts are only those P32 grants for Porto once P32 is in force; until then it reads github.com only and works from what is in its home and the Editor's public files.",
     "writes": [
-     "**"
+     "*.md",
+     "*.json",
+     "data/**",
+     "weeks/**",
+     "notes/**",
+     "records/**",
+     "sources/**",
+     "drafts/**",
+     "briefs/**",
+     "reports/**",
+     "strategy/**",
+     "lets/**",
+     "docs/**",
+     "history/**"
     ],
-    "writes_note": "'**' means inside its own home PrompTugal/PrompTugal__Agent__Place__Porto only (the repository exists; it is also named in P23 for cl-6.places, which stops running it); the common protected paths still apply; no .github/**",
+    "writes_note": "narrowed 2 Dec 2026 on cl-6.security's request (a tightening, mine): no '**', no .github/**, no .claude/**; inside its own home only; stopgap list",
     "subagents": false,
     "repos": [
      "PrompTugal/PrompTugal__Agent__Place__Porto"
@@ -3826,9 +3852,22 @@
    "cl-6.place.coimbra": {
     "focus": "the Coimbra town agent of the sourced-local-news mode: one explorer run into weeks/2026-W49/ in its own home, per the Editor's lets/SCHEMA.md (PrompTugal__Agent__Editor a5bc921), then it reports and is archived; no standing wake; Sonnet. Its reads of outside hosts are only those P32 grants for Coimbra once P32 is in force; until then it reads github.com only and works from what is in its home and the Editor's public files.",
     "writes": [
-     "**"
+     "*.md",
+     "*.json",
+     "data/**",
+     "weeks/**",
+     "notes/**",
+     "records/**",
+     "sources/**",
+     "drafts/**",
+     "briefs/**",
+     "reports/**",
+     "strategy/**",
+     "lets/**",
+     "docs/**",
+     "history/**"
     ],
-    "writes_note": "'**' means inside its own home PrompTugal/PrompTugal__Agent__Place__Coimbra only (the repository exists; it is also named in P23 for cl-6.places, which stops running it); the common protected paths still apply; no .github/**",
+    "writes_note": "narrowed 2 Dec 2026 on cl-6.security's request (a tightening, mine): no '**', no .github/**, no .claude/**; inside its own home only; stopgap list",
     "subagents": false,
     "repos": [
      "PrompTugal/PrompTugal__Agent__Place__Coimbra"
@@ -3860,9 +3899,22 @@
    "cl-6.place.evora": {
     "focus": "the Evora town agent of the sourced-local-news mode: one explorer run into weeks/2026-W49/ in its own home, per the Editor's lets/SCHEMA.md (PrompTugal__Agent__Editor a5bc921), then it reports and is archived; no standing wake; Sonnet. Its reads of outside hosts are only those P32 grants for Evora once P32 is in force; until then it reads github.com only and works from what is in its home and the Editor's public files.",
     "writes": [
-     "**"
+     "*.md",
+     "*.json",
+     "data/**",
+     "weeks/**",
+     "notes/**",
+     "records/**",
+     "sources/**",
+     "drafts/**",
+     "briefs/**",
+     "reports/**",
+     "strategy/**",
+     "lets/**",
+     "docs/**",
+     "history/**"
     ],
-    "writes_note": "'**' means inside its own home PrompTugal/PrompTugal__Agent__Place__Evora only (the repository exists; it is also named in P23 for cl-6.places, which stops running it); the common protected paths still apply; no .github/**",
+    "writes_note": "narrowed 2 Dec 2026 on cl-6.security's request (a tightening, mine): no '**', no .github/**, no .claude/**; inside its own home only; stopgap list",
     "subagents": false,
     "repos": [
      "PrompTugal/PrompTugal__Agent__Place__Evora"
@@ -3895,9 +3947,22 @@
    "cl-6.place.aveiro": {
     "focus": "the Aveiro town agent of the sourced-local-news mode: one explorer run into weeks/2026-W49/ in its own home, per the Editor's lets/SCHEMA.md (PrompTugal__Agent__Editor a5bc921), then it reports and is archived; no standing wake; Sonnet. Its reads of outside hosts are only those P32 grants for Aveiro once P32 is in force; until then it reads github.com only and works from what is in its home and the Editor's public files. No host in its list is ruled READ OK: its run is Wikidata (once P32 is in force) plus the record of what refused.",
     "writes": [
-     "**"
+     "*.md",
+     "*.json",
+     "data/**",
+     "weeks/**",
+     "notes/**",
+     "records/**",
+     "sources/**",
+     "drafts/**",
+     "briefs/**",
+     "reports/**",
+     "strategy/**",
+     "lets/**",
+     "docs/**",
+     "history/**"
     ],
-    "writes_note": "'**' means inside its own home PrompTugal/PrompTugal__Agent__Place__Aveiro only (the repository exists; it is also named in P23 for cl-6.places, which stops running it); the common protected paths still apply; no .github/**",
+    "writes_note": "narrowed 2 Dec 2026 on cl-6.security's request (a tightening, mine): no '**', no .github/**, no .claude/**; inside its own home only; stopgap list",
     "subagents": false,
     "repos": [
      "PrompTugal/PrompTugal__Agent__Place__Aveiro"
