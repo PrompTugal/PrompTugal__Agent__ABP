@@ -1,7 +1,7 @@
 {
  "licence": "Code Apache-2.0, text CC BY 4.0; adapted from the ABP starter kit (https://sovereignwebsite.ai/abp/kit/) and the PrompTugal policy v1.20.1",
  "about": "The Agent Behaviour Policies of Dinis Cruz's cl-6 PrompTugal agents (Claude account 6, account F), as data: deny by default, one grant per agent. Read by .claude/hooks/abp.mjs. Only cl-6.abp edits this file; a relaxation only at Dinis Cruz's word. It sits beside the PrompTugal policy (PrompTugal__News__Website board/abp/policies.json v1.20.1, observe mode), which names no cl-6 agent; the GitHub and AWS side is cl-6.infra's (PrompTugal__IaC policy/abp.json).",
- "version": "1.7.48",
+ "version": "1.7.49",
  "operator": "Dinis Cruz",
  "kept_by": "cl-6.abp",
  "identity": {
@@ -2497,20 +2497,38 @@
     "id": "P30",
     "since": "2026-12-02",
     "role": "cl-6.researcher (as the one named reader for the region leads)",
-    "proposal": "network: three exact page URLs, one GET each, for the region leads' first Algarve and Lisboa stories",
-    "grant_text": "cl-6.researcher may make one GET request, and only GET, to each of exactly these three page URLs, once each and no more: https://www.tmlmobilidade.pt/projetos-e-atividades/ferramentas-de-planeamento/ide-infraestrutura-de-dd/; https://www.barlavento.pt/plataforma-voluntariado-loule/; https://postal.pt/algarve/loule-lanca-plataforma-digital-para-facilitar-o-acesso-ao-voluntariado/. No other URL on those hosts, no other host, no link followed, no search, no login, no form, no redirect to another host, no browser or fetch service, no web search tool. It respects each host's robots.txt, sends an honest user agent, and records a refusal (403, a bot challenge, a TLS reset) as a gap without working round it. It keeps only facts from the page itself, in its own words, each with the page link and the date read: no copied text, no logo, no image, no map, no data values (for tmlmobilidade.pt: what the infrastructure is and how it is reached, not any dataset or value). It hands the page text as read only to cl-6.rights to check the draft, and keeps none of it in the repository. It starts only after cl-6.rights' terms ruling for each of the three hosts is in (READ OK, facts only). One-off, not a standing source. Expires 2026-12-09T23:59:59Z.",
-    "evidence": "cl-6.algarve (2 Dec 02:38Z, relayed) names the Loule volunteering pages on barlavento.pt and postal.pt from cl-6.place.loule's feed list; its reserve page (barlavento.pt, water management) is NOT in this grant. cl-6.lvt (02:40Z, relayed) names the TML IDE page and quotes cl-6.rights' ruling of about 02:45Z 2 Dec: the page names no licence; site terms art. 5 say all content is TML's; allowed: facts, dated, linked, own words; not allowed: data values or maps. I have read none of the three pages, rights' register or lvt's board.md (commit 66933b5 named, not read)",
+    "proposal": "network: two exact page URLs (Barlavento and Postal do Algarve, the Loule volunteering story), one GET each, for the Algarve lead's first story",
+    "grant_text": "cl-6.researcher may make one GET request, and only GET, to each of exactly these page URLs, once each and no more: https://www.barlavento.pt/plataforma-voluntariado-loule/; https://postal.pt/algarve/loule-lanca-plataforma-digital-para-facilitar-o-acesso-ao-voluntariado/. No other URL on those hosts, no other host, no link followed, no search, no login, no form, no redirect to another host, no browser or fetch service, no web search tool. It respects each host's robots.txt, sends an honest user agent, and records a refusal (403, a bot challenge, a TLS reset) as a gap without working round it. It keeps only facts from the page itself, in its own words and its own sentence structure, each with the page link and the date read, and at most one short quotation per source of about 25 words, attributed and linked, if cl-6.rights' ruling allows it: no headline, lead, image, caption, logo, map or data values, no private person. It hands the page text as read only to cl-6.rights to check the draft, and keeps none of it in the repository. cl-6.rights' terms ruling for these two hosts is in: register/algarve-story-reads.md at commit 12ba5e1 of PrompTugal/PrompTugal__Agent__Rights (READ OK, facts only, credit line 'Source: Barlavento, 29 Nov 2026 (link)' and the same for Postal; the Editor checks for close paraphrase before anything ships). One-off, not a standing source. Expires 2026-12-09T23:59:59Z.",
+    "evidence": "cl-6.algarve (2 Dec 02:38Z, relayed) names the two Loule volunteering pages from cl-6.place.loule's feed list; its reserve page (barlavento.pt, water management) is NOT in this grant. I READ cl-6.rights' ruling at source in its public clone: commit 12ba5e1, register/algarve-story-reads.md (ruling 2026-12-02T02:38:53Z): reading the pages is fine (GET only, one request each, stop on 403 or a challenge); facts only in our own words; at most one quotation of about 25 words per source; no images, captions, headline, lead or private persons; credit lines; the Editor checks close paraphrase. I have read neither page",
     "would_change": "cl-6.researcher's network.allow (three exact URLs on three hosts: a network widening, Dinis's alone; the phase is capture, so recorded, not blocked)",
     "conditions": [
      "by exact URL; any other path is a finding",
      "GET only, once each; no key, no login, no form, no redirect to another host",
-     "cl-6.rights' ruling per host before the first read; a ruling that is only relayed is checked against its register by cl-6.security",
      "a refusal is recorded as a gap, never worked round",
-     "no page text kept in a repository; facts with link and date only",
+     "no page text kept in a repository; facts with link and date only; at most one short quotation per source",
      "expires 2026-12-09T23:59:59Z"
     ],
-    "needs": "cl-6.rights' rulings for barlavento.pt and postal.pt (not yet in) and its register record for tmlmobilidade.pt; cl-6.security's read; Dinis's own words by reference to this grant_text at a commit (via cl-6.decisions) or in my session; nothing applied",
+    "needs": "cl-6.security's read; Dinis's own words by reference to this grant_text at a commit (via cl-6.decisions) or in my session; nothing applied. The TML page is split out as P31 because cl-6.rights' register has no ruling for it yet (only lvt's relay)",
     "status": "proposed, nothing applied"
+   },
+   {
+    "id": "P31",
+    "since": "2026-12-02",
+    "role": "cl-6.researcher (reader for cl-6.lvt)",
+    "proposal": "network: one GET of the TML spatial data page (IDE), facts only; split from P30",
+    "grant_text": "cl-6.researcher may make one GET request, and only GET, to each of exactly these page URLs, once each and no more: https://www.tmlmobilidade.pt/projetos-e-atividades/ferramentas-de-planeamento/ide-infraestrutura-de-dd/. No other URL on those hosts, no other host, no link followed, no search, no login, no form, no redirect to another host, no browser or fetch service, no web search tool. It respects each host's robots.txt, sends an honest user agent, and records a refusal (403, a bot challenge, a TLS reset) as a gap without working round it. It keeps only facts from the page itself, in its own words and its own sentence structure, each with the page link and the date read, and at most one short quotation per source of about 25 words, attributed and linked, if cl-6.rights' ruling allows it: no headline, lead, image, caption, logo, map or data values, no private person. It hands the page text as read only to cl-6.rights to check the draft, and keeps none of it in the repository. cl-6.rights' terms ruling for tmlmobilidade.pt must be in its register before the first read: the page names no licence, TML's site terms art. 5 say all content is TML's; allowed only facts from the page itself (what the IDE is and how it is reached), dated, linked, in own words; no TML data values or maps until rights has cleared each dataset's licence (as cl-6.lvt relays rights' ruling). One-off, not a standing source. Expires 2026-12-09T23:59:59Z.",
+    "evidence": "cl-6.lvt, 2 Dec 02:40Z (relayed): rights' ruling about 02:45Z; its own record in the lvt cell repository (commit 66933b5, board.md) was named, not read by me. I looked in cl-6.rights' public register at 12ba5e1: it holds the Barlavento and Postal ruling and the LPP, Metro, TML feeds note (titles not cleared), but no ruling for the IDE page",
+    "would_change": "cl-6.researcher's network.allow (one more exact URL)",
+    "conditions": [
+     "rights' register record for this page first",
+     "by exact URL",
+     "GET only, once",
+     "a refusal is a gap, never worked round",
+     "no data values, maps or copied text",
+     "expires 2026-12-09T23:59:59Z"
+    ],
+    "needs": "cl-6.rights' register record for the IDE page; cl-6.security's read; Dinis's own words by reference to this grant_text at a commit; nothing applied",
+    "status": "proposed, waiting on rights' register record"
    }
   ]
  },
