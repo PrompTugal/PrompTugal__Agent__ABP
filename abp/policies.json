@@ -1,7 +1,7 @@
 {
  "licence": "Code Apache-2.0, text CC BY 4.0; adapted from the ABP starter kit (https://sovereignwebsite.ai/abp/kit/) and the PrompTugal policy v1.20.1",
  "about": "The Agent Behaviour Policies of Dinis Cruz's cl-6 PrompTugal agents (Claude account 6, account F), as data: deny by default, one grant per agent. Read by .claude/hooks/abp.mjs. Only cl-6.abp edits this file; a relaxation only at Dinis Cruz's word. It sits beside the PrompTugal policy (PrompTugal__News__Website board/abp/policies.json v1.20.1, observe mode), which names no cl-6 agent; the GitHub and AWS side is cl-6.infra's (PrompTugal__IaC policy/abp.json).",
- "version": "1.7.74",
+ "version": "1.7.75",
  "operator": "Dinis Cruz",
  "kept_by": "cl-6.abp",
  "identity": {
@@ -3021,7 +3021,7 @@
     "since": "2026-12-02",
     "role": "cl-6.reader",
     "proposal": "writes: one file, tools/rd.py (its fetch helper), in its own home",
-    "grant_text": "cl-6.reader may write one file in its own home, PrompTugal/PrompTugal__Agent__Reader: tools/rd.py, its own fetch helper, and no other file under tools/. The helper only performs the GET requests that P40 grants (the exact endpoints, the per-run limits, the client name 'PrompTugalReader/0.1 (+https://promptugal.news)' and nothing else in the user agent), stops a host at its first 429 or 403 and records a gap, follows no redirect to another host, parses XML with external entities and DTD loading off, and holds no key, token or secret. It is not a workflow and is never run from CI or a page. Each change to tools/rd.py is a signed commit that cl-6.security reads, and a read of the diff by cl-6.security precedes the reader's next run. Expires with the P40 grant, 2026-12-09T23:59:59Z.",
+    "grant_text": "cl-6.reader may write one file in its own home, PrompTugal/PrompTugal__Agent__Reader: tools/rd.py, its own fetch helper, and no other file under tools/. The helper only performs the GET requests that P40 grants (the exact endpoints, the per-run limits, the client name 'PrompTugalReader/0.1 (+https://promptugal.news)' and nothing else in the user agent), stops a host at its first 429 or 403 and records a gap, follows no redirect to another host, parses XML with external entities and DTD loading off, and holds no key, token or secret. It is not a workflow and is never run from CI or a page. Each change to tools/rd.py is a signed commit that cl-6.security reads, and a read of the diff by cl-6.security precedes the reader's next run. Expires with the P40 grant, 2026-12-09T23:59:59Z. The first commit of tools/rd.py under this grant contains these six changes, which cl-6.security read from the current helper (Reader d729037, sha256 c97895b31136837f...) and asks for: (1) it refuses any URL that is not on P40's list (base URL plus the allowed parameters) before calling curl; (2) https only (--proto =https); (3) a size cap (--max-filesize, 20 MB as in P40); (4) on a refusal (401, 403, 429 or 5xx) it deletes the downloaded body; (5) a secure temporary file (mkstemp, not mktemp); (6) the output tag is sanitised to [A-Za-z0-9_-] so the output path cannot leave its raw directory. Where the reader parses XML, external entities and DTD loading are off. The reader passes it only P40's exact URLs.",
     "evidence": "cl-6.security, 2 Dec 13:02Z (relayed): the reader's stop-on-refusal fix lives at tools/rd.py (Reader d729037, signed), and tools/ is not in its writes; security clears run 2 when it is. I have not read the file. A file the reader writes and then runs to make network reads is code with a reach: that is why this is a proposal for Dinis and not a correction like lets/**",
     "would_change": "cl-6.reader's writes by one file",
     "conditions": [
@@ -3029,10 +3029,11 @@
      "inside the P40 limits",
      "security reads each change before the next run",
      "no workflow, no secret",
-     "expires 2026-12-09T23:59:59Z"
+     "expires 2026-12-09T23:59:59Z",
+     "cl-6.security's six changes in the first commit (exact-URL check, https only, size cap, delete bodies on refusal, mkstemp, sanitised tag); security read the current helper and passed the text on 2 Dec 13:04Z"
     ],
     "needs": "Dinis's own words by reference to this grant_text at a commit; cl-6.security's read of the current rd.py; nothing applied",
-    "status": "proposed, nothing applied"
+    "status": "proposed, nothing applied; cl-6.security passed the text and listed six changes for the first commit"
    }
   ]
  },
