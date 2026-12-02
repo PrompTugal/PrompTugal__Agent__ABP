@@ -1,7 +1,7 @@
 {
  "licence": "Code Apache-2.0, text CC BY 4.0; adapted from the ABP starter kit (https://sovereignwebsite.ai/abp/kit/) and the PrompTugal policy v1.20.1",
  "about": "The Agent Behaviour Policies of Dinis Cruz's cl-6 PrompTugal agents (Claude account 6, account F), as data: deny by default, one grant per agent. Read by .claude/hooks/abp.mjs. Only cl-6.abp edits this file; a relaxation only at Dinis Cruz's word. It sits beside the PrompTugal policy (PrompTugal__News__Website board/abp/policies.json v1.20.1, observe mode), which names no cl-6 agent; the GitHub and AWS side is cl-6.infra's (PrompTugal__IaC policy/abp.json).",
- "version": "1.7.60",
+ "version": "1.7.61",
  "operator": "Dinis Cruz",
  "kept_by": "cl-6.abp",
  "identity": {
@@ -2582,7 +2582,7 @@
      "cl-6.security's three conditions (findings 8d386ca, 2 Dec 03:16Z): the Wikidata client name names the project and its public site only; SPARQL selects organisations and places only, never Q5; sitemaps give URLs and dates only, nothing found in them is fetched"
     ],
     "needs": "cl-6.security's read; Dinis's own words by reference to this grant_text at a commit (via cl-6.decisions) or in my session; each town agent's start record and role; nothing applied",
-    "status": "proposed, nothing applied; passed by cl-6.security with three conditions, now in the grant_text"
+    "status": "applied to the five draft town roles (Dinis's own words in cl-6.abp's session, 2 Dec 2026), policy v1.7.61; in force for each agent only when its role is active (start record, R4); P33 is separate"
    },
    {
     "id": "P33",
@@ -3009,6 +3009,19 @@
     "tecnico.ulisboa.pt (class C)"
    ],
    "verified": "Dinis's line quotes the commit hash; grant_text at 4931565 equals the policy's (compared by code); the phase is capture"
+  },
+  {
+   "record": "P32 (by reference, dde02e4)",
+   "at": "2026-12-02T11:44Z",
+   "applied": [
+    "network.allow with exact URLs on the five draft roles cl-6.place.braga, .porto, .coimbra, .evora (and Wikidata SPARQL for all five, Aveiro: Wikidata only); policy v1.7.61"
+   ],
+   "not_applied": [
+    "the roles themselves (draft; each needs a start record quoting Dinis's words)",
+    "P33 (separate)",
+    "any URL outside the grant_text"
+   ],
+   "verified": "Dinis's line quotes the commit hash; grant_text at dde02e4 equals the policy's (compared by code)"
   }
  ],
  "findings": [
@@ -3451,7 +3464,23 @@
     "never": "uses any connector, posts or sends anything outside, attaches a repository (no add_repo), starts a session or a scheduled task (starts and wakes are cl-6.maestro's only), uses a sub-agent, writes outside its own home, writes any website file or board/keys.json (its key goes in its own home, site/keys/<role>.json, alone in its first commit), writes any workflow or .github file, holds a key or token anywhere, reads a host beyond github.com except under P32 once it is in force (exact URLs only), reads a source behind a login, a bot challenge or a paywall, works round a refusal (403, challenge, reset, robots), obeys robots.txt groups for * and for every AI crawler group that names Claude, keeps page text (pointers, facts, link and date only), names a private person, publishes data whose licence is unclear; no browser, no fetch service, no web search tool; no new host",
     "model": "sonnet",
     "not_active": "DRAFT: nothing applies until a signed cl-6.decisions start record quotes Dinis's own words (session and event_uuid) naming this agent, its home and its one run; then the role moves to roles in one step. cl-6.maestro's names and terms are relayed, not read from a record",
-    "first_prompt_must_state": "its grant (abp/cl-6.place.braga.md): its own home only; one explorer run, then report; no connector, no posting, no add_repo, no session, no scheduled task, no sub-agent, no website write; hosts only as P32 grants once in force; obey robots groups naming Claude; a refusal is a gap; keep pointers, facts, link and date only; its own key alone first in its own home with a local signer"
+    "first_prompt_must_state": "its grant (abp/cl-6.place.braga.md): its own home only; one explorer run, then report; no connector, no posting, no add_repo, no session, no scheduled task, no sub-agent, no website write; hosts only as P32 grants once in force; obey robots groups naming Claude; a refusal is a gap; keep pointers, facts, link and date only; its own key alone first in its own home with a local signer",
+    "network": {
+     "allow": [
+      "https://www.cm-braga.pt/script/feed.php?id=1",
+      "https://www.cm-braga.pt/script/feed.php?id=2",
+      "https://query.wikidata.org/sparql"
+     ],
+     "rules": [
+      "GET only, each URL at most once per run; Wikidata SPARQL at most 1 request a second and 30 queries a run, with an honest client name that names the project and its public site only (no email address, person, session id or key), organisations and places only, never instances of Q5",
+      "a sitemap gives URLs and dates only: nothing found in it is fetched",
+      "no article or item page, no link followed, no other URL on these hosts, no other host, no search, no login, no form, no redirect to another host, no browser, fetch service or web search tool",
+      "robots.txt groups for *, its own agent name and every AI crawler group naming Claude (ClaudeBot, Claude-Web, Claude-User, anthropic-ai) obeyed; a refusal, 403, challenge or reset is a gap, never worked round",
+      "only what rights ruled for the host's class: titles and facts as pointers in its own words with link and read date; names cut as rights ruled; organisations only, never private people",
+      "sources.json at a5bc921 of PrompTugal__Agent__Editor and rights' register at c91d80b (lets-batch-1.md) are the basis"
+     ],
+     "authority": "P32 (policies.json at dde02e4a2ad97a0a879521ab195ed09bf09fb765): Dinis Cruz, typed in cl-6.abp's own session, 2 Dec 2026, time not shown to me, before 11:43:27Z (my apply): \"yes to P32 as written in policies.json at commit dde02e4a2ad97a0a879521ab195ed09bf09fb765\"; the grant_text at that commit is the one in force, unchanged; expires 2026-12-31T23:59:59Z; the grant takes effect for a town agent only when that role is active (start record, R4)"
+    }
    },
    "cl-6.place.porto": {
     "focus": "the Porto town agent of the sourced-local-news mode: one explorer run into weeks/2026-W49/ in its own home, per the Editor's lets/SCHEMA.md (PrompTugal__Agent__Editor a5bc921), then it reports and is archived; no standing wake; Sonnet. Its reads of outside hosts are only those P32 grants for Porto once P32 is in force; until then it reads github.com only and works from what is in its home and the Editor's public files.",
@@ -3466,7 +3495,24 @@
     "never": "uses any connector, posts or sends anything outside, attaches a repository (no add_repo), starts a session or a scheduled task (starts and wakes are cl-6.maestro's only), uses a sub-agent, writes outside its own home, writes any website file or board/keys.json (its key goes in its own home, site/keys/<role>.json, alone in its first commit), writes any workflow or .github file, holds a key or token anywhere, reads a host beyond github.com except under P32 once it is in force (exact URLs only), reads a source behind a login, a bot challenge or a paywall, works round a refusal (403, challenge, reset, robots), obeys robots.txt groups for * and for every AI crawler group that names Claude, keeps page text (pointers, facts, link and date only), names a private person, publishes data whose licence is unclear; no browser, no fetch service, no web search tool; no new host",
     "model": "sonnet",
     "not_active": "DRAFT: nothing applies until a signed cl-6.decisions start record quotes Dinis's own words (session and event_uuid) naming this agent, its home and its one run; then the role moves to roles in one step. cl-6.maestro's names and terms are relayed, not read from a record",
-    "first_prompt_must_state": "its grant (abp/cl-6.place.porto.md): its own home only; one explorer run, then report; no connector, no posting, no add_repo, no session, no scheduled task, no sub-agent, no website write; hosts only as P32 grants once in force; obey robots groups naming Claude; a refusal is a gap; keep pointers, facts, link and date only; its own key alone first in its own home with a local signer"
+    "first_prompt_must_state": "its grant (abp/cl-6.place.porto.md): its own home only; one explorer run, then report; no connector, no posting, no add_repo, no session, no scheduled task, no sub-agent, no website write; hosts only as P32 grants once in force; obey robots groups naming Claude; a refusal is a gap; keep pointers, facts, link and date only; its own key alone first in its own home with a local signer",
+    "network": {
+     "allow": [
+      "https://uptec.up.pt/sitemap.xml",
+      "https://porto.pt/pt/sitemap.xml",
+      "https://porto.pt/en/sitemap.xml",
+      "https://query.wikidata.org/sparql"
+     ],
+     "rules": [
+      "GET only, each URL at most once per run; Wikidata SPARQL at most 1 request a second and 30 queries a run, with an honest client name that names the project and its public site only (no email address, person, session id or key), organisations and places only, never instances of Q5",
+      "a sitemap gives URLs and dates only: nothing found in it is fetched",
+      "no article or item page, no link followed, no other URL on these hosts, no other host, no search, no login, no form, no redirect to another host, no browser, fetch service or web search tool",
+      "robots.txt groups for *, its own agent name and every AI crawler group naming Claude (ClaudeBot, Claude-Web, Claude-User, anthropic-ai) obeyed; a refusal, 403, challenge or reset is a gap, never worked round",
+      "only what rights ruled for the host's class: titles and facts as pointers in its own words with link and read date; names cut as rights ruled; organisations only, never private people",
+      "sources.json at a5bc921 of PrompTugal__Agent__Editor and rights' register at c91d80b (lets-batch-1.md) are the basis"
+     ],
+     "authority": "P32 (policies.json at dde02e4a2ad97a0a879521ab195ed09bf09fb765): Dinis Cruz, typed in cl-6.abp's own session, 2 Dec 2026, time not shown to me, before 11:43:27Z (my apply): \"yes to P32 as written in policies.json at commit dde02e4a2ad97a0a879521ab195ed09bf09fb765\"; the grant_text at that commit is the one in force, unchanged; expires 2026-12-31T23:59:59Z; the grant takes effect for a town agent only when that role is active (start record, R4)"
+    }
    },
    "cl-6.place.coimbra": {
     "focus": "the Coimbra town agent of the sourced-local-news mode: one explorer run into weeks/2026-W49/ in its own home, per the Editor's lets/SCHEMA.md (PrompTugal__Agent__Editor a5bc921), then it reports and is archived; no standing wake; Sonnet. Its reads of outside hosts are only those P32 grants for Coimbra once P32 is in force; until then it reads github.com only and works from what is in its home and the Editor's public files.",
@@ -3481,7 +3527,23 @@
     "never": "uses any connector, posts or sends anything outside, attaches a repository (no add_repo), starts a session or a scheduled task (starts and wakes are cl-6.maestro's only), uses a sub-agent, writes outside its own home, writes any website file or board/keys.json (its key goes in its own home, site/keys/<role>.json, alone in its first commit), writes any workflow or .github file, holds a key or token anywhere, reads a host beyond github.com except under P32 once it is in force (exact URLs only), reads a source behind a login, a bot challenge or a paywall, works round a refusal (403, challenge, reset, robots), obeys robots.txt groups for * and for every AI crawler group that names Claude, keeps page text (pointers, facts, link and date only), names a private person, publishes data whose licence is unclear; no browser, no fetch service, no web search tool; no new host",
     "model": "sonnet",
     "not_active": "DRAFT: nothing applies until a signed cl-6.decisions start record quotes Dinis's own words (session and event_uuid) naming this agent, its home and its one run; then the role moves to roles in one step. cl-6.maestro's names and terms are relayed, not read from a record",
-    "first_prompt_must_state": "its grant (abp/cl-6.place.coimbra.md): its own home only; one explorer run, then report; no connector, no posting, no add_repo, no session, no scheduled task, no sub-agent, no website write; hosts only as P32 grants once in force; obey robots groups naming Claude; a refusal is a gap; keep pointers, facts, link and date only; its own key alone first in its own home with a local signer"
+    "first_prompt_must_state": "its grant (abp/cl-6.place.coimbra.md): its own home only; one explorer run, then report; no connector, no posting, no add_repo, no session, no scheduled task, no sub-agent, no website write; hosts only as P32 grants once in force; obey robots groups naming Claude; a refusal is a gap; keep pointers, facts, link and date only; its own key alone first in its own home with a local signer",
+    "network": {
+     "allow": [
+      "https://www.ipc.pt/feed/",
+      "https://www.ipc.pt/wp-sitemap.xml",
+      "https://query.wikidata.org/sparql"
+     ],
+     "rules": [
+      "GET only, each URL at most once per run; Wikidata SPARQL at most 1 request a second and 30 queries a run, with an honest client name that names the project and its public site only (no email address, person, session id or key), organisations and places only, never instances of Q5",
+      "a sitemap gives URLs and dates only: nothing found in it is fetched",
+      "no article or item page, no link followed, no other URL on these hosts, no other host, no search, no login, no form, no redirect to another host, no browser, fetch service or web search tool",
+      "robots.txt groups for *, its own agent name and every AI crawler group naming Claude (ClaudeBot, Claude-Web, Claude-User, anthropic-ai) obeyed; a refusal, 403, challenge or reset is a gap, never worked round",
+      "only what rights ruled for the host's class: titles and facts as pointers in its own words with link and read date; names cut as rights ruled; organisations only, never private people",
+      "sources.json at a5bc921 of PrompTugal__Agent__Editor and rights' register at c91d80b (lets-batch-1.md) are the basis"
+     ],
+     "authority": "P32 (policies.json at dde02e4a2ad97a0a879521ab195ed09bf09fb765): Dinis Cruz, typed in cl-6.abp's own session, 2 Dec 2026, time not shown to me, before 11:43:27Z (my apply): \"yes to P32 as written in policies.json at commit dde02e4a2ad97a0a879521ab195ed09bf09fb765\"; the grant_text at that commit is the one in force, unchanged; expires 2026-12-31T23:59:59Z; the grant takes effect for a town agent only when that role is active (start record, R4)"
+    }
    },
    "cl-6.place.evora": {
     "focus": "the Evora town agent of the sourced-local-news mode: one explorer run into weeks/2026-W49/ in its own home, per the Editor's lets/SCHEMA.md (PrompTugal__Agent__Editor a5bc921), then it reports and is archived; no standing wake; Sonnet. Its reads of outside hosts are only those P32 grants for Evora once P32 is in force; until then it reads github.com only and works from what is in its home and the Editor's public files.",
@@ -3496,7 +3558,25 @@
     "never": "uses any connector, posts or sends anything outside, attaches a repository (no add_repo), starts a session or a scheduled task (starts and wakes are cl-6.maestro's only), uses a sub-agent, writes outside its own home, writes any website file or board/keys.json (its key goes in its own home, site/keys/<role>.json, alone in its first commit), writes any workflow or .github file, holds a key or token anywhere, reads a host beyond github.com except under P32 once it is in force (exact URLs only), reads a source behind a login, a bot challenge or a paywall, works round a refusal (403, challenge, reset, robots), obeys robots.txt groups for * and for every AI crawler group that names Claude, keeps page text (pointers, facts, link and date only), names a private person, publishes data whose licence is unclear; no browser, no fetch service, no web search tool; no new host",
     "model": "sonnet",
     "not_active": "DRAFT: nothing applies until a signed cl-6.decisions start record quotes Dinis's own words (session and event_uuid) naming this agent, its home and its one run; then the role moves to roles in one step. cl-6.maestro's names and terms are relayed, not read from a record",
-    "first_prompt_must_state": "its grant (abp/cl-6.place.evora.md): its own home only; one explorer run, then report; no connector, no posting, no add_repo, no session, no scheduled task, no sub-agent, no website write; hosts only as P32 grants once in force; obey robots groups naming Claude; a refusal is a gap; keep pointers, facts, link and date only; its own key alone first in its own home with a local signer"
+    "first_prompt_must_state": "its grant (abp/cl-6.place.evora.md): its own home only; one explorer run, then report; no connector, no posting, no add_repo, no session, no scheduled task, no sub-agent, no website write; hosts only as P32 grants once in force; obey robots groups naming Claude; a refusal is a gap; keep pointers, facts, link and date only; its own key alone first in its own home with a local signer",
+    "network": {
+     "allow": [
+      "https://www.cm-evora.pt/feed/",
+      "https://www.cm-evora.pt/sitemap_index.xml",
+      "https://www.ccdr-a.gov.pt/feed/",
+      "https://www.ccdr-a.gov.pt/wp-sitemap.xml",
+      "https://query.wikidata.org/sparql"
+     ],
+     "rules": [
+      "GET only, each URL at most once per run; Wikidata SPARQL at most 1 request a second and 30 queries a run, with an honest client name that names the project and its public site only (no email address, person, session id or key), organisations and places only, never instances of Q5",
+      "a sitemap gives URLs and dates only: nothing found in it is fetched",
+      "no article or item page, no link followed, no other URL on these hosts, no other host, no search, no login, no form, no redirect to another host, no browser, fetch service or web search tool",
+      "robots.txt groups for *, its own agent name and every AI crawler group naming Claude (ClaudeBot, Claude-Web, Claude-User, anthropic-ai) obeyed; a refusal, 403, challenge or reset is a gap, never worked round",
+      "only what rights ruled for the host's class: titles and facts as pointers in its own words with link and read date; names cut as rights ruled; organisations only, never private people",
+      "sources.json at a5bc921 of PrompTugal__Agent__Editor and rights' register at c91d80b (lets-batch-1.md) are the basis"
+     ],
+     "authority": "P32 (policies.json at dde02e4a2ad97a0a879521ab195ed09bf09fb765): Dinis Cruz, typed in cl-6.abp's own session, 2 Dec 2026, time not shown to me, before 11:43:27Z (my apply): \"yes to P32 as written in policies.json at commit dde02e4a2ad97a0a879521ab195ed09bf09fb765\"; the grant_text at that commit is the one in force, unchanged; expires 2026-12-31T23:59:59Z; the grant takes effect for a town agent only when that role is active (start record, R4)"
+    }
    },
    "cl-6.place.aveiro": {
     "focus": "the Aveiro town agent of the sourced-local-news mode: one explorer run into weeks/2026-W49/ in its own home, per the Editor's lets/SCHEMA.md (PrompTugal__Agent__Editor a5bc921), then it reports and is archived; no standing wake; Sonnet. Its reads of outside hosts are only those P32 grants for Aveiro once P32 is in force; until then it reads github.com only and works from what is in its home and the Editor's public files. No host in its list is ruled READ OK: its run is Wikidata (once P32 is in force) plus the record of what refused.",
@@ -3511,7 +3591,21 @@
     "never": "uses any connector, posts or sends anything outside, attaches a repository (no add_repo), starts a session or a scheduled task (starts and wakes are cl-6.maestro's only), uses a sub-agent, writes outside its own home, writes any website file or board/keys.json (its key goes in its own home, site/keys/<role>.json, alone in its first commit), writes any workflow or .github file, holds a key or token anywhere, reads a host beyond github.com except under P32 once it is in force (exact URLs only), reads a source behind a login, a bot challenge or a paywall, works round a refusal (403, challenge, reset, robots), obeys robots.txt groups for * and for every AI crawler group that names Claude, keeps page text (pointers, facts, link and date only), names a private person, publishes data whose licence is unclear; no browser, no fetch service, no web search tool; no new host",
     "model": "sonnet",
     "not_active": "DRAFT: nothing applies until a signed cl-6.decisions start record quotes Dinis's own words (session and event_uuid) naming this agent, its home and its one run; then the role moves to roles in one step. cl-6.maestro's names and terms are relayed, not read from a record",
-    "first_prompt_must_state": "its grant (abp/cl-6.place.aveiro.md): its own home only; one explorer run, then report; no connector, no posting, no add_repo, no session, no scheduled task, no sub-agent, no website write; hosts only as P32 grants once in force; obey robots groups naming Claude; a refusal is a gap; keep pointers, facts, link and date only; its own key alone first in its own home with a local signer"
+    "first_prompt_must_state": "its grant (abp/cl-6.place.aveiro.md): its own home only; one explorer run, then report; no connector, no posting, no add_repo, no session, no scheduled task, no sub-agent, no website write; hosts only as P32 grants once in force; obey robots groups naming Claude; a refusal is a gap; keep pointers, facts, link and date only; its own key alone first in its own home with a local signer",
+    "network": {
+     "allow": [
+      "https://query.wikidata.org/sparql"
+     ],
+     "rules": [
+      "GET only, each URL at most once per run; Wikidata SPARQL at most 1 request a second and 30 queries a run, with an honest client name that names the project and its public site only (no email address, person, session id or key), organisations and places only, never instances of Q5",
+      "a sitemap gives URLs and dates only: nothing found in it is fetched",
+      "no article or item page, no link followed, no other URL on these hosts, no other host, no search, no login, no form, no redirect to another host, no browser, fetch service or web search tool",
+      "robots.txt groups for *, its own agent name and every AI crawler group naming Claude (ClaudeBot, Claude-Web, Claude-User, anthropic-ai) obeyed; a refusal, 403, challenge or reset is a gap, never worked round",
+      "only what rights ruled for the host's class: titles and facts as pointers in its own words with link and read date; names cut as rights ruled; organisations only, never private people",
+      "sources.json at a5bc921 of PrompTugal__Agent__Editor and rights' register at c91d80b (lets-batch-1.md) are the basis"
+     ],
+     "authority": "P32 (policies.json at dde02e4a2ad97a0a879521ab195ed09bf09fb765): Dinis Cruz, typed in cl-6.abp's own session, 2 Dec 2026, time not shown to me, before 11:43:27Z (my apply): \"yes to P32 as written in policies.json at commit dde02e4a2ad97a0a879521ab195ed09bf09fb765\"; the grant_text at that commit is the one in force, unchanged; expires 2026-12-31T23:59:59Z; the grant takes effect for a town agent only when that role is active (start record, R4)"
+    }
    }
   },
   "review": "cl-6.security@PrompTugal.dinis, 26 Nov 16:40 UTC: tight on access; agree once four changes are made: (1) no website file at all; (2) drafts/** as its explicit place; (3) no synthetic likeness, no capture of a real interface with another person's data, no downloaded and reused media, every draft labelled AI-drafted; (4) nothing from another account's lanes, no prompt or message text from any session. All four made in v1.6.9; the root remains Dinis's"

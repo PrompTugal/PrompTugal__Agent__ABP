@@ -1,6 +1,6 @@
 ---
 title: "ABP: cl-6.place.faro@PrompTugal.dinis"
-policy: abp/policies.json v1.7.60 (sha256:8e9fc274f8b1f458)
+policy: abp/policies.json v1.7.61 (sha256:728cb9360fa86348)
 generated: by node abp/tools.mjs build; never edited by hand
 ---
 # ABP: cl-6.place.faro@PrompTugal.dinis
