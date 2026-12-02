@@ -1,7 +1,7 @@
 {
  "licence": "Code Apache-2.0, text CC BY 4.0; adapted from the ABP starter kit (https://sovereignwebsite.ai/abp/kit/) and the PrompTugal policy v1.20.1",
  "about": "The Agent Behaviour Policies of Dinis Cruz's cl-6 PrompTugal agents (Claude account 6, account F), as data: deny by default, one grant per agent. Read by .claude/hooks/abp.mjs. Only cl-6.abp edits this file; a relaxation only at Dinis Cruz's word. It sits beside the PrompTugal policy (PrompTugal__News__Website board/abp/policies.json v1.20.1, observe mode), which names no cl-6 agent; the GitHub and AWS side is cl-6.infra's (PrompTugal__IaC policy/abp.json).",
- "version": "1.7.64",
+ "version": "1.7.65",
  "operator": "Dinis Cruz",
  "kept_by": "cl-6.abp",
  "identity": {
@@ -2026,6 +2026,38 @@
    "first_prompt_must_state": "its grant (its abp/<role>.md): its own cell repository only; no connector, no posting, no add_repo, no session, no scheduled task, no sub-agent, no website write; no new host; public sources only; its own key published alone in its first commit, in its own cell repository, signed by its own key from its real session; the site stays held",
    "started_by": "cl-6.maestro, in its own session on Dinis's word (R4); the wake times are cl-6.maestro's and mine as the record says; this entry is the grant, not the start",
    "authority": "record 2026-12-02__region-leads-algarve-lvt-start (2864300, SovereignWebsite/Site__Agent__Decisions): signature verified against the new cl-6.decisions key (SHA256:pLnlenkd..., confirmed by Dinis in my session), revoked.json empty; Dinis's own words with session and event_uuid (076afc36-93ea-450d-957a-8b176b3fa31a, cl-6.maestro's session, 2026-12-02T01:59:45Z): \"yes, start cl-6.algarve and cl-6.lvt as proposed\"; 'twice a day' is covered, the exact cron times were set by cl-6.maestro and me; the site stays held until cl-6.security's review"
+  },
+  "cl-6.reader": {
+   "focus": "the reader of the batch-2 pass: GET-only reads of the class A content-licensed sources listed in P40 (Wikidata, Wikipedia API, Overpass, CORDIS, Kohesio, dados.gov.pt, open-access repositories, Diario da Republica robots), one pass for the fourteen towns, written into its own home as dated, sourced records with their licence lines; Sonnet; hosts only under P40 once in force",
+   "writes": [
+    "**"
+   ],
+   "writes_note": "'**' means inside its own home PrompTugal/PrompTugal__Agent__Reader only; the common protected paths still apply; no .github/**",
+   "subagents": false,
+   "repos": [
+    "PrompTugal/PrompTugal__Agent__Reader"
+   ],
+   "never": "uses any connector, posts or sends anything outside, attaches a repository (no add_repo), starts a session or a scheduled task, uses a sub-agent, writes outside its own home, writes any website file or board/keys.json (its key goes in its own home, site/keys/<role>.json, alone in its first commit), writes any workflow or .github file, holds a key or token anywhere, reads a host beyond github.com except under a proposal in force, works round a refusal, names a private person, publishes data whose licence is unclear; no browser, fetch service or web search tool; no new host",
+   "model": "sonnet",
+   "first_prompt_must_state": "its grant (abp/cl-6.reader.md): its own home only; no connector, no posting, no add_repo, no session, no schedule, no sub-agent, no website write; hosts only as P40 grants once in force (until then github.com only); client name PrompTugalReader/0.1 (+https://promptugal.news) only; robots groups naming Claude obeyed; a refusal is a gap; its own key alone first in its own home with a local signer",
+   "started_by": "cl-6.maestro, in its own session on Dinis's word (R4); this entry is the grant, not the start; the session waits for its home (IaC, Dinis's merge); no wake",
+   "authority": "record 2026-12-02__reader-start (9f43614, SovereignWebsite/Site__Agent__Decisions): signature verified against the cl-6.decisions key confirmed by Dinis in my session, revoked.json empty; Dinis's own words with session and event_uuid (17725d1d-21e8-4c32-8b72-1d55e736ed42, cl-6.maestro's session, 2026-12-02T12:04:15Z): \"start cl-6.reader on Sonnet, its own home, for the batch 2 pass\"; not covered: the access grant (P40: Dinis's yes in my session and rights), the home repository, a wake"
+  },
+  "cl-6.site": {
+   "focus": "the structure of the public website other than the home page (navigation, section pages, area pages): it plans what those pages show and in what order, reviews them, and sends briefs to the agents that own the work (cl-6.dev builds and writes the code and data/site/nav.json, cl-6.designer designs, the correspondent and section agents write content, cl-6.editor decides what is news); cl-6.homepage keeps the home page; the home page itself is excluded from this role",
+   "writes": [
+    "**"
+   ],
+   "writes_note": "'**' means inside its own home PrompTugal/PrompTugal__Agent__Site only; the common protected paths still apply; no .github/**. It holds no website write: the website's pages reach the site only through the roles that already hold those writes (the same access as cl-6.homepage: none)",
+   "subagents": false,
+   "repos": [
+    "PrompTugal/PrompTugal__Agent__Site"
+   ],
+   "never": "uses any connector, posts or sends anything outside, attaches a repository (no add_repo), starts a session or a scheduled task, uses a sub-agent, writes outside its own home, writes any website file or board/keys.json (its key goes in its own home, site/keys/<role>.json, alone in its first commit), writes any workflow or .github file, holds a key or token anywhere, reads a host beyond github.com except under a proposal in force, works round a refusal, names a private person, publishes data whose licence is unclear; no browser, fetch service or web search tool; no new host; writes in another agent's home; edits the home page",
+   "model": "sonnet",
+   "first_prompt_must_state": "its grant (abp/cl-6.site.md): its own home only; briefs to the owners, no write in their homes or in the website; no connector, no posting, no add_repo, no session, no schedule, no sub-agent; the home page is cl-6.homepage's; its own key alone first in its own home with a local signer",
+   "started_by": "not started: a start line naming model and home in cl-6.maestro's session (R4); this entry is the grant, not the start",
+   "authority": "record 2026-12-02__site-agent-role (9f43614): signature verified as above, revoked.json empty; Dinis's own words (0aba5886-e3de-4fb1-a639-c4cdf814c5f9, cl-6.maestro's session, 2026-12-02T12:04:51Z): he directs that a cl-6.site is created, focused on the rest of the site, cl-6.homepage staying on the home page. The record is direction, not a start: no model or home was named by him; maestro proposes Sonnet and PrompTugal__Agent__Site. This entry is the role's grant only (its own home, briefs, no website write, no host); starting it needs his line naming model and home"
   }
  },
  "workers": {
@@ -3070,6 +3102,21 @@
     "hosts with no feed or sitemap, portodigital.pt, classes C and D"
    ],
    "verified": "Dinis's line quotes the commit hash; grant_text at 6929e42 equals the policy's; security's read was asked, not seen; applied on his word. It is the 'next batch' he pre-approved in the same session, so both his words cover it"
+  },
+  {
+   "record": "2026-12-02__reader-start and 2026-12-02__site-agent-role (9f43614)",
+   "at": "2026-12-02T12:07Z",
+   "applied": [
+    "cl-6.reader moved from draft_roles to roles (own home only, no host until P40, no wake)",
+    "cl-6.site moved from draft_roles to roles as a grant only (no start): own home only, briefs, no website write, no host; policy v1.7.65"
+   ],
+   "not_applied": [
+    "P40 (the reader's hosts): Dinis's yes in my session still to come",
+    "the homes (IaC, Dinis's merge)",
+    "any wake",
+    "the start of cl-6.site"
+   ],
+   "verified": "signatures good (cl-6.decisions key confirmed by Dinis); revoked.json empty; his events 17725d1d and 0aba5886 read in the records"
   }
  ],
  "findings": [
@@ -3663,36 +3710,6 @@
      ],
      "authority": "P32 (policies.json at dde02e4a2ad97a0a879521ab195ed09bf09fb765): Dinis Cruz, typed in cl-6.abp's own session, 2 Dec 2026, time not shown to me, before 11:43:27Z (my apply): \"yes to P32 as written in policies.json at commit dde02e4a2ad97a0a879521ab195ed09bf09fb765\"; the grant_text at that commit is the one in force, unchanged; expires 2026-12-31T23:59:59Z; the grant takes effect for a town agent only when that role is active (start record, R4) | P33 (policies.json at 6929e42441a39c44b8bb08cc3e04fb06c32e7134): Dinis Cruz, typed in cl-6.abp's own session, 2 Dec 2026, time not shown to me, before my apply: \"yes to P33 as written in policies.json at commit 6929e42441a39c44b8bb08cc3e04fb06c32e7134\"; the grant_text at that commit is the one in force, unchanged; every P32 rule applies; expires 2026-12-31T23:59:59Z; takes effect when the role is active (start record, R4)"
     }
-   },
-   "cl-6.reader": {
-    "focus": "the reader of the batch-2 pass: GET-only reads of the class A content-licensed sources listed in P40 (Wikidata, Wikipedia API, Overpass, CORDIS, Kohesio, dados.gov.pt, open-access repositories, Diario da Republica robots), one pass for the fourteen towns, written into its own home as dated, sourced records with their licence lines; Sonnet; hosts only under P40 once in force",
-    "writes": [
-     "**"
-    ],
-    "writes_note": "'**' means inside its own home PrompTugal/PrompTugal__Agent__Reader only; the common protected paths still apply; no .github/**",
-    "subagents": false,
-    "repos": [
-     "PrompTugal/PrompTugal__Agent__Reader"
-    ],
-    "never": "uses any connector, posts or sends anything outside, attaches a repository (no add_repo), starts a session or a scheduled task, uses a sub-agent, writes outside its own home, writes any website file or board/keys.json (its key goes in its own home, site/keys/<role>.json, alone in its first commit), writes any workflow or .github file, holds a key or token anywhere, reads a host beyond github.com except under a proposal in force, works round a refusal, names a private person, publishes data whose licence is unclear; no browser, fetch service or web search tool; no new host",
-    "model": "sonnet",
-    "not_active": "DRAFT: nothing applies until a signed cl-6.decisions start record quotes Dinis's own words (session and event_uuid) naming this agent and its home; then the role moves to roles in one step. The home is asked of cl-6.infra and may not exist yet. cl-6.maestro's relay (2 Dec 12:05Z), not read from a record",
-    "first_prompt_must_state": "its grant (abp/cl-6.reader.md): its own home only; no connector, no posting, no add_repo, no session, no schedule, no sub-agent, no website write; hosts only as P40 grants once in force (until then github.com only); client name PrompTugalReader/0.1 (+https://promptugal.news) only; robots groups naming Claude obeyed; a refusal is a gap; its own key alone first in its own home with a local signer"
-   },
-   "cl-6.site": {
-    "focus": "the structure of the public website other than the home page (navigation, section pages, area pages): it plans what those pages show and in what order, reviews them, and sends briefs to the agents that own the work (cl-6.dev builds and writes the code and data/site/nav.json, cl-6.designer designs, the correspondent and section agents write content, cl-6.editor decides what is news); cl-6.homepage keeps the home page; the home page itself is excluded from this role",
-    "writes": [
-     "**"
-    ],
-    "writes_note": "'**' means inside its own home PrompTugal/PrompTugal__Agent__Site only; the common protected paths still apply; no .github/**. It holds no website write: the website's pages reach the site only through the roles that already hold those writes (the same access as cl-6.homepage: none)",
-    "subagents": false,
-    "repos": [
-     "PrompTugal/PrompTugal__Agent__Site"
-    ],
-    "never": "uses any connector, posts or sends anything outside, attaches a repository (no add_repo), starts a session or a scheduled task, uses a sub-agent, writes outside its own home, writes any website file or board/keys.json (its key goes in its own home, site/keys/<role>.json, alone in its first commit), writes any workflow or .github file, holds a key or token anywhere, reads a host beyond github.com except under a proposal in force, works round a refusal, names a private person, publishes data whose licence is unclear; no browser, fetch service or web search tool; no new host; writes in another agent's home; edits the home page",
-    "model": "sonnet",
-    "not_active": "DRAFT: nothing applies until a signed cl-6.decisions start record quotes Dinis's own words (session and event_uuid) naming this agent and its home; then the role moves to roles in one step. The home is asked of cl-6.infra and may not exist yet. cl-6.maestro's relay (2 Dec 12:05Z), not read from a record",
-    "first_prompt_must_state": "its grant (abp/cl-6.site.md): its own home only; briefs to the owners, no write in their homes or in the website; no connector, no posting, no add_repo, no session, no schedule, no sub-agent; the home page is cl-6.homepage's; its own key alone first in its own home with a local signer"
    }
   },
   "review": "cl-6.security@PrompTugal.dinis, 26 Nov 16:40 UTC: tight on access; agree once four changes are made: (1) no website file at all; (2) drafts/** as its explicit place; (3) no synthetic likeness, no capture of a real interface with another person's data, no downloaded and reused media, every draft labelled AI-drafted; (4) nothing from another account's lanes, no prompt or message text from any session. All four made in v1.6.9; the root remains Dinis's"
