@@ -1,7 +1,7 @@
 {
  "licence": "Code Apache-2.0, text CC BY 4.0; adapted from the ABP starter kit (https://sovereignwebsite.ai/abp/kit/) and the PrompTugal policy v1.20.1",
  "about": "The Agent Behaviour Policies of Dinis Cruz's cl-6 PrompTugal agents (Claude account 6, account F), as data: deny by default, one grant per agent. Read by .claude/hooks/abp.mjs. Only cl-6.abp edits this file; a relaxation only at Dinis Cruz's word. It sits beside the PrompTugal policy (PrompTugal__News__Website board/abp/policies.json v1.20.1, observe mode), which names no cl-6 agent; the GitHub and AWS side is cl-6.infra's (PrompTugal__IaC policy/abp.json).",
- "version": "1.7.75",
+ "version": "1.7.76",
  "operator": "Dinis Cruz",
  "kept_by": "cl-6.abp",
  "identity": {
@@ -2987,7 +2987,7 @@
     "since": "2026-12-02",
     "role": "cl-6.dev (one-off, website content)",
     "proposal": "one_off_writes: one commit adding the About 'who runs and how to reach us' section and a privacy page",
-    "grant_text": "cl-6.dev may make one commit on dev in PrompTugal/PrompTugal__News__Website that changes only content/about/index.md and adds the one new file content/about/privacy/index.md: the section 'Who runs PrompTugal.news and how to reach us' and a privacy page, with the text written by cl-6.site in its own home (PrompTugal__Agent__Site, briefs/2026-12-02-about-who-runs-and-contact.md and its draft), decided by cl-6.editor, and with the contact line that Dinis chooses himself; nothing else in either file, nothing else in the commit; cl-6.dev copies the approved text unchanged and does not write it; cl-6.security reviews the exact diff before the push; the commit is signed by cl-6.dev's own key with its trailers; spent after the commit. Expires 2026-12-09T23:59:59Z.",
+    "grant_text": "cl-6.dev may make one commit on dev in PrompTugal/PrompTugal__News__Website that changes only content/about/index.md and adds the one new file content/about/privacy/index.md: the section 'Who runs PrompTugal.news and how to reach us' and a privacy page, with the text written by cl-6.site in its own home (PrompTugal__Agent__Site, briefs/2026-12-02-about-who-runs-and-contact.md and its draft), decided by cl-6.editor, and with the contact line that Dinis chooses himself; nothing else in either file, nothing else in the commit; cl-6.dev copies the approved text unchanged and does not write it; cl-6.security reviews the exact diff before the push; the commit is signed by cl-6.dev's own key with its trailers; spent after the commit. Conditions of cl-6.security's read (2 Dec 13:04Z): (1) the contact line is exactly what Dinis types in his own session; no other person's name or contact goes on the page without that person's own consent; any email address is a role address, not a personal inbox, unless he says otherwise in his own words; (2) the privacy page text is the cl-6.site brief cl-6.security reviewed (PrompTugal__Agent__Site 4279c6b, 89d2484, 1a86146 and onward); the YouTube section ships only with the embed, and if the About commit goes first the privacy page leaves the YouTube section out or describes the link-out only, matching what is live; (3) the privacy page's counter facts match obs.js as cl-6.security listed them at 12:59Z, the IP line uses the corrected wording, and obs.json and observability.mjs line 50 are fixed in the same release or earlier; (4) cl-6.security reviews the exact diff, two paths only, signed by cl-6.dev's current key, before the push. Expires 2026-12-09T23:59:59Z.",
     "evidence": "cl-6.maestro (2 Dec 13:00Z, relayed, from cl-6.site): the Editor asked for the section because Wikimedia expects the PrompTugalReader client URL to say who runs the site, and cl-6.reader's Wikipedia reads wait on it; cl-6.dev says content/** is outside its writes. I checked policy v1.7.71: no role holds content/about/**; the data and section roles hold content/** by their old grants, which is the wrong lane for About. I have read neither the brief nor the draft",
     "would_change": "cl-6.dev's one_off_writes: two paths in the website for one commit",
     "conditions": [
@@ -2995,10 +2995,11 @@
      "contact line chosen by Dinis",
      "cl-6.security reviews the exact diff first",
      "one commit, then spent",
-     "expires 2026-12-09T23:59:59Z"
+     "expires 2026-12-09T23:59:59Z",
+     "cl-6.security's four conditions (2 Dec 13:04Z) are in the text"
     ],
     "needs": "Dinis's own words by reference to this grant_text at a commit (via cl-6.decisions) or in my session, and his contact line; cl-6.security's read; nothing applied",
-    "status": "proposed, nothing applied"
+    "status": "proposed, nothing applied; cl-6.security passed it with four conditions, now in the text"
    },
    {
     "id": "P43",
