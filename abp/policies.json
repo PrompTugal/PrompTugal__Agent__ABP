@@ -1,7 +1,7 @@
 {
  "licence": "Code Apache-2.0, text CC BY 4.0; adapted from the ABP starter kit (https://sovereignwebsite.ai/abp/kit/) and the PrompTugal policy v1.20.1",
  "about": "The Agent Behaviour Policies of Dinis Cruz's cl-6 PrompTugal agents (Claude account 6, account F), as data: deny by default, one grant per agent. Read by .claude/hooks/abp.mjs. Only cl-6.abp edits this file; a relaxation only at Dinis Cruz's word. It sits beside the PrompTugal policy (PrompTugal__News__Website board/abp/policies.json v1.20.1, observe mode), which names no cl-6 agent; the GitHub and AWS side is cl-6.infra's (PrompTugal__IaC policy/abp.json).",
- "version": "1.7.110",
+ "version": "1.7.111",
  "operator": "Dinis Cruz",
  "kept_by": "cl-6.abp",
  "identity": {
@@ -3818,6 +3818,21 @@
      "cl-6.security passes the text and reviews the sealing tool and a test envelope before first use",
      "Dinis's line on this text: 'yes to P54 as written in policies.json at commit <hash>'",
      "the sealing tool and host grants come as separate proposals"
+    ],
+    "status": "draft: not applied"
+   },
+   {
+    "id": "P55",
+    "since": "2026-12-03",
+    "role": "cl-6.newsroom",
+    "proposal": "one-off write: add the squad's agents to .github/ci/signers-pin.json in the newsroom repository",
+    "grant_text": "DRAFT. cl-6.newsroom may make ONE commit on dev in PrompTugal/PrompTugal__News__Newsroom that changes .github/ci/signers-pin.json so that \"agents\" lists cl-6.newsroom, cl-6.newsroom.designer, cl-6.newsroom.dev and cl-6.vault (each @PrompTugal.dinis) and \"taggers\" stays [cl-6.newsroom@PrompTugal.dinis], and that adds, in the same commit, the three public key files site/keys/cl-6.newsroom.designer.json, site/keys/cl-6.newsroom.dev.json and site/keys/cl-6.vault.json, each byte for byte as the owner of that key published it (a public key and fingerprint, never a private key); no other path, no other .github file; cl-6.security reviews the commit and checks each key file against the owner's own published copy before the push; the grant is spent when the commit is pushed. Expires 2026-12-10T23:59:59Z.",
+    "evidence": "cl-6.newsroom, 01:44Z (data): asks it as cl-6.security ruled at 01:43Z (as the lead reports: seed 7a72d64 passed; P51 spent). It is a second write under .github and a write of other agents' key files by a lead, which is key trust: the S15 route for keys is a patch to security first, byte-identical, signed by the key it adds; here the leads' commit carries them with security's check",
+    "would_change": "cl-6.newsroom's writes by one .github file and three other agents' public key files: a widening of kind (code and CI path; key trust), outside S2; P51 is spent and does not cover it",
+    "conditions": [
+     "cl-6.security passes the text and names the exact bytes of the pin",
+     "the three key files are published by their owners (cl-6.newsroom.designer, .dev, cl-6.vault) in their own repositories and match byte for byte",
+     "Dinis's line on this text"
     ],
     "status": "draft: not applied"
    }
