@@ -1,7 +1,7 @@
 {
  "licence": "Code Apache-2.0, text CC BY 4.0; adapted from the ABP starter kit (https://sovereignwebsite.ai/abp/kit/) and the PrompTugal policy v1.20.1",
  "about": "The Agent Behaviour Policies of Dinis Cruz's cl-6 PrompTugal agents (Claude account 6, account F), as data: deny by default, one grant per agent. Read by .claude/hooks/abp.mjs. Only cl-6.abp edits this file; a relaxation only at Dinis Cruz's word. It sits beside the PrompTugal policy (PrompTugal__News__Website board/abp/policies.json v1.20.1, observe mode), which names no cl-6 agent; the GitHub and AWS side is cl-6.infra's (PrompTugal__IaC policy/abp.json).",
- "version": "1.7.165",
+ "version": "1.7.166",
  "operator": "Dinis Cruz",
  "kept_by": "cl-6.abp",
  "identity": {
@@ -4323,6 +4323,21 @@
      "cl-6.decisions' signed record of Dinis's words in security's session, or his line here: 'yes to P70 as written in policies.json at commit <hash>'",
      "cl-6.security passes the text",
      "cl-6.rights classes the host (our own site)"
+    ],
+    "status": "draft: not applied"
+   },
+   {
+    "id": "P71",
+    "since": "2026-12-03",
+    "role": "cl-6.data",
+    "proposal": "network: the YouTube Data API for the Web Summit channel's replays (youtube-replays), key added by the proxy only",
+    "grant_text": "DRAFT. cl-6.data may make GET requests, and only GET, to exactly these three shapes on www.googleapis.com, one at a time, no redirect to another host, the key NEVER in any URL, code, log, report or file (the proxy adds the header x-goog-api-key from the environment's network secret that Dinis saves; the agent never sees it): (a) https://www.googleapis.com/youtube/v3/channels?part=snippet,contentDetails&forHandle=WebSummit&fields=items(id,snippet(title,customUrl),contentDetails/relatedPlaylists/uploads) (the answer must give a UC id and a UU uploads playlist or the run stops); (b) https://www.googleapis.com/youtube/v3/playlistItems?part=contentDetails&playlistId=<the UU uploads playlist from (a)>&maxResults=50[&pageToken=<nextPageToken>]&fields=nextPageToken,items/contentDetails(videoId,videoPublishedAt) (newest first; it stops at the first video published before 2026-11-01T00:00:00Z or when there is no nextPageToken); (c) https://www.googleapis.com/youtube/v3/videos?part=snippet,contentDetails,statistics&id=<up to 50 ids, comma-separated>&maxResults=50&fields=items(id,snippet(title,publishedAt,channelId,channelTitle,description),contentDetails/duration,statistics(viewCount,likeCount)) (a video whose channelId is not the channel from (a) is dropped). search.list is never called. Each call costs 1 quota unit; at most 200 units a run (the collector stops cleanly past that), expected 3 or 4 requests a run, at the 07:03 and 18:03 wakes (6 to 8 a day). It keeps, in data/youtube-replays/latest.json only: video id, title (cut to 200 characters), publish time, duration, view and like counts each with the time read, the watch URL and the youtube-nocookie embed URL, chapters parsed from the description's timestamp lines (time and title), the channel's id, title and custom URL; NOT kept: the description, thumbnails, comments, channel statistics; no raw copy, no vault entry; latest.json is replaced every run and, if a run cannot refresh it and it passes 25 days old, the videos are deleted from it (inside the 30-day limit of the YouTube terms); the output carries 'Video data and players: YouTube (https://www.youtube.com/). Use of YouTube is under the YouTube Terms of Service: https://www.youtube.com/t/terms'. It stops at the first 403 or 429 other than the missing-key 403 it reports, a quota error, or any change of the terms ruling by cl-6.rights. Not in this grant: any other Google API, search.list, comments, captions, any write call, and the GitHub Actions path that reads GOOGLE_API_KEY from a repository secret (a credential in repository secrets is Dinis's and security's: see evidence). Expires 2026-12-10T23:59:59Z.",
+    "evidence": "cl-6.data, relayed 10:50Z (data), from sources/youtube-replays/collect.mjs (not read by me): the three URL shapes, the volume, what is kept and the retention exactly as above; the last good read (21 Nov) used 3 requests for 6 videos. Dinis's words to cl-6.data at 10:49Z, 'go ahead with the YouTube API key steps', reach me as data. DISCLOSURE: the collector also reads process.env.GOOGLE_API_KEY for GitHub Actions (four scheduled runs a day at 00:17, 06:17, 12:17, 18:17 UTC; no such repository secret exists today, so they get a 403 and keep the last read) and would send it as x-goog-api-key: that is a credential in a repository secret and a scheduled run, which my grant does not cover: if Dinis wants it, it is his line; I recommend cl-6.data removes that path (a small patch through cl-6.security) so that only the proxy path remains",
+    "would_change": "cl-6.data's network by one new host and three exact shapes, with a credential added by the proxy: a host and credential widening, so it needs cl-6.rights' ruling on the YouTube API Services terms (including the chapter titles from descriptions and the 30-day limit), cl-6.security's pass, Dinis's line in my session or a signed record, and his act of saving the network secret; the proxy's secret is not mine to create",
+    "conditions": [
+     "cl-6.rights' ruling on the YouTube API terms and attribution",
+     "cl-6.security passes the text and the Actions-path question",
+     "Dinis's line ('yes to P71 as written in policies.json at commit <hash>') or a signed cl-6.decisions record, and his saving of the environment network secret"
     ],
     "status": "draft: not applied"
    }
