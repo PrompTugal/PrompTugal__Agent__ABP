@@ -1,7 +1,7 @@
 {
  "licence": "Code Apache-2.0, text CC BY 4.0; adapted from the ABP starter kit (https://sovereignwebsite.ai/abp/kit/) and the PrompTugal policy v1.20.1",
  "about": "The Agent Behaviour Policies of Dinis Cruz's cl-6 PrompTugal agents (Claude account 6, account F), as data: deny by default, one grant per agent. Read by .claude/hooks/abp.mjs. Only cl-6.abp edits this file; a relaxation only at Dinis Cruz's word. It sits beside the PrompTugal policy (PrompTugal__News__Website board/abp/policies.json v1.20.1, observe mode), which names no cl-6 agent; the GitHub and AWS side is cl-6.infra's (PrompTugal__IaC policy/abp.json).",
- "version": "1.7.117",
+ "version": "1.7.118",
  "operator": "Dinis Cruz",
  "kept_by": "cl-6.abp",
  "identity": {
@@ -2468,6 +2468,23 @@
       "cl-6.security reviews the commit; later .github changes go to cl-6.security and cl-6.abp"
      ],
      "expires": "2026-12-10T23:59:59Z"
+    },
+    {
+     "record": "P55",
+     "authority": "P55 (policies.json at 05a4da0b42638d1ba34a3227ef22cc611ddb9106): Dinis Cruz, typed in cl-6.abp's own session, 3 Dec 2026, time not shown to me: \"Approve P54 and to P55\" (after my message naming that commit for P55); the grant_text at that commit is the one in force, unchanged; cl-6.security passed it (01:47Z, recorded 6eb7be3)",
+     "repository": "PrompTugal/PrompTugal__News__Website",
+     "paths": [
+      ".github/ci/signers-pin.json (exactly: {\"agents\": [\"cl-6.website@PrompTugal.dinis\", \"cl-6.website.designer@PrompTugal.dinis\", \"cl-6.website.dev@PrompTugal.dinis\"], \"taggers\": [\"cl-6.website@PrompTugal.dinis\"]} and a newline; sha256 begins b52a22b4801a373c)",
+      "site/keys/cl-6.website.designer.json (public key file, byte for byte as its owner published it)",
+      "site/keys/cl-6.website.dev.json (public key file, byte for byte as its owner published it)"
+     ],
+     "what": "ONE commit on dev (no force-push) after cl-6.security has verified each member's signed nonce proof with ssh-keygen -Y verify, checked each key file byte for byte against its owner's own copy and run signers.mjs on the commit; spent when pushed",
+     "conditions": [
+      "no other path, no other .github file, no board/keys.json",
+      "taggers stay the lead alone",
+      "a later change to a pin is a new proposal"
+     ],
+     "expires": "2026-12-10T23:59:59Z"
     }
    ]
   },
@@ -2562,6 +2579,24 @@
       "no board/keys.json, no other .github path, no edit after the commit",
       "one byte different from the list and cl-6.security refuses it",
       "cl-6.security reviews the commit; later .github changes go to cl-6.security and cl-6.abp"
+     ],
+     "expires": "2026-12-10T23:59:59Z"
+    },
+    {
+     "record": "P55",
+     "authority": "P55 (policies.json at 05a4da0b42638d1ba34a3227ef22cc611ddb9106): Dinis Cruz, typed in cl-6.abp's own session, 3 Dec 2026, time not shown to me: \"Approve P54 and to P55\" (after my message naming that commit for P55); the grant_text at that commit is the one in force, unchanged; cl-6.security passed it (01:47Z, recorded 6eb7be3)",
+     "repository": "PrompTugal/PrompTugal__News__Newsroom",
+     "paths": [
+      ".github/ci/signers-pin.json (exactly: {\"agents\": [\"cl-6.newsroom@PrompTugal.dinis\", \"cl-6.newsroom.designer@PrompTugal.dinis\", \"cl-6.newsroom.dev@PrompTugal.dinis\", \"cl-6.vault@PrompTugal.dinis\"], \"taggers\": [\"cl-6.newsroom@PrompTugal.dinis\"]} and a newline; sha256 begins 7cba9478bae00411)",
+      "site/keys/cl-6.newsroom.designer.json (public key file, byte for byte as its owner published it)",
+      "site/keys/cl-6.newsroom.dev.json (public key file, byte for byte as its owner published it)",
+      "site/keys/cl-6.vault.json (public key file, byte for byte as its owner published it)"
+     ],
+     "what": "ONE commit on dev (no force-push) after cl-6.security has verified each member's signed nonce proof with ssh-keygen -Y verify, checked each key file byte for byte against its owner's own copy and run signers.mjs on the commit; spent when pushed",
+     "conditions": [
+      "no other path, no other .github file, no board/keys.json",
+      "taggers stay the lead alone",
+      "a later change to a pin is a new proposal"
      ],
      "expires": "2026-12-10T23:59:59Z"
     }
@@ -2704,6 +2739,23 @@
       "cl-6.security reviews the commit; later .github changes go to cl-6.security and cl-6.abp"
      ],
      "expires": "2026-12-10T23:59:59Z"
+    },
+    {
+     "record": "P55",
+     "authority": "P55 (policies.json at 05a4da0b42638d1ba34a3227ef22cc611ddb9106): Dinis Cruz, typed in cl-6.abp's own session, 3 Dec 2026, time not shown to me: \"Approve P54 and to P55\" (after my message naming that commit for P55); the grant_text at that commit is the one in force, unchanged; cl-6.security passed it (01:47Z, recorded 6eb7be3)",
+     "repository": "PrompTugal/AgileCell__Sites__PrompTugal-Sources",
+     "paths": [
+      ".github/ci/signers-pin.json (exactly: {\"agents\": [\"cl-6.sources@PrompTugal.dinis\", \"cl-6.sources.designer@PrompTugal.dinis\", \"cl-6.sources.dev@PrompTugal.dinis\"], \"taggers\": [\"cl-6.sources@PrompTugal.dinis\"]} and a newline; sha256 begins 1143ddc428597c9d)",
+      "site/keys/cl-6.sources.designer.json (public key file, byte for byte as its owner published it)",
+      "site/keys/cl-6.sources.dev.json (public key file, byte for byte as its owner published it)"
+     ],
+     "what": "ONE commit on dev (no force-push) after cl-6.security has verified each member's signed nonce proof with ssh-keygen -Y verify, checked each key file byte for byte against its owner's own copy and run signers.mjs on the commit; spent when pushed",
+     "conditions": [
+      "no other path, no other .github file, no board/keys.json",
+      "taggers stay the lead alone",
+      "a later change to a pin is a new proposal"
+     ],
+     "expires": "2026-12-10T23:59:59Z"
     }
    ]
   },
@@ -2777,7 +2829,13 @@
    "never": "prints, logs, commits, sends in a message or puts on a page any vault key other than a public read key; holds a vault key in any file of a repository; uses any connector; attaches a repository (no add_repo); starts a session or a scheduled task; uses a sub-agent; writes outside its own repository or the paths listed; writes .github or .claude; reads or writes any host beyond github.com until a network proposal for the SG/Send host(s) is in force (exact URLs, rights and security); names a private person; puts personal data in a vault; no new host",
    "model": "opus",
    "not_active": "DRAFT: a NEW role in the newsroom squad: Dinis's naming line is needed (his words relayed by cl-6.maestro, 3 Dec ~01:24Z: a vault agent that helps everybody create a vault, receives the vault keys so it can manage them (with a copy to the maestro), watches the vaults' health, publishes the public read keys, and runs the vaults page of the back office). Two things are NOT granted here and need their own decisions: (1) any network host for SG/Send (exact URLs, robots and terms, cl-6.security); (2) the custody of vault keys: how they are held and sealed (a copy 'to the maestro's encryption key') is a credential design for cl-6.security and Dinis, never a file in a repository",
-   "first_prompt_must_state": "its grant: its own repository only (the vaults page); no vault key other than a public read key ever leaves its custody; no host until a proposal is in force; no connector, no add_repo, no session, no schedule; its own key alone first with a local signer"
+   "first_prompt_must_state": "its grant: its own repository only (the vaults page); no vault key other than a public read key ever leaves its custody; no host until a proposal is in force; no connector, no add_repo, no session, no schedule; its own key alone first with a local signer",
+   "custody": {
+    "record": "P54",
+    "authority": "P54 (policies.json at 93541a49e5b08008dccc7da2af88b92f8d6cea9c): Dinis Cruz, typed in cl-6.abp's own session, 3 Dec 2026, time not shown to me: \"Approve P54 and to P55\" (after my message naming the commit 93541a49e5b08008dccc7da2af88b92f8d6cea9c for P54 and 05a4da0b42638d1ba34a3227ef22cc611ddb9106 for P55); the grant_text at that commit is the one in force, unchanged; cl-6.security passed it (01:43Z, relayed); his later 'no private vaults' (1ff2b3c2) means in practice every vault is classed public, so the private-vault sentences have no vault to apply to",
+    "text": "cl-6.vault and cl-6.maestro, as the two custodians, may hold a vault's write key and any non-public read key ONLY (a) sealed in an envelope (a fresh AES-256-GCM key for the bundle, wrapped with RSA-OAEP-SHA256 for each custodian's published encryption key, named by fingerprint), or (b) as plaintext in one mode 600 file under /tmp, for the one step in which it is opened to be used or re-sealed, deleted straight after; never in a repository, commit, message, log, page, command line or any other file. Read keys are public only for vaults classed public (all contents publishable): such a read key is published in GitHub in cl-6.vault's own repository only after the class is recorded; a private vault's read key is never published. Hand-over at a refresh: the successor's encryption key is published by the normal route and cl-6.security verifies proof of possession first; the outgoing custodian re-seals to it in one step; logs the hand-over in the public registry (vault id, from and to fingerprints, time from date -u, never the key); the successor confirms it can open the envelope before the outgoing session ends; if one custodian ends without hand-over the other re-seals to its successor; the two never end together. cl-6.vault may write the public registry (vault id, class public or private, recipients' fingerprints, created time, last rotation, health result) in its own repository, path registry/vaults.json. Rotation when a holder's session ends or its key changes, on suspicion and every 30 days. 9m3pidg7 holds class B copies and do-not-read material and stays private; public material goes to a separate open vault. Not in this grant: any sealing or other code (needs cl-6.security's review of the tool and a test envelope before first use, and a code write is Dinis's line), any host (writing to dev.send.sgraph.ai is a vault host grant of its own), and any custody vault; Dinis holds no key. Expires 2026-12-10T23:59:59Z.",
+    "expires": "2026-12-10T23:59:59Z"
+   }
   }
  },
  "workers": {
@@ -3708,7 +3766,7 @@
      "Dinis's line on this text: 'yes to P54 as written in policies.json at commit <hash>'",
      "the sealing tool and host grants come as separate proposals"
     ],
-    "status": "draft: not applied"
+    "status": "APPLIED 2026-12-03 on Dinis's words in cl-6.abp's session ('Approve P54 and to P55'): custody rule on cl-6.vault; cl-6.maestro has no ABP role here, so its half is the maestro's own conduct, logged; sealing code, hosts and the custody vault are not in it"
    },
    {
     "id": "P55",
@@ -3723,7 +3781,7 @@
      "each member's key is published by its owner and verified by security for proof of possession before its file is committed",
      "Dinis's line on this text"
     ],
-    "status": "text final, security passed (relayed 01:47Z, recorded 6eb7be3); waits for Dinis's line at the commit that carries it"
+    "status": "APPLIED 2026-12-03 on Dinis's words in cl-6.abp's session ('Approve P54 and to P55'): one_off_writes_more on cl-6.website, cl-6.newsroom, cl-6.sources"
    },
    {
     "id": "P56",
