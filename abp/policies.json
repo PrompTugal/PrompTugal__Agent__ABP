@@ -1,7 +1,7 @@
 {
  "licence": "Code Apache-2.0, text CC BY 4.0; adapted from the ABP starter kit (https://sovereignwebsite.ai/abp/kit/) and the PrompTugal policy v1.20.1",
  "about": "The Agent Behaviour Policies of Dinis Cruz's cl-6 PrompTugal agents (Claude account 6, account F), as data: deny by default, one grant per agent. Read by .claude/hooks/abp.mjs. Only cl-6.abp edits this file; a relaxation only at Dinis Cruz's word. It sits beside the PrompTugal policy (PrompTugal__News__Website board/abp/policies.json v1.20.1, observe mode), which names no cl-6 agent; the GitHub and AWS side is cl-6.infra's (PrompTugal__IaC policy/abp.json).",
- "version": "1.7.150",
+ "version": "1.7.151",
  "operator": "Dinis Cruz",
  "kept_by": "cl-6.abp",
  "identity": {
@@ -2222,12 +2222,13 @@
     ],
     "rules": [
      "GET only, for each host in the scout's own committed candidates file (lets/scouts/<region>/candidates.json in PrompTugal__Agent__Reader, read by cl-6.security before the first request): its robots.txt and the ONE terms or legal-notice URL the scout names in that file; nothing else",
-     "client 'PrompTugalReader/0.1 (+https://promptugal.news)' and nothing else in the user agent; one request per host per 30 s",
+     "client 'PrompTugalReader/0.1 (+https://promptugal.github.io/PrompTugal__News__Website/about/reader/)' and nothing else in the user agent; one request per host per 30 s",
      "no content page, feed, sitemap, search, API, link followed, redirect to another host, login, browser, fetch service or web search tool",
      "stops a host at the first refusal, challenge, 403, 429 or 5xx, records a gap, deletes what the refusal returned, never works round",
      "keeps notes of the disallow groups and one line on the terms with the read date, not a copy",
      "hosts cl-6.rights ruled class D are not requested",
-     "lists every request in its run report and searches.json"
+     "lists every request in its run report and searches.json",
+     "client name exactly as above and no other, in every request (a breach otherwise); a request with another name is reported in the run report and to cl-6.abp"
     ],
     "authority": "P46 (policies.json at 91796133f6fc62a454450e581aaa7f0df5890f93): Dinis Cruz, typed in cl-6.abp's own session, 3 Dec 2026, time not shown to me, before my apply: \"yes to P46 as written in policies.json at commit 91796133f6fc62a454450e581aaa7f0df5890f93\"; the grant_text at that commit is the one in force, unchanged; expires 2026-12-10T23:59:59Z; takes effect for each scout when its role is active (start record) and its candidates file is committed and read by cl-6.security"
    },
@@ -2254,12 +2255,13 @@
     ],
     "rules": [
      "GET only, for each host in the scout's own committed candidates file (lets/scouts/<region>/candidates.json in PrompTugal__Agent__Reader, read by cl-6.security before the first request): its robots.txt and the ONE terms or legal-notice URL the scout names in that file; nothing else",
-     "client 'PrompTugalReader/0.1 (+https://promptugal.news)' and nothing else in the user agent; one request per host per 30 s",
+     "client 'PrompTugalReader/0.1 (+https://promptugal.github.io/PrompTugal__News__Website/about/reader/)' and nothing else in the user agent; one request per host per 30 s",
      "no content page, feed, sitemap, search, API, link followed, redirect to another host, login, browser, fetch service or web search tool",
      "stops a host at the first refusal, challenge, 403, 429 or 5xx, records a gap, deletes what the refusal returned, never works round",
      "keeps notes of the disallow groups and one line on the terms with the read date, not a copy",
      "hosts cl-6.rights ruled class D are not requested",
-     "lists every request in its run report and searches.json"
+     "lists every request in its run report and searches.json",
+     "client name exactly as above and no other, in every request (a breach otherwise); a request with another name is reported in the run report and to cl-6.abp"
     ],
     "authority": "P46 (policies.json at 91796133f6fc62a454450e581aaa7f0df5890f93): Dinis Cruz, typed in cl-6.abp's own session, 3 Dec 2026, time not shown to me, before my apply: \"yes to P46 as written in policies.json at commit 91796133f6fc62a454450e581aaa7f0df5890f93\"; the grant_text at that commit is the one in force, unchanged; expires 2026-12-10T23:59:59Z; takes effect for each scout when its role is active (start record) and its candidates file is committed and read by cl-6.security"
    },
@@ -2286,12 +2288,13 @@
     ],
     "rules": [
      "GET only, for each host in the scout's own committed candidates file (lets/scouts/<region>/candidates.json in PrompTugal__Agent__Reader, read by cl-6.security before the first request): its robots.txt and the ONE terms or legal-notice URL the scout names in that file; nothing else",
-     "client 'PrompTugalReader/0.1 (+https://promptugal.news)' and nothing else in the user agent; one request per host per 30 s",
+     "client 'PrompTugalReader/0.1 (+https://promptugal.github.io/PrompTugal__News__Website/about/reader/)' and nothing else in the user agent; one request per host per 30 s",
      "no content page, feed, sitemap, search, API, link followed, redirect to another host, login, browser, fetch service or web search tool",
      "stops a host at the first refusal, challenge, 403, 429 or 5xx, records a gap, deletes what the refusal returned, never works round",
      "keeps notes of the disallow groups and one line on the terms with the read date, not a copy",
      "hosts cl-6.rights ruled class D are not requested",
-     "lists every request in its run report and searches.json"
+     "lists every request in its run report and searches.json",
+     "client name exactly as above and no other, in every request (a breach otherwise); a request with another name is reported in the run report and to cl-6.abp"
     ],
     "authority": "P46 (policies.json at 91796133f6fc62a454450e581aaa7f0df5890f93): Dinis Cruz, typed in cl-6.abp's own session, 3 Dec 2026, time not shown to me, before my apply: \"yes to P46 as written in policies.json at commit 91796133f6fc62a454450e581aaa7f0df5890f93\"; the grant_text at that commit is the one in force, unchanged; expires 2026-12-10T23:59:59Z; takes effect for each scout when its role is active (start record) and its candidates file is committed and read by cl-6.security"
    },
@@ -2318,12 +2321,13 @@
     ],
     "rules": [
      "GET only, for each host in the scout's own committed candidates file (lets/scouts/<region>/candidates.json in PrompTugal__Agent__Reader, read by cl-6.security before the first request): its robots.txt and the ONE terms or legal-notice URL the scout names in that file; nothing else",
-     "client 'PrompTugalReader/0.1 (+https://promptugal.news)' and nothing else in the user agent; one request per host per 30 s",
+     "client 'PrompTugalReader/0.1 (+https://promptugal.github.io/PrompTugal__News__Website/about/reader/)' and nothing else in the user agent; one request per host per 30 s",
      "no content page, feed, sitemap, search, API, link followed, redirect to another host, login, browser, fetch service or web search tool",
      "stops a host at the first refusal, challenge, 403, 429 or 5xx, records a gap, deletes what the refusal returned, never works round",
      "keeps notes of the disallow groups and one line on the terms with the read date, not a copy",
      "hosts cl-6.rights ruled class D are not requested",
-     "lists every request in its run report and searches.json"
+     "lists every request in its run report and searches.json",
+     "client name exactly as above and no other, in every request (a breach otherwise); a request with another name is reported in the run report and to cl-6.abp"
     ],
     "authority": "P46 (policies.json at 91796133f6fc62a454450e581aaa7f0df5890f93): Dinis Cruz, typed in cl-6.abp's own session, 3 Dec 2026, time not shown to me, before my apply: \"yes to P46 as written in policies.json at commit 91796133f6fc62a454450e581aaa7f0df5890f93\"; the grant_text at that commit is the one in force, unchanged; expires 2026-12-10T23:59:59Z; takes effect for each scout when its role is active (start record) and its candidates file is committed and read by cl-6.security"
    },
@@ -2350,12 +2354,13 @@
     ],
     "rules": [
      "GET only, for each host in the scout's own committed candidates file (lets/scouts/<region>/candidates.json in PrompTugal__Agent__Reader, read by cl-6.security before the first request): its robots.txt and the ONE terms or legal-notice URL the scout names in that file; nothing else",
-     "client 'PrompTugalReader/0.1 (+https://promptugal.news)' and nothing else in the user agent; one request per host per 30 s",
+     "client 'PrompTugalReader/0.1 (+https://promptugal.github.io/PrompTugal__News__Website/about/reader/)' and nothing else in the user agent; one request per host per 30 s",
      "no content page, feed, sitemap, search, API, link followed, redirect to another host, login, browser, fetch service or web search tool",
      "stops a host at the first refusal, challenge, 403, 429 or 5xx, records a gap, deletes what the refusal returned, never works round",
      "keeps notes of the disallow groups and one line on the terms with the read date, not a copy",
      "hosts cl-6.rights ruled class D are not requested",
-     "lists every request in its run report and searches.json"
+     "lists every request in its run report and searches.json",
+     "client name exactly as above and no other, in every request (a breach otherwise); a request with another name is reported in the run report and to cl-6.abp"
     ],
     "authority": "P46 (policies.json at 91796133f6fc62a454450e581aaa7f0df5890f93): Dinis Cruz, typed in cl-6.abp's own session, 3 Dec 2026, time not shown to me, before my apply: \"yes to P46 as written in policies.json at commit 91796133f6fc62a454450e581aaa7f0df5890f93\"; the grant_text at that commit is the one in force, unchanged; expires 2026-12-10T23:59:59Z; takes effect for each scout when its role is active (start record) and its candidates file is committed and read by cl-6.security"
    },
@@ -2382,12 +2387,13 @@
     ],
     "rules": [
      "GET only, for each host in the scout's own committed candidates file (lets/scouts/<region>/candidates.json in PrompTugal__Agent__Reader, read by cl-6.security before the first request): its robots.txt and the ONE terms or legal-notice URL the scout names in that file; nothing else",
-     "client 'PrompTugalReader/0.1 (+https://promptugal.news)' and nothing else in the user agent; one request per host per 30 s",
+     "client 'PrompTugalReader/0.1 (+https://promptugal.github.io/PrompTugal__News__Website/about/reader/)' and nothing else in the user agent; one request per host per 30 s",
      "no content page, feed, sitemap, search, API, link followed, redirect to another host, login, browser, fetch service or web search tool",
      "stops a host at the first refusal, challenge, 403, 429 or 5xx, records a gap, deletes what the refusal returned, never works round",
      "keeps notes of the disallow groups and one line on the terms with the read date, not a copy",
      "hosts cl-6.rights ruled class D are not requested",
-     "lists every request in its run report and searches.json"
+     "lists every request in its run report and searches.json",
+     "client name exactly as above and no other, in every request (a breach otherwise); a request with another name is reported in the run report and to cl-6.abp"
     ],
     "authority": "P46 (policies.json at 91796133f6fc62a454450e581aaa7f0df5890f93): Dinis Cruz, typed in cl-6.abp's own session, 3 Dec 2026, time not shown to me, before my apply: \"yes to P46 as written in policies.json at commit 91796133f6fc62a454450e581aaa7f0df5890f93\"; the grant_text at that commit is the one in force, unchanged; expires 2026-12-10T23:59:59Z; takes effect for each scout when its role is active (start record) and its candidates file is committed and read by cl-6.security"
    },
@@ -2414,12 +2420,13 @@
     ],
     "rules": [
      "GET only, for each host in the scout's own committed candidates file (lets/scouts/<region>/candidates.json in PrompTugal__Agent__Reader, read by cl-6.security before the first request): its robots.txt and the ONE terms or legal-notice URL the scout names in that file; nothing else",
-     "client 'PrompTugalReader/0.1 (+https://promptugal.news)' and nothing else in the user agent; one request per host per 30 s",
+     "client 'PrompTugalReader/0.1 (+https://promptugal.github.io/PrompTugal__News__Website/about/reader/)' and nothing else in the user agent; one request per host per 30 s",
      "no content page, feed, sitemap, search, API, link followed, redirect to another host, login, browser, fetch service or web search tool",
      "stops a host at the first refusal, challenge, 403, 429 or 5xx, records a gap, deletes what the refusal returned, never works round",
      "keeps notes of the disallow groups and one line on the terms with the read date, not a copy",
      "hosts cl-6.rights ruled class D are not requested",
-     "lists every request in its run report and searches.json"
+     "lists every request in its run report and searches.json",
+     "client name exactly as above and no other, in every request (a breach otherwise); a request with another name is reported in the run report and to cl-6.abp"
     ],
     "authority": "P46 (policies.json at 91796133f6fc62a454450e581aaa7f0df5890f93): Dinis Cruz, typed in cl-6.abp's own session, 3 Dec 2026, time not shown to me, before my apply: \"yes to P46 as written in policies.json at commit 91796133f6fc62a454450e581aaa7f0df5890f93\"; the grant_text at that commit is the one in force, unchanged; expires 2026-12-10T23:59:59Z; takes effect for each scout when its role is active (start record) and its candidates file is committed and read by cl-6.security"
    },
@@ -3005,12 +3012,13 @@
     ],
     "rules": [
      "GET only, for each host in the scout's own committed candidates file (lets/scouts/norte.2/candidates.json in PrompTugal__Agent__Reader, read by cl-6.security before the first request): its robots.txt and the ONE terms or legal-notice URL the scout names in that file; nothing else",
-     "client 'PrompTugalReader/0.1 (+https://promptugal.news)' and nothing else in the user agent; one request per host per 30 s",
+     "client 'PrompTugalReader/0.1 (+https://promptugal.github.io/PrompTugal__News__Website/about/reader/)' and nothing else in the user agent; one request per host per 30 s",
      "no content page, feed, sitemap, search, API, link followed, redirect to another host, login, browser, fetch service or web search tool",
      "stops a host at the first refusal, challenge, 403, 429 or 5xx, records a gap, deletes what the refusal returned, never works round",
      "keeps notes of the disallow groups and one line on the terms with the read date, not a copy",
      "hosts cl-6.rights ruled class D are not requested",
-     "lists every request in its run report and searches.json"
+     "lists every request in its run report and searches.json",
+     "client name exactly as above and no other, in every request (a breach otherwise); a request with another name is reported in the run report and to cl-6.abp"
     ],
     "authority": "P46 (policies.json at 91796133f6fc62a454450e581aaa7f0df5890f93): Dinis Cruz, typed in cl-6.abp's own session, 3 Dec 2026, time not shown to me, before my apply: \"yes to P46 as written in policies.json at commit 91796133f6fc62a454450e581aaa7f0df5890f93\"; the grant_text at that commit is the one in force, unchanged; expires 2026-12-10T23:59:59Z; takes effect for each scout when its role is active (start record) and its candidates file is committed and read by cl-6.security"
    },
@@ -3037,12 +3045,13 @@
     ],
     "rules": [
      "GET only, for each host in the scout's own committed candidates file (lets/scouts/centro.2/candidates.json in PrompTugal__Agent__Reader, read by cl-6.security before the first request): its robots.txt and the ONE terms or legal-notice URL the scout names in that file; nothing else",
-     "client 'PrompTugalReader/0.1 (+https://promptugal.news)' and nothing else in the user agent; one request per host per 30 s",
+     "client 'PrompTugalReader/0.1 (+https://promptugal.github.io/PrompTugal__News__Website/about/reader/)' and nothing else in the user agent; one request per host per 30 s",
      "no content page, feed, sitemap, search, API, link followed, redirect to another host, login, browser, fetch service or web search tool",
      "stops a host at the first refusal, challenge, 403, 429 or 5xx, records a gap, deletes what the refusal returned, never works round",
      "keeps notes of the disallow groups and one line on the terms with the read date, not a copy",
      "hosts cl-6.rights ruled class D are not requested",
-     "lists every request in its run report and searches.json"
+     "lists every request in its run report and searches.json",
+     "client name exactly as above and no other, in every request (a breach otherwise); a request with another name is reported in the run report and to cl-6.abp"
     ],
     "authority": "P46 (policies.json at 91796133f6fc62a454450e581aaa7f0df5890f93): Dinis Cruz, typed in cl-6.abp's own session, 3 Dec 2026, time not shown to me, before my apply: \"yes to P46 as written in policies.json at commit 91796133f6fc62a454450e581aaa7f0df5890f93\"; the grant_text at that commit is the one in force, unchanged; expires 2026-12-10T23:59:59Z; takes effect for each scout when its role is active (start record) and its candidates file is committed and read by cl-6.security"
    },
@@ -3069,12 +3078,13 @@
     ],
     "rules": [
      "GET only, for each host in the scout's own committed candidates file (lets/scouts/lvt.2/candidates.json in PrompTugal__Agent__Reader, read by cl-6.security before the first request): its robots.txt and the ONE terms or legal-notice URL the scout names in that file; nothing else",
-     "client 'PrompTugalReader/0.1 (+https://promptugal.news)' and nothing else in the user agent; one request per host per 30 s",
+     "client 'PrompTugalReader/0.1 (+https://promptugal.github.io/PrompTugal__News__Website/about/reader/)' and nothing else in the user agent; one request per host per 30 s",
      "no content page, feed, sitemap, search, API, link followed, redirect to another host, login, browser, fetch service or web search tool",
      "stops a host at the first refusal, challenge, 403, 429 or 5xx, records a gap, deletes what the refusal returned, never works round",
      "keeps notes of the disallow groups and one line on the terms with the read date, not a copy",
      "hosts cl-6.rights ruled class D are not requested",
-     "lists every request in its run report and searches.json"
+     "lists every request in its run report and searches.json",
+     "client name exactly as above and no other, in every request (a breach otherwise); a request with another name is reported in the run report and to cl-6.abp"
     ],
     "authority": "P46 (policies.json at 91796133f6fc62a454450e581aaa7f0df5890f93): Dinis Cruz, typed in cl-6.abp's own session, 3 Dec 2026, time not shown to me, before my apply: \"yes to P46 as written in policies.json at commit 91796133f6fc62a454450e581aaa7f0df5890f93\"; the grant_text at that commit is the one in force, unchanged; expires 2026-12-10T23:59:59Z; takes effect for each scout when its role is active (start record) and its candidates file is committed and read by cl-6.security"
    },
@@ -3101,12 +3111,13 @@
     ],
     "rules": [
      "GET only, for each host in the scout's own committed candidates file (lets/scouts/alentejo.2/candidates.json in PrompTugal__Agent__Reader, read by cl-6.security before the first request): its robots.txt and the ONE terms or legal-notice URL the scout names in that file; nothing else",
-     "client 'PrompTugalReader/0.1 (+https://promptugal.news)' and nothing else in the user agent; one request per host per 30 s",
+     "client 'PrompTugalReader/0.1 (+https://promptugal.github.io/PrompTugal__News__Website/about/reader/)' and nothing else in the user agent; one request per host per 30 s",
      "no content page, feed, sitemap, search, API, link followed, redirect to another host, login, browser, fetch service or web search tool",
      "stops a host at the first refusal, challenge, 403, 429 or 5xx, records a gap, deletes what the refusal returned, never works round",
      "keeps notes of the disallow groups and one line on the terms with the read date, not a copy",
      "hosts cl-6.rights ruled class D are not requested",
-     "lists every request in its run report and searches.json"
+     "lists every request in its run report and searches.json",
+     "client name exactly as above and no other, in every request (a breach otherwise); a request with another name is reported in the run report and to cl-6.abp"
     ],
     "authority": "P46 (policies.json at 91796133f6fc62a454450e581aaa7f0df5890f93): Dinis Cruz, typed in cl-6.abp's own session, 3 Dec 2026, time not shown to me, before my apply: \"yes to P46 as written in policies.json at commit 91796133f6fc62a454450e581aaa7f0df5890f93\"; the grant_text at that commit is the one in force, unchanged; expires 2026-12-10T23:59:59Z; takes effect for each scout when its role is active (start record) and its candidates file is committed and read by cl-6.security"
    },
