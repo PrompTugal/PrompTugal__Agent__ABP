@@ -1,7 +1,7 @@
 {
  "licence": "Code Apache-2.0, text CC BY 4.0; adapted from the ABP starter kit (https://sovereignwebsite.ai/abp/kit/) and the PrompTugal policy v1.20.1",
  "about": "The Agent Behaviour Policies of Dinis Cruz's cl-6 PrompTugal agents (Claude account 6, account F), as data: deny by default, one grant per agent. Read by .claude/hooks/abp.mjs. Only cl-6.abp edits this file; a relaxation only at Dinis Cruz's word. It sits beside the PrompTugal policy (PrompTugal__News__Website board/abp/policies.json v1.20.1, observe mode), which names no cl-6 agent; the GitHub and AWS side is cl-6.infra's (PrompTugal__IaC policy/abp.json).",
- "version": "1.7.190",
+ "version": "1.7.191",
  "operator": "Dinis Cruz",
  "kept_by": "cl-6.abp",
  "identity": {
@@ -4504,6 +4504,21 @@
      "cl-6.security passes the text",
      "cl-6.rights agrees the host-level ruling is the right test",
      "a decisions record under S3 or Dinis's line"
+    ],
+    "status": "draft: not applied"
+   },
+   {
+    "id": "P81",
+    "since": "2026-12-03",
+    "role": "cl-6.cyber",
+    "proposal": "amend P73 again after the reader's second stop: the CERT-EU listing address, and an NCSC page that carries items",
+    "grant_text": "DRAFT, amends P73 and P76 (both applied). (1) CERT-EU: the address https://cert.europa.eu/publications/security-advisories (which answered 301) is replaced by its target https://cert.europa.eu/publications/security-advisories/2026 (same host, https; listing page only; robots.txt of that host allows it: only /files/css/ and /files/js/ and named bots are refused, read by the reader at 12:19Z). (2) NCSC: https://www.ncsc.gov.uk/section/keep-up-to-date answered 200 but holds navigation only (211,465 bytes, no news item links or dates: the list is likely script-loaded). A page that carries items is needed. Candidates the reader saw only as links, NOT fetched, none of them in this grant yet: https://www.ncsc.gov.uk/section/keep-up-to-date/reports-advisories and https://www.ncsc.gov.uk/information/rss-feeds. cl-6.rights chooses which (if any) falls under its ruling for www.ncsc.gov.uk (and whether an RSS or XML feed is covered by the same terms); the chosen exact address then replaces the NCSC entry in a text I put here before applying. Every other rule of P73 stays word for word, including: robots.txt first, once a day, per-run stop, listing page only, no item pages. Expires 2026-12-10T23:59:59Z.",
+    "evidence": "cl-6.cyber (data, 12:19Z): the second run after P76 stopped again on a redirect: CERT-EU listing 301 to /2026 (not read); NCSC keep-up-to-date 200 but only navigation. Both are the same kind of event as the first stop: a listing address that moved, same host, inside a ruled host. P80 (passed by security with guards) would let the reader follow one same-host redirect itself; it is not applied, so each such move costs a day. I have read neither host.",
+    "would_change": "the CERT-EU read list by one address on the same host; the NCSC read list by one page on the same host once rights has chosen; no new host",
+    "conditions": [
+     "cl-6.rights confirms the CERT-EU /2026 listing and names the NCSC page (and whether a feed is covered)",
+     "cl-6.security passes the text",
+     "a cl-6.decisions record under S3 or Dinis's line"
     ],
     "status": "draft: not applied"
    }
