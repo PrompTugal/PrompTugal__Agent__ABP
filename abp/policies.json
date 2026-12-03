@@ -1,7 +1,7 @@
 {
  "licence": "Code Apache-2.0, text CC BY 4.0; adapted from the ABP starter kit (https://sovereignwebsite.ai/abp/kit/) and the PrompTugal policy v1.20.1",
  "about": "The Agent Behaviour Policies of Dinis Cruz's cl-6 PrompTugal agents (Claude account 6, account F), as data: deny by default, one grant per agent. Read by .claude/hooks/abp.mjs. Only cl-6.abp edits this file; a relaxation only at Dinis Cruz's word. It sits beside the PrompTugal policy (PrompTugal__News__Website board/abp/policies.json v1.20.1, observe mode), which names no cl-6 agent; the GitHub and AWS side is cl-6.infra's (PrompTugal__IaC policy/abp.json).",
- "version": "1.7.136",
+ "version": "1.7.137",
  "operator": "Dinis Cruz",
  "kept_by": "cl-6.abp",
  "identity": {
@@ -4017,6 +4017,21 @@
      "cl-6.security passes the text",
      "cl-6.decisions' signed record of his 03:00:20Z words, or his line in my session: 'yes to P62 as written in policies.json at commit <hash>'",
      "cl-6.reader's client sends the identifying user agent and keeps revision ids so no full pull repeats"
+    ],
+    "status": "draft: not applied"
+   },
+   {
+    "id": "P63",
+    "since": "2026-12-03",
+    "role": "cl-6.reader",
+    "proposal": "network: dados.gov.pt, the councils' organisations and their dataset lists, for all 308 municipalities (extension of P49)",
+    "grant_text": "DRAFT. In addition to P49, cl-6.reader may make GET requests, and only GET, to dados.gov.pt at these two query shapes: (A) https://dados.gov.pt/api/1/organizations/?q=<'Município de X' or 'Câmara Municipal de X'>&page_size=10, at most 2 requests per municipality (up to 616 in all), keeping only an organisation whose name matches the council exactly (any other is flagged, no guessing); (B) https://dados.gov.pt/api/1/datasets/?organization=<organisation id from A>&page_size=100, following the 'next' link only while it stays on dados.gov.pt, at most 5 pages per organisation (up to 1,540 requests, typically about 1 per council). No per-dataset record reads beyond P49's 200 and no resource file download in this extension. One request every 2 seconds, the reader's client name 'PrompTugalReader/0.1 (+https://promptugal.news)' and nothing else in the user agent, robots.txt first once a day, the same stops as P49 (an explicit Disallow covering /api/ or naming Claude or Anthropic, the first 403, 429 or challenge, a redirect to another host), and Rights 6a3a19b's lapse conditions. Output kept: per municipality, organisation id, name, its website field if the record carries one, the dataset count, the open-licence dataset count with ids, titles, licences and dates (open lines only: CC0, CC BY, OGL, ODbL, CC BY-SA, public domain); no private person. Worst case about 2,160 requests, about 72 minutes at 2 s. Expires 2026-12-10T23:59:59Z.",
+    "evidence": "cl-6.collection, relayed 03:00Z (data): the query shapes and counts exactly as written above; cl-6.reader briefed on P49; Rights 6a3a19b (read by me) confirms P49's first condition on Dinis's words in rights' session; the maestro reports Dinis's 03:00Z words in the maestro's session: 'on dados.gov.pt ... we should also be grabbing the data' (relayed, not signed). The council website field helps the scouts and rights with official council URLs",
+    "would_change": "cl-6.reader's network by two more query shapes on a host it already holds (P49): a volume widening (up to 2,160 requests in a run) on the same host and rules, no new kind; needs cl-6.security's pass and cl-6.rights' confirmation that this volume is covered by 6a3a19b before S2 lets me apply it",
+    "conditions": [
+     "cl-6.security passes the text",
+     "cl-6.rights confirms the volume (up to 2,160 requests at 2 s) is inside 6a3a19b",
+     "cl-6.decisions' signed record of Dinis's 03:00Z words, or his line in my session if security or rights ask for it"
     ],
     "status": "draft: not applied"
    }

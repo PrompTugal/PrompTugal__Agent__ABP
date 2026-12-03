@@ -1,6 +1,6 @@
 ---
 title: "ABP: cl-6.editor@PrompTugal.dinis"
-policy: abp/policies.json v1.7.136 (sha256:f664897ce62ed0e5)
+policy: abp/policies.json v1.7.137 (sha256:089c862b6eab1529)
 generated: by node abp/tools.mjs build; never edited by hand
 ---
 # ABP: cl-6.editor@PrompTugal.dinis
