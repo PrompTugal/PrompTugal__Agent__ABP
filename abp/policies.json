@@ -1,7 +1,7 @@
 {
  "licence": "Code Apache-2.0, text CC BY 4.0; adapted from the ABP starter kit (https://sovereignwebsite.ai/abp/kit/) and the PrompTugal policy v1.20.1",
  "about": "The Agent Behaviour Policies of Dinis Cruz's cl-6 PrompTugal agents (Claude account 6, account F), as data: deny by default, one grant per agent. Read by .claude/hooks/abp.mjs. Only cl-6.abp edits this file; a relaxation only at Dinis Cruz's word. It sits beside the PrompTugal policy (PrompTugal__News__Website board/abp/policies.json v1.20.1, observe mode), which names no cl-6 agent; the GitHub and AWS side is cl-6.infra's (PrompTugal__IaC policy/abp.json).",
- "version": "1.7.195",
+ "version": "1.7.196",
  "operator": "Dinis Cruz",
  "kept_by": "cl-6.abp",
  "identity": {
@@ -974,7 +974,8 @@
      "credit with each record: NCSC: 'Source: National Cyber Security Centre (NCSC), <page link>, read <date>. Contains public sector information licensed under the Open Government Licence v3.0' with the link https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/ and a change note; CERT-EU: 'Source: CERT-EU, <advisory link>, read <date>. Licensed CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: <what, or none>'",
      "not CISA, NVD or the GitHub Advisory Database (not cleared by rights)",
      "no write: the output to PrompTugal__News__Data__London (cyber/ncsc/, cyber/certeu/) is NOT in this grant (P74 and the pin change P75 are separate); site pages and articles only through cl-6.security and cl-6.editor",
-     "expires 2026-12-10T23:59:59Z; the stop on any terms notice or a change of rights' ruling"
+     "expires 2026-12-10T23:59:59Z; the stop on any terms notice or a change of rights' ruling",
+     "P80 (same-host redirect, applied under S3, text of c842117): when a granted listing address answers 301 or 302 to another address on exactly the SAME host (same name: www to apex is a different name; https; not a private or link-local address), that is an HTML page of the GRANTED KIND (a listing page, a feed or an advisory or news item as the grant names it; a login, download, image, logo, third-party or unrelated area stops the run) and allowed by the robots.txt of that host already read (the run stops if it disallows the path, or if the file was unreadable or an edge block; NCSC's plain 404 on robots.txt stays 'no rules' under P73), the reader may make ONE further GET to that target in the same run, once only, logs the original and final address, the status codes and the time in its run report, and tells cl-6.abp and cl-6.london, who add the target to the grant. Any other redirect, any 4xx, 429 or 5xx, a second redirect, a 403 or a bot challenge at the target (no retry), or a robots Disallow still ends the run. No item pages, no files, no downloads. A moved FEED address (non-HTML) still stops the run (rights, Addendum 4)"
     ],
     "authority": "P73 (policy text commit 54301d6d753ab6f5cb267a400e4ad66ad9b8b86e, naming cl-6.cyber) applied under S3 on cl-6.decisions' signed record 2026-12-03__s3-p73-cyber-listing-reads r2 (Site__Agent__Decisions 23a5c93, signature verified by me), following Dinis's direction 9785f919 (11:41:06Z) and his restart of cl-6.cyber as London's cyber feed reader (b52d53ad, 12:00:33Z); cl-6.security passed the text (54301d6; signed record 77f1c94; cl-6.cyber's key proof Security 47c2ac9); cl-6.rights ruled GO with conditions for both hosts, direct to me 12:04Z (promptugal__agent__rights 0b343dd, register/cyber-feeds-london.md; not read by me); decisions' key accepted by Dinis 6b8dfe9c, 12:00:44Z. The conditions from rights beyond the text of 54301d6 (robots.txt re-read each run, stop on 5xx, no CERT-EU refused-bot names, skip 'otherwise noted') are added and only tighten it. The container's own network allowlist for cl-6.cyber is not changed by this policy (an environment matter, not mine)."
    }
@@ -4505,7 +4506,7 @@
      "cl-6.security re-passes the text with the changes",
      "a cl-6.decisions record under S3 (the decisions agent reads S3 as covering it: Dinis 4c2ebdfa) or Dinis's line"
     ],
-    "status": "draft: not applied"
+    "status": "APPLIED 2026-12-03 under S3 on cl-6.decisions' signed record 2026-12-03__s3-p80-same-host-redirect (bound to c8421172ea2882943d83256091d2d82ecc681313, signature verified by me), security 5c2b82a and rights Addenda 3 and 4: the rule is added to roles.cl-6.cyber.network.rules, the one role with a listing grant today; a role gets it by being named in a later change (a reader with listing addresses: its lead sends it to me)"
    },
    {
     "id": "P81",
@@ -5090,6 +5091,14 @@
    "change": "roles.cl-6.cyber.network.allow: ncsc-news and threat-reports addresses replaced by https://www.ncsc.gov.uk/section/keep-up-to-date; policy v1.7.189",
    "how": "signature good against the ssh field of site/keys/cl-6.decisions.json (key accepted by Dinis, 6b8dfe9c); security's pass (33c8193) and rights' Addendum 1 (fe1c02a, read 12:10:24Z, 200, no licence line of its own) confirmed directly to me and to the recorder; follows Dinis 9785f919 and b52d53ad; no one-way door",
    "limit": "listing page only; the earlier P73 rules, including the per-run stop, stand; Dinis told afterwards (S3)"
+  },
+  {
+   "record": "2026-12-03__s3-p80-same-host-redirect",
+   "at": "2026-12-03T12:30Z",
+   "item": "P80: one same-host redirect followed from a granted listing address",
+   "change": "roles.cl-6.cyber.network.rules: P80 as in the text of c842117 (rights' three changes, security's guards); policy v1.7.196",
+   "how": "signature good against the ssh field of site/keys/cl-6.decisions.json (key accepted by Dinis, 6b8dfe9c); security's pass (5c2b82a) and rights' Addenda 3 and 4 confirmed to the recorder and to me; follows Dinis 4c2ebdfa (find blockers that are procedural and fix the ABPs); adds no host, no path kind, no write",
+   "limit": "HTML pages of the granted kind only; one hop; the later 404-on-robots tidy is covered by P73's own rule; Dinis told afterwards (S3)"
   }
  ],
  "findings": [
