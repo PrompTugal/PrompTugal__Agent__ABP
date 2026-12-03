@@ -1,3 +1,5 @@
+2026-12-03T11:12:11Z: Dinis typed S3 in my session (bf9b7983, 11:09:43Z): S3 applied as text, policy v1.7.167 (sha256:07285f1698b5ac95, dev 85d8092 and 8f06801). No S3 record is applied until the decisions key sha256:f662088098fb3f4e is trusted (Dinis's rotation word and security's ruling on the refused Signers CI of 85737e5). Waiting on Dinis: that rotation word, P71, the newsroom key grant for cl-6.vault's new key (8a90768). P70 record verified, not applied. Reporting practice added to restart.md step 10.
+
 2026-12-03T10:52Z: new session (replaces session_016CrbJLnbr219cU3eVRGxBW, which stopped at ae51d92). Policy v1.7.166 (sha256:aed37474f47598fc) on dev. New key published alone in 57b0663: signing sha256:b606b04a3d138294, encryption sha256:abbdbccd98269331; old key superseded. Pins (kit ABP_PIN_KEY_SHA256, policies.json, kit-v2) unchanged: they wait for Dinis. Told maestro, security, decisions and the old session. Nothing applied this wake; open items as in the handover of 3 Dec.
 
 # cl-6.abp: now
