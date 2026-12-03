@@ -1,3 +1,5 @@
+2026-12-03T10:52Z: new session (replaces session_016CrbJLnbr219cU3eVRGxBW, which stopped at ae51d92). Policy v1.7.166 (sha256:aed37474f47598fc) on dev. New key published alone in 57b0663: signing sha256:b606b04a3d138294, encryption sha256:abbdbccd98269331; old key superseded. Pins (kit ABP_PIN_KEY_SHA256, policies.json, kit-v2) unchanged: they wait for Dinis. Told maestro, security, decisions and the old session. Nothing applied this wake; open items as in the handover of 3 Dec.
+
 # cl-6.abp: now
 
 2026-12-02T10:38:37Z: policy v1.7.60 (sha256:8e9fc274f8b1f458) on dev. Wake of 2 Dec 10:37Z: nothing new to apply (the two new records, sourced-local-news-mode and homepage-recycle-and-refresh, grant nothing). Drafts waiting on Dinis's lines: P28 search host, P29 Faro feeds, P30/P31 researcher pages, P32/P33 town batches, P34 pin rotation, P35 curator robots, P37 Loule step two, P38 Lisboa step two, and five town roles. In force since 1 Dec: P26, P27, P36 and the roles for homepage, video, higgsfield, london, search, algarve, lvt, place loule/faro/lisboa. The cl-6.london wake is disabled. The old history below is unchanged.
