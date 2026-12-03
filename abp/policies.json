@@ -1,7 +1,7 @@
 {
  "licence": "Code Apache-2.0, text CC BY 4.0; adapted from the ABP starter kit (https://sovereignwebsite.ai/abp/kit/) and the PrompTugal policy v1.20.1",
  "about": "The Agent Behaviour Policies of Dinis Cruz's cl-6 PrompTugal agents (Claude account 6, account F), as data: deny by default, one grant per agent. Read by .claude/hooks/abp.mjs. Only cl-6.abp edits this file; a relaxation only at Dinis Cruz's word. It sits beside the PrompTugal policy (PrompTugal__News__Website board/abp/policies.json v1.20.1, observe mode), which names no cl-6 agent; the GitHub and AWS side is cl-6.infra's (PrompTugal__IaC policy/abp.json).",
- "version": "1.7.114",
+ "version": "1.7.115",
  "operator": "Dinis Cruz",
  "kept_by": "cl-6.abp",
  "identity": {
@@ -5011,7 +5011,7 @@
     }
    },
    "cl-6.knowledge": {
-    "focus": "the lead of the knowledge cell: plans the cell's pages and work in its own repository and briefs its designer and builder; the purpose and scope of the cell are stated by cl-6.decisions' record and the maestro's first prompt, which I have not yet read; reads no host",
+    "focus": "the lead of the knowledge cell: plans the cell's pages and work in its own repository and briefs its designer and builder; the purpose, as the maestro reports it and Dinis approved (relayed, about 01:49Z; the signed record is pending): a separate site for Portugal's open knowledge graph, Wikidata first (CC0: organisations, places, public bodies), linked to our stories, sources and the Library, with graph navigation (entity, links, map, region); Wikipedia later, on that site only, under CC BY-SA once cl-6.rights rules; its data in a public vault kept by cl-6.vault; this role reads no host and holds no vault key",
     "writes": [
      "*.md",
      "*.json",
