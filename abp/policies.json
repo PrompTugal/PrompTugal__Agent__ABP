@@ -1,7 +1,7 @@
 {
  "licence": "Code Apache-2.0, text CC BY 4.0; adapted from the ABP starter kit (https://sovereignwebsite.ai/abp/kit/) and the PrompTugal policy v1.20.1",
  "about": "The Agent Behaviour Policies of Dinis Cruz's cl-6 PrompTugal agents (Claude account 6, account F), as data: deny by default, one grant per agent. Read by .claude/hooks/abp.mjs. Only cl-6.abp edits this file; a relaxation only at Dinis Cruz's word. It sits beside the PrompTugal policy (PrompTugal__News__Website board/abp/policies.json v1.20.1, observe mode), which names no cl-6 agent; the GitHub and AWS side is cl-6.infra's (PrompTugal__IaC policy/abp.json).",
- "version": "1.7.108",
+ "version": "1.7.109",
  "operator": "Dinis Cruz",
  "kept_by": "cl-6.abp",
  "identity": {
@@ -3805,6 +3805,21 @@
      "cl-6.security's pass on the text"
     ],
     "status": "APPLIED 2026-12-03 under S2 (record the-library 218c50f, signature verified; cl-6.security passed 01:38Z with four conditions, updated 01:39Z for library-in-place): no host, no key, no add_repo"
+   },
+   {
+    "id": "P54",
+    "since": "2026-12-03",
+    "role": "cl-6.vault, cl-6.maestro",
+    "proposal": "key custody: how cl-6.vault and the maestro hold and hand over vault keys (Security 5e235c1), without printing a key",
+    "grant_text": "DRAFT. cl-6.vault and cl-6.maestro, as the two custodians, may hold a vault's write key and any non-public read key ONLY (a) sealed in an envelope (a fresh AES-256-GCM key for the bundle, wrapped with RSA-OAEP-SHA256 for each custodian's published encryption key, named by fingerprint), or (b) as plaintext in one mode 600 file under /tmp, for the one step in which it is opened to be used or re-sealed, deleted straight after; never in a repository, commit, message, log, page, command line or any other file. Public read keys of vaults classed public are published in GitHub in cl-6.vault's own repository only after the class is recorded. Hand-over at a refresh: the successor's encryption key is published by the normal route and cl-6.security verifies proof of possession first; the outgoing custodian re-seals to it in one step; logs the hand-over in the public registry (vault id, from and to fingerprints, time from date -u, never the key); the successor confirms it can open the envelope before the outgoing session ends; if one custodian ends without hand-over the other re-seals to its successor; the two never end together. cl-6.vault may write the public registry (vault id, class public or private, recipients' fingerprints, created time, last rotation, health result) in its own repository, path registry/vaults.json. Rotation when a holder's session ends or its key changes, on suspicion and every 30 days. 9m3pidg7 holds class B copies and do-not-read material and stays private; public material goes to a separate open vault. Not in this grant: any sealing or other code (needs cl-6.security's review of the tool and a test envelope before first use, and a code write is Dinis's line), any host (writing to dev.send.sgraph.ai is a vault host grant of its own), and any custody vault; Dinis holds no key. Expires 2026-12-10T23:59:59Z.",
+    "evidence": "Dinis in my own session (3 Dec, after 01:38Z, time not shown to me): 'custody: write keys to the maestro and cl-6.vault, read keys public, as in vault-key-custody r2: yes'; record vault-key-custody r2 (8ade6fc, signature verified); Security 5e235c1 (amended design, read by me): no recovery key for Dinis, custodians the maestro and cl-6.vault, hand-over steps a to e; cl-6.maestro asked me for this grant (01:39Z, relayed)",
+    "would_change": "the vault key rules of cl-6.vault (its Never forbids holding a write key in a repository, and prints no key) and a new custodian rule for cl-6.maestro: a key is a one-way door for me, so this needs Dinis's line on this text, which names a procedure and not only a person",
+    "conditions": [
+     "cl-6.security passes the text and reviews the sealing tool and a test envelope before first use",
+     "Dinis's line on this text: 'yes to P54 as written in policies.json at commit <hash>'",
+     "the sealing tool and host grants come as separate proposals"
+    ],
+    "status": "draft: not applied"
    }
   ]
  },
