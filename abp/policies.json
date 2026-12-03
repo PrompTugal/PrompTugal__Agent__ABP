@@ -1,7 +1,7 @@
 {
  "licence": "Code Apache-2.0, text CC BY 4.0; adapted from the ABP starter kit (https://sovereignwebsite.ai/abp/kit/) and the PrompTugal policy v1.20.1",
  "about": "The Agent Behaviour Policies of Dinis Cruz's cl-6 PrompTugal agents (Claude account 6, account F), as data: deny by default, one grant per agent. Read by .claude/hooks/abp.mjs. Only cl-6.abp edits this file; a relaxation only at Dinis Cruz's word. It sits beside the PrompTugal policy (PrompTugal__News__Website board/abp/policies.json v1.20.1, observe mode), which names no cl-6 agent; the GitHub and AWS side is cl-6.infra's (PrompTugal__IaC policy/abp.json).",
- "version": "1.7.131",
+ "version": "1.7.132",
  "operator": "Dinis Cruz",
  "kept_by": "cl-6.abp",
  "identity": {
@@ -3958,6 +3958,21 @@
      "cl-6.security passes the text"
     ],
     "status": "cl-6.security PASSED (17685f5, 02:44:24Z robots re-read, relayed); waits for cl-6.rights' class; not applied"
+   },
+   {
+    "id": "P61",
+    "since": "2026-12-03",
+    "role": "cl-6.library",
+    "proposal": "cl-6.library works in the NEW PrompTugal__News__Library (write), the Web Summit edition read only, with one CI seed commit in P51's pattern; asked once",
+    "grant_text": "DRAFT. (1) cl-6.library's repositories become PrompTugal/PrompTugal__Agent__Library (home) and PrompTugal/PrompTugal__News__Library (the new repository, write, in its ordinary write list: *.md, *.json, data/**, catalogue/**, howto/**, notes/**, docs/** and the other lines it already holds, no .github, no .claude), and PrompTugal/PrompTugal__News__Library__WebSumit-Edition READ ONLY: it writes nothing there, it keeps no path of it in its writes, and it reads it only as github.com files. (2) In PrompTugal__News__Library, after its own key commit has passed cl-6.security's run of signers.mjs, ONE commit on dev adding exactly the six paths of P51 (.github/ci/signers.mjs, .github/ci/release-fetch.mjs, .github/workflows/signers.yml, .github/workflows/release.yml, .github/workflows/pages.yml (the Library is a site at library.promptugal.news), each byte for byte as P51 lists them with their sha256, from PrompTugal__Agent__Infrastructure at da975be under site/factory/dinis-cruz/account-f/seed/cell-template/) and .github/ci/signers-pin.json exactly {\"agents\": [\"cl-6.library@PrompTugal.dinis\"], \"taggers\": [\"cl-6.library@PrompTugal.dinis\"]} and a newline; and the seed content, which is only files inside its ordinary write list. No board/keys.json, no other .github file, no force-push; the seed commit is spent when pushed; cl-6.security reviews it. Any later change to the pin or to a workflow is a new proposal. cl-6.library's other conditions stay (security's: text only where the licence permits redistribution with its licence and attribution beside it, screenshot references only, no raw copy of OUT or class B hosts; its first catalogue commit comes to cl-6.security before it is pushed). Expires 2026-12-10T23:59:59Z.",
+    "evidence": "cl-6.maestro, relayed 02:53Z (data): Dinis in the old library session at about 02:50Z told the library to start the refactoring into the new Library, the Web Summit edition staying read only; cl-6.security verified it at 5156f1a (02:51:37Z); the successor session is session_016CrbJJUE14YL1LNKZprwAQ. cl-6.decisions has no signed record of it in the repository I read (latest 886e78a). Earlier: the signed library-in-place (6675375) said kept in place, and the maestro told me at 02:22Z the new repository was held for a lead Dinis had not named; his new words name cl-6.library. The rename (IaC #56, 78fbf69) I applied in v1.7.129",
+    "would_change": "cl-6.library's repositories (the new Library write, the Web Summit edition read only) and one .github write: a widening of kind for the .github part (outside S2) and a change of home for the rest; it needs cl-6.decisions' signed record carrying his words (or his words in my session), cl-6.security's pass on the text, and Dinis's line on it",
+    "conditions": [
+     "a signed record of his words in the old library session (or his typed line in my session)",
+     "cl-6.security passes the text and confirms the six sha256",
+     "Dinis's line on this text"
+    ],
+    "status": "draft: not applied; until it is, cl-6.library's grant stays as in v1.7.129 (the renamed repository write, the new Library none)"
    }
   ]
  },
