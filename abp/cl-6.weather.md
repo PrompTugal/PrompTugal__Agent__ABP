@@ -1,6 +1,6 @@
 ---
 title: "ABP: cl-6.weather@PrompTugal.dinis"
-policy: abp/policies.json v1.7.188 (sha256:0aa70d3011e6f9f4)
+policy: abp/policies.json v1.7.189 (sha256:9ccc06f684abaf4e)
 generated: by node abp/tools.mjs build; never edited by hand
 ---
 # ABP: cl-6.weather@PrompTugal.dinis
