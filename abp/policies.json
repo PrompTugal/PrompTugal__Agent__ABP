@@ -1,7 +1,7 @@
 {
  "licence": "Code Apache-2.0, text CC BY 4.0; adapted from the ABP starter kit (https://sovereignwebsite.ai/abp/kit/) and the PrompTugal policy v1.20.1",
  "about": "The Agent Behaviour Policies of Dinis Cruz's cl-6 PrompTugal agents (Claude account 6, account F), as data: deny by default, one grant per agent. Read by .claude/hooks/abp.mjs. Only cl-6.abp edits this file; a relaxation only at Dinis Cruz's word. It sits beside the PrompTugal policy (PrompTugal__News__Website board/abp/policies.json v1.20.1, observe mode), which names no cl-6 agent; the GitHub and AWS side is cl-6.infra's (PrompTugal__IaC policy/abp.json).",
- "version": "1.7.126",
+ "version": "1.7.127",
  "operator": "Dinis Cruz",
  "kept_by": "cl-6.abp",
  "identity": {
@@ -2907,6 +2907,38 @@
    "never": "uses any connector, posts or sends anything outside, attaches a repository (no add_repo), starts a session or a scheduled task, uses a sub-agent, writes outside its own cell repository, writes any file of the renamed live website repository, writes .github or .claude (security's rules to be copied first), holds a key or token anywhere, reads a host beyond github.com, names a private person; no new host; people: public figures in their public roles only, from CC0 or CC BY-SA sources with attribution, never a private person without consent, no contact details; Wikidata only through dumps, never the query service (cl-6.security 936c49a)",
    "model": "opus",
    "first_prompt_must_state": "its grant: its cell repository only; no write in the renamed live website; no connector, no add_repo, no session, no schedule, no host; its own key alone first with a local signer"
+  },
+  "cl-6.rights.helper.3": {
+   "focus": "rights helper 3: drafts rulings and register entries for cl-6.rights from public terms already read; cl-6.rights alone signs and decides; the helper's drafts are proposals; Sonnet; it reads no host",
+   "writes": [
+    "site/factory/dinis-cruz/account-f/register/drafts/cl-6.rights.helper.3/**"
+   ],
+   "writes_note": "in PrompTugal/PrompTugal__Agent__Rights (its one source), its own drafts folder only, named as cl-6.rights names it (register/drafts/cl-6.rights.helper.<n>/, under the account-f area); changed from my first draft helper-<n> on 3 Dec to agree one path; it never writes a register file that cl-6.rights signs",
+   "subagents": false,
+   "repos": [
+    "PrompTugal/PrompTugal__Agent__Rights"
+   ],
+   "never": "uses any connector, posts or sends anything outside, attaches a repository (no add_repo), starts a session or a scheduled task, uses a sub-agent, writes outside the paths listed (no .github, no .claude, no other agent's area), writes any website file or board/keys.json (its key goes in its own area's site/keys/<role>.json, alone in its first commit), holds a key or token anywhere, reads a host beyond github.com except under a proposal in force, works round a refusal, names a private person, publishes anything; no browser, fetch service or web search tool; no new host; signs or issues a ruling; writes a ruling into register/ outside its drafts area",
+   "model": "sonnet",
+   "first_prompt_must_state": "its grant: its drafts area in the rights home only; cl-6.rights alone signs; no network read; its key alone first with a local signer",
+   "started_by": "cl-6.maestro, in its own session, on Dinis's word (R4); this entry is the grant, not the start",
+   "authority": "Dinis Cruz, typed in cl-6.abp's own session, 3 Dec 2026, time not shown to me, before my apply: \"start the scouts and helpers, I name all nine\" (the nine being those cl-6.maestro listed: cl-6.scout.norte, .centro, .lvt, .alentejo, .algarve, .madeira, .acores and cl-6.rights.helper.3 and .2); a naming line for cl-6.decisions' question on b584216; narrow grants only: own paths in the named repository, no network except P46 for the scouts once their candidates files are read by cl-6.security, no website, no add_repo, no session or schedule"
+  },
+  "cl-6.rights.helper.4": {
+   "focus": "rights helper 4: drafts rulings and register entries for cl-6.rights from public terms already read; cl-6.rights alone signs and decides; the helper's drafts are proposals; Sonnet; it reads no host",
+   "writes": [
+    "site/factory/dinis-cruz/account-f/register/drafts/cl-6.rights.helper.4/**"
+   ],
+   "writes_note": "in PrompTugal/PrompTugal__Agent__Rights (its one source), its own drafts folder only, named as cl-6.rights names it (register/drafts/cl-6.rights.helper.<n>/, under the account-f area); changed from my first draft helper-<n> on 3 Dec to agree one path; it never writes a register file that cl-6.rights signs",
+   "subagents": false,
+   "repos": [
+    "PrompTugal/PrompTugal__Agent__Rights"
+   ],
+   "never": "uses any connector, posts or sends anything outside, attaches a repository (no add_repo), starts a session or a scheduled task, uses a sub-agent, writes outside the paths listed (no .github, no .claude, no other agent's area), writes any website file or board/keys.json (its key goes in its own area's site/keys/<role>.json, alone in its first commit), holds a key or token anywhere, reads a host beyond github.com except under a proposal in force, works round a refusal, names a private person, publishes anything; no browser, fetch service or web search tool; no new host; signs or issues a ruling; writes a ruling into register/ outside its drafts area",
+   "model": "sonnet",
+   "first_prompt_must_state": "its grant: its drafts area in the rights home only; cl-6.rights alone signs; no network read; its key alone first with a local signer",
+   "started_by": "cl-6.maestro, in its own session, on Dinis's word (R4); this entry is the grant, not the start",
+   "authority": "Dinis Cruz, typed in cl-6.abp's own session, 3 Dec 2026, time not shown to me, before my apply: \"start the scouts and helpers, I name all nine\" (the nine being those cl-6.maestro listed: cl-6.scout.norte, .centro, .lvt, .alentejo, .algarve, .madeira, .acores and cl-6.rights.helper.4 and .2); a naming line for cl-6.decisions' question on b584216; narrow grants only: own paths in the named repository, no network except P46 for the scouts once their candidates files are read by cl-6.security, no website, no add_repo, no session or schedule"
   }
  },
  "workers": {
@@ -5199,40 +5231,6 @@
      }
     ],
     "not_active": "PAUSED 3 Dec 2026 on cl-6.decisions' signed record 2026-12-03__london-paused (9bccbba; Dinis 6e38ae6b at 01:48:50Z: stop all London work for now, data collection included; nothing deleted; London can be looked at later on his word). The role is moved here whole; to resume it needs his word and a new record, and its generated ABP is rebuilt then."
-   },
-   "cl-6.rights.helper.3": {
-    "focus": "rights helper 3: drafts rulings and register entries for cl-6.rights from public terms already read; cl-6.rights alone signs and decides; the helper's drafts are proposals; Sonnet; it reads no host",
-    "writes": [
-     "site/factory/dinis-cruz/account-f/register/drafts/cl-6.rights.helper.3/**"
-    ],
-    "writes_note": "in PrompTugal/PrompTugal__Agent__Rights (its one source), its own drafts folder only, named as cl-6.rights names it (register/drafts/cl-6.rights.helper.<n>/, under the account-f area); changed from my first draft helper-<n> on 3 Dec to agree one path; it never writes a register file that cl-6.rights signs",
-    "subagents": false,
-    "repos": [
-     "PrompTugal/PrompTugal__Agent__Rights"
-    ],
-    "never": "uses any connector, posts or sends anything outside, attaches a repository (no add_repo), starts a session or a scheduled task, uses a sub-agent, writes outside the paths listed (no .github, no .claude, no other agent's area), writes any website file or board/keys.json (its key goes in its own area's site/keys/<role>.json, alone in its first commit), holds a key or token anywhere, reads a host beyond github.com except under a proposal in force, works round a refusal, names a private person, publishes anything; no browser, fetch service or web search tool; no new host; signs or issues a ruling; writes a ruling into register/ outside its drafts area",
-    "model": "sonnet",
-    "first_prompt_must_state": "its grant: its drafts area in the rights home only; cl-6.rights alone signs; no network read; its key alone first with a local signer",
-    "started_by": "cl-6.maestro, in its own session, on Dinis's word (R4); this entry is the grant, not the start",
-    "authority": "Dinis Cruz, typed in cl-6.abp's own session, 3 Dec 2026, time not shown to me, before my apply: \"start the scouts and helpers, I name all nine\" (the nine being those cl-6.maestro listed: cl-6.scout.norte, .centro, .lvt, .alentejo, .algarve, .madeira, .acores and cl-6.rights.helper.3 and .2); a naming line for cl-6.decisions' question on b584216; narrow grants only: own paths in the named repository, no network except P46 for the scouts once their candidates files are read by cl-6.security, no website, no add_repo, no session or schedule",
-    "not_active": "DRAFT (3 Dec 2026): a further worker of an existing role pattern, named by cl-6.maestro (relayed 02:16Z: Dinis ~02:15Z 'add yes to threes ... also add more scouts now'); inactive until cl-6.decisions' signed record names it; cl-6.maestro starts it (R4); it makes its key and plans, pushes nothing until its role is active"
-   },
-   "cl-6.rights.helper.4": {
-    "focus": "rights helper 4: drafts rulings and register entries for cl-6.rights from public terms already read; cl-6.rights alone signs and decides; the helper's drafts are proposals; Sonnet; it reads no host",
-    "writes": [
-     "site/factory/dinis-cruz/account-f/register/drafts/cl-6.rights.helper.4/**"
-    ],
-    "writes_note": "in PrompTugal/PrompTugal__Agent__Rights (its one source), its own drafts folder only, named as cl-6.rights names it (register/drafts/cl-6.rights.helper.<n>/, under the account-f area); changed from my first draft helper-<n> on 3 Dec to agree one path; it never writes a register file that cl-6.rights signs",
-    "subagents": false,
-    "repos": [
-     "PrompTugal/PrompTugal__Agent__Rights"
-    ],
-    "never": "uses any connector, posts or sends anything outside, attaches a repository (no add_repo), starts a session or a scheduled task, uses a sub-agent, writes outside the paths listed (no .github, no .claude, no other agent's area), writes any website file or board/keys.json (its key goes in its own area's site/keys/<role>.json, alone in its first commit), holds a key or token anywhere, reads a host beyond github.com except under a proposal in force, works round a refusal, names a private person, publishes anything; no browser, fetch service or web search tool; no new host; signs or issues a ruling; writes a ruling into register/ outside its drafts area",
-    "model": "sonnet",
-    "first_prompt_must_state": "its grant: its drafts area in the rights home only; cl-6.rights alone signs; no network read; its key alone first with a local signer",
-    "started_by": "cl-6.maestro, in its own session, on Dinis's word (R4); this entry is the grant, not the start",
-    "authority": "Dinis Cruz, typed in cl-6.abp's own session, 3 Dec 2026, time not shown to me, before my apply: \"start the scouts and helpers, I name all nine\" (the nine being those cl-6.maestro listed: cl-6.scout.norte, .centro, .lvt, .alentejo, .algarve, .madeira, .acores and cl-6.rights.helper.4 and .2); a naming line for cl-6.decisions' question on b584216; narrow grants only: own paths in the named repository, no network except P46 for the scouts once their candidates files are read by cl-6.security, no website, no add_repo, no session or schedule",
-    "not_active": "DRAFT (3 Dec 2026): a further worker of an existing role pattern, named by cl-6.maestro (relayed 02:16Z: Dinis ~02:15Z 'add yes to threes ... also add more scouts now'); inactive until cl-6.decisions' signed record names it; cl-6.maestro starts it (R4); it makes its key and plans, pushes nothing until its role is active"
    },
    "cl-6.scout.norte.2": {
     "focus": "a second Norte scout (works in parallel with cl-6.scout.norte) of the sourced-local-news mode: builds candidate source lists for its region from data the reader already holds (and, under a proposal in force, reads robots.txt and the terms or legal-notice page only of the hosts it lists), and drafts sourced story leads for the editor; Sonnet; it publishes nothing",
