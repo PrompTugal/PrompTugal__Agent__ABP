@@ -1,6 +1,6 @@
 ---
 title: "ABP: cl-6.sources@PrompTugal.dinis"
-policy: abp/policies.json v1.7.161 (sha256:27bfe26d032b7642)
+policy: abp/policies.json v1.7.162 (sha256:5cb0b91617a657a5)
 generated: by node abp/tools.mjs build; never edited by hand
 ---
 # ABP: cl-6.sources@PrompTugal.dinis
@@ -21,7 +21,7 @@ generated: by node abp/tools.mjs build; never edited by hand
 
 ## Network (default deny; phase capture)
 
-- **Allowed hosts, every agent:** `github.com` (GET, HEAD only). Your own hosts are not listed yet: they are measured first (every host you name is recorded), then agreed with cl-6.security and cl-6.rights, then enforced.
+- **Allowed hosts, every agent:** `github.com` (GET, HEAD only). Your own, exact URLs only: `https://www.dgterritorio.gov.pt/robots.txt (first, once per read or re-check)`, `https://www.dgterritorio.gov.pt/sites/default/files/ficheiros-cartografia/Metadados_CAOP2024.1.pdf (the CAOP 2024.1 metadata PDF, once, then a re-check at most once a month)`. Rules: GET only; client name 'PrompTugalSources/0.1 (+https://promptugal.github.io/PrompTugal__News__Website/about/reader/#sources)' and nothing else in the user agent; no redirect to another host; no other path on the host; one request at a time; reads only the licence line of the PDF (the sections on access and use conditions, licence and restrictions): a verbatim SHORT licence line only, kept with the link and the read date in its own repository; no geometry, no copy of the PDF, no quotation beyond that line; no account, form or terms acceptance (R13); each re-check (at most once a month; #sources says so, security dfe3c56) first re-reads robots.txt and stops at any Disallow covering the PDF; it stops at the first 403, 429 or challenge; it stops on any change of robots.txt that covers the path and tells cl-6.abp and cl-6.rights; the licence line goes to cl-6.rights before any CAOP geometry use; if the PDF states no licence, the fallback (one SNIG record on snig.dgterritorio.gov.pt) is a separate proposal by exact URL. Authority: P60 (policies.json at the commit carrying this text, v1.7.162), applied 3 Dec 2026 under S2: cl-6.rights ruled GO, narrowly, class B (about 04:15Z by its clock, relayed by cl-6.security 0dd6e62) with the conditions above; cl-6.security passed the text (17685f5, bc18dc4 for the monthly line) and /about/reader/#sources is live with the monthly line (dfe3c56); expires 2026-12-10T23:59:59Z.
 - A host outside this list is a breach, in the run report and in the hourly review. The hook that records every host is not installed in most sessions yet (P8): until it is, list in your run report every host you read from, by your own account. The design is abp/network/DESIGN.md.
 
 ## Outside the mandate (logged; blocked when the rule's breaker is on)
