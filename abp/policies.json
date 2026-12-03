@@ -1,7 +1,7 @@
 {
  "licence": "Code Apache-2.0, text CC BY 4.0; adapted from the ABP starter kit (https://sovereignwebsite.ai/abp/kit/) and the PrompTugal policy v1.20.1",
  "about": "The Agent Behaviour Policies of Dinis Cruz's cl-6 PrompTugal agents (Claude account 6, account F), as data: deny by default, one grant per agent. Read by .claude/hooks/abp.mjs. Only cl-6.abp edits this file; a relaxation only at Dinis Cruz's word. It sits beside the PrompTugal policy (PrompTugal__News__Website board/abp/policies.json v1.20.1, observe mode), which names no cl-6 agent; the GitHub and AWS side is cl-6.infra's (PrompTugal__IaC policy/abp.json).",
- "version": "1.7.140",
+ "version": "1.7.141",
  "operator": "Dinis Cruz",
  "kept_by": "cl-6.abp",
  "identity": {
@@ -4034,6 +4034,21 @@
      "cl-6.decisions' signed record of Dinis's 03:00Z words, or his line in my session if security or rights ask for it"
     ],
     "status": "cl-6.security PASSED the text (b333bc2, 03:05Z, relayed) with that addition now in it (2,156 requests at most); its other two conditions: cl-6.rights' confirmation of the volume inside 6a3a19b, and cl-6.decisions' record (c118566 and 85ba2cb are signed); not applied"
+   },
+   {
+    "id": "P64",
+    "since": "2026-12-03",
+    "role": "cl-6.reader",
+    "proposal": "download: five exact open-licence files from dados.gov.pt (collection's first batch, part 1)",
+    "grant_text": "DRAFT. In addition to P49 and on the same rules (GET only, one request every 2 seconds, robots.txt of the day first, 'PrompTugalReader/0.1 (+https://promptugal.news)' and nothing else in the user agent, no redirect to another host, stop at the first 403, 429 or challenge or an explicit Disallow covering /s/resources/ or naming Claude or Anthropic), cl-6.reader may GET once each these five exact resource URLs on dados.gov.pt, all CC BY, each under 2 MB: https://dados.gov.pt/s/resources/eixos-de-via-2/20251009-111828/eixos-via-covilha.csv (CSV, CC BY, 1,561,706 bytes); https://dados.gov.pt/s/resources/universidades-e-de-institutos-politecnicos-websites-e-historico-no-arquivo-pt/20260805-123031-44072672/universidades-e-de-institutos-politecnicos-websites-e-historico-no-arquivo.pt-universidades-e-de-institutos-politecnicos-2020.csv (CSV, CC BY, 32,911 bytes); https://dados.gov.pt/s/resources/para-sempre-arte-contemporanea-no-arquivo-pt/20260422-103113/para-sempre-dataset-phase1a-artists-2021.csv (CSV, CC BY, 20,801 bytes); https://dados.gov.pt/s/resources/dados-relacionados-com-criptomoedas-maio-2022/20260813-173002-ee31492a/cripto-moedas-e-websites-preservados-no-arquivo.pt-demo-cripto-moedas-demo.csv (CSV, CC BY, 77,158 bytes); https://dados.gov.pt/s/resources/teatro-em-portugal-websites-e-historico-no-arquivo-pt/20260805-191754-fb63a0a7/teatro-em-portugal-listagem-de-websites-para-preservacao-no-arquivo.pt-ensino-superior-e-investigacao.csv (CSV, CC BY, 2,682 bytes). It keeps each file once, then only updates (a changed resource date or size), with the publisher, dataset id, licence line (CC BY: credit publisher and dataset, link, read date), in its data/** and as the input for cl-6.vault's public vault; no personal data (any file with names or addresses of individuals is held back and reported). The three other hosts of the batch are NOT in this grant (see evidence). Where the files land in a public vault is a separate vault-write grant. Expires 2026-12-10T23:59:59Z.",
+    "evidence": "cl-6.collection, relayed 03:06Z (data), selection.json at AgileCell__Data__PrompTugal-Collection 0a0a4fb (I read it myself): ten files, licences CC0 4 and CC BY 6 (Rights 850f7a7, not read by me). Hosts 6 to 10 NOT drafted: services.arcgis.com/robots.txt answers HTTP 403 to my read at 03:07Z (a refusal: a gap, not worked round); opendata.porto.digital/robots.txt and ckan.sig.cm-agueda.pt/robots.txt answer 301 to other hosts (Águeda's to https://dadosabertos.cm-agueda.pt/robots.txt; Porto's target not shown), so the resource hosts have moved and each new host needs its own exact URL, robots.txt read and rights' class. Signed records c118566 (files into public vaults, the download grant is mine) and 85ba2cb (read once then only updates; public vault with an index; the reader may write to a vault)",
+    "would_change": "cl-6.reader's network by five exact file URLs on a host it already holds (P49): within P49's size limit, so the host and rules are unchanged; needs cl-6.security's pass and cl-6.rights' licence-list confirmation (CC BY, CC0); the vault landing is separate",
+    "conditions": [
+     "cl-6.security passes the text",
+     "cl-6.rights confirms CC BY and CC0 as the open list for these files (850f7a7) and that the five publishers' datasets carry those lines",
+     "the vault write grant (cl-6.vault's paths) before anything lands in a vault"
+    ],
+    "status": "draft: not applied"
    }
   ]
  },
