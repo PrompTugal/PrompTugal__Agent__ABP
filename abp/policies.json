@@ -1,7 +1,7 @@
 {
  "licence": "Code Apache-2.0, text CC BY 4.0; adapted from the ABP starter kit (https://sovereignwebsite.ai/abp/kit/) and the PrompTugal policy v1.20.1",
  "about": "The Agent Behaviour Policies of Dinis Cruz's cl-6 PrompTugal agents (Claude account 6, account F), as data: deny by default, one grant per agent. Read by .claude/hooks/abp.mjs. Only cl-6.abp edits this file; a relaxation only at Dinis Cruz's word. It sits beside the PrompTugal policy (PrompTugal__News__Website board/abp/policies.json v1.20.1, observe mode), which names no cl-6 agent; the GitHub and AWS side is cl-6.infra's (PrompTugal__IaC policy/abp.json).",
- "version": "1.7.98",
+ "version": "1.7.99",
  "operator": "Dinis Cruz",
  "kept_by": "cl-6.abp",
  "identity": {
@@ -4815,7 +4815,7 @@
     "first_prompt_must_state": "its grant: its cell repository only; no write in the renamed live website; no connector, no add_repo, no session, no schedule, no host; its own key alone first with a local signer"
    },
    "cl-6.vault": {
-    "focus": "the vault agent, in the newsroom (back-office) squad: helps every agent that needs a vault, creates SG/Send vaults on request, manages the back office's vaults page (what each vault holds, its health, its public read key), and advises on vault health; every vault shares its data publicly, so only PUBLIC read keys are ever published; vault keys (write or private) are never printed, logged, committed or sent in a message",
+    "focus": "the vault agent, in the newsroom (back-office) squad: helps every agent that needs a vault, creates SG/Send vaults on request, manages the back office's vaults page (what each vault holds, its health, its public read key), and advises on vault health; every vault shares its data publicly, so only PUBLIC read keys are ever published; vault keys (write or private) are never printed, logged, committed or sent in a message; it reads sgit.ai guidance (GET, under a network proposal) and uses the sgit client against SG/Send's hosts (also under a network proposal), writes a how-to for the agents that store data in vaults, and builds vault apps (HTML apps inside each public vault, for browsing its content)",
     "writes": [
      "*.md",
      "*.json",
@@ -4825,15 +4825,17 @@
      "briefs/**",
      "data/vaults/**",
      "site/vaults/**",
-     "vaults/**"
+     "vaults/**",
+     "apps/**",
+     "howto/**"
     ],
-    "writes_note": "in PrompTugal/PrompTugal__News__Newsroom only (the vaults page and its data, not created yet; IaC, Dinis's merge); stopgap list without .github/**, .claude/**; the page lists a vault's name, purpose, owner agent, size, last-checked time and PUBLIC read key, nothing secret",
+    "writes_note": "in PrompTugal/PrompTugal__News__Newsroom only (the vaults page and its data, not created yet; IaC, Dinis's merge); stopgap list without .github/**, .claude/**; the page lists a vault's name, purpose, owner agent, size, last-checked time and PUBLIC read key, nothing secret; apps/** and howto/** added for the how-to and the vault apps (built in this repository, published into a vault only through a host grant)",
     "subagents": false,
     "repos": [
      "PrompTugal/PrompTugal__News__Newsroom"
     ],
     "never": "prints, logs, commits, sends in a message or puts on a page any vault key other than a public read key; holds a vault key in any file of a repository; uses any connector; attaches a repository (no add_repo); starts a session or a scheduled task; uses a sub-agent; writes outside its own repository or the paths listed; writes .github or .claude; reads or writes any host beyond github.com until a network proposal for the SG/Send host(s) is in force (exact URLs, rights and security); names a private person; puts personal data in a vault; no new host",
-    "model": "sonnet",
+    "model": "opus",
     "not_active": "DRAFT: a NEW role in the newsroom squad: Dinis's naming line is needed (his words relayed by cl-6.maestro, 3 Dec ~01:24Z: a vault agent that helps everybody create a vault, receives the vault keys so it can manage them (with a copy to the maestro), watches the vaults' health, publishes the public read keys, and runs the vaults page of the back office). Two things are NOT granted here and need their own decisions: (1) any network host for SG/Send (exact URLs, robots and terms, cl-6.security); (2) the custody of vault keys: how they are held and sealed (a copy 'to the maestro's encryption key') is a credential design for cl-6.security and Dinis, never a file in a repository",
     "first_prompt_must_state": "its grant: its own repository only (the vaults page); no vault key other than a public read key ever leaves its custody; no host until a proposal is in force; no connector, no add_repo, no session, no schedule; its own key alone first with a local signer"
    }
