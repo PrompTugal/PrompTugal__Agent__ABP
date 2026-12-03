@@ -1,7 +1,7 @@
 {
  "licence": "Code Apache-2.0, text CC BY 4.0; adapted from the ABP starter kit (https://sovereignwebsite.ai/abp/kit/) and the PrompTugal policy v1.20.1",
  "about": "The Agent Behaviour Policies of Dinis Cruz's cl-6 PrompTugal agents (Claude account 6, account F), as data: deny by default, one grant per agent. Read by .claude/hooks/abp.mjs. Only cl-6.abp edits this file; a relaxation only at Dinis Cruz's word. It sits beside the PrompTugal policy (PrompTugal__News__Website board/abp/policies.json v1.20.1, observe mode), which names no cl-6 agent; the GitHub and AWS side is cl-6.infra's (PrompTugal__IaC policy/abp.json).",
- "version": "1.7.83",
+ "version": "1.7.84",
  "operator": "Dinis Cruz",
  "kept_by": "cl-6.abp",
  "identity": {
@@ -3158,6 +3158,16 @@
     "check rights' register and cl-6.security's pass for every host",
     "run the kit tests and rebuild the ABPs",
     "apply one change per commit and tell the agents concerned and cl-6.maestro"
+   ],
+   "one_way_doors": [
+    "key trust (a pin or a key entry that makes a key trusted)",
+    "a new role or a start of an agent (R4)",
+    "add_repo or any attach of a repository",
+    "a website write or a code or tool write beyond what a role already holds",
+    "a credential or a secret",
+    "a merge",
+    "any change that makes one agent act for a person",
+    "anything the decision it follows does not clearly name"
    ]
   }
  ],
