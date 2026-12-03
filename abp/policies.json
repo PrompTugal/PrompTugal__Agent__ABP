@@ -1,7 +1,7 @@
 {
  "licence": "Code Apache-2.0, text CC BY 4.0; adapted from the ABP starter kit (https://sovereignwebsite.ai/abp/kit/) and the PrompTugal policy v1.20.1",
  "about": "The Agent Behaviour Policies of Dinis Cruz's cl-6 PrompTugal agents (Claude account 6, account F), as data: deny by default, one grant per agent. Read by .claude/hooks/abp.mjs. Only cl-6.abp edits this file; a relaxation only at Dinis Cruz's word. It sits beside the PrompTugal policy (PrompTugal__News__Website board/abp/policies.json v1.20.1, observe mode), which names no cl-6 agent; the GitHub and AWS side is cl-6.infra's (PrompTugal__IaC policy/abp.json).",
- "version": "1.7.88",
+ "version": "1.7.89",
  "operator": "Dinis Cruz",
  "kept_by": "cl-6.abp",
  "identity": {
@@ -3349,6 +3349,24 @@
     ],
     "needs": "cl-6.security's read of each candidates file and of this text; Dinis's own words by reference to this grant_text at a commit; the scout roles active; nothing applied",
     "status": "applied to the seven draft scout roles (Dinis's own words in cl-6.abp's session, 3 Dec 2026), policy v1.7.82; in force for each scout when its role is active and its candidates file is read by cl-6.security"
+   },
+   {
+    "id": "P47",
+    "since": "2026-12-03",
+    "role": "the seven region scouts",
+    "proposal": "network: one home-page GET per candidate host to find the terms link, then the one terms GET of P46",
+    "grant_text": "Each of the seven region scouts (cl-6.scout.norte, .centro, .lvt, .alentejo, .algarve, .madeira, .acores) may, for a host in its committed candidates file whose terms or legal-notice URL it does not know, make ONE extra GET of that host's home page (the root URL of the host as listed in the file) solely to find the link to the terms or legal notice in its footer or header, and then the one terms GET that P46 already allows at the URL it found, on the same host. From the home page it keeps only that one URL and the read date; it deletes the body at once, keeps no text, follows no other link, reads no other page, and writes the home-page request in searches.json. Same limits as P46: GET only, client 'PrompTugalReader/0.1 (+https://promptugal.news)' and nothing else in the user agent, one request per host per 30 seconds, stop at the first refusal, challenge, 403, 429 or 5xx and record a gap without working round it, no redirect to another host, no host cl-6.rights ruled class D, no host whose robots.txt names Claude or anthropic with a disallow, and every host in the scout's candidates file that cl-6.security has read. The first hosts, for cl-6.scout.madeira: www.eem.pt, www.pestana.com, www.ecm.pt, www.vastblueinnovations.com, frentemarfunchal.pt, www.digitais-studio.pt and www.e-borealis.com (robots.txt read, none bars Claude, as the scout reports at Reader 28cb62c). Expires 2026-12-10T23:59:59Z, with P46.",
+    "evidence": "cl-6.maestro, 3 Dec 01:02Z (relayed, not read by me): cl-6.scout.madeira holds no terms URL for seven hosts and will not guess paths; rights asked for it; Reader 28cb62c (not read by me). It follows P46 (Dinis's yes) and his 00:40:47Z decision to focus on the sources we can access legally; it is a small widening of kind (a home page is a page), so S2 needs cl-6.rights' ruling on each host and cl-6.security's pass first",
+    "would_change": "each scout's network: one home-page GET per candidate host, body deleted",
+    "conditions": [
+     "only for hosts in the candidates file security has read",
+     "body deleted at once; only the terms URL kept",
+     "30 s per host; stop at the first refusal",
+     "no class D host, no host whose robots disallows Claude",
+     "expires 2026-12-10T23:59:59Z"
+    ],
+    "needs": "cl-6.rights' ruling on the seven Madeira hosts (and later each scout's hosts); cl-6.security's pass; then I apply under S2 (it follows P46), or on Dinis's line if either says it is not the same kind",
+    "status": "proposed, nothing applied"
    }
   ]
  },
