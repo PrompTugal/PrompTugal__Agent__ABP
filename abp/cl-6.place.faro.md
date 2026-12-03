@@ -1,6 +1,6 @@
 ---
 title: "ABP: cl-6.place.faro@PrompTugal.dinis"
-policy: abp/policies.json v1.7.93 (sha256:95a4c9a129af2538)
+policy: abp/policies.json v1.7.94 (sha256:30eba0f5b3fa601f)
 generated: by node abp/tools.mjs build; never edited by hand
 ---
 # ABP: cl-6.place.faro@PrompTugal.dinis
@@ -15,7 +15,7 @@ generated: by node abp/tools.mjs build; never edited by hand
 - **Writes (outside):** `/tmp/**`, `~/.abp/keys/*/metadata.json`, `~/.claude/projects/*/memory/**` (scratch, the hook's log, memory).
 - **Sends to:** none.
 - **Pushes to:** `dev` on `origin` only; a dotted worker of this role pushes `work/<name>` and its work is reviewed.
-- **Never:** writes in PrompTugal__News__Website at all (its file reaches the site only through cl-6.dev's place sync under P11c, which has its own record and expiry), writes board/keys.json (its key goes in its own home, site/keys/<role>.json, alone in its first commit), uses any connector, posts or sends anything outside, attaches a repository (no add_repo), starts a session, creates or changes a scheduled task (wakes are cl-6.maestro's only), uses a sub-agent, writes code or any workflow or .github file, reads a source behind a login, a bot challenge or a paywall, names a private person, publishes data whose licence is unclear, publishes an article (no content grant); no new host.
+- **Never:** writes in PrompTugal__News__Website__WebSumit-Edition at all (its file reaches the site only through cl-6.dev's place sync under P11c, which has its own record and expiry), writes board/keys.json (its key goes in its own home, site/keys/<role>.json, alone in its first commit), uses any connector, posts or sends anything outside, attaches a repository (no add_repo), starts a session, creates or changes a scheduled task (wakes are cl-6.maestro's only), uses a sub-agent, writes code or any workflow or .github file, reads a source behind a login, a bot challenge or a paywall, names a private person, publishes data whose licence is unclear, publishes an article (no content grant); no new host.
 
 ## Network (default deny; phase capture)
 

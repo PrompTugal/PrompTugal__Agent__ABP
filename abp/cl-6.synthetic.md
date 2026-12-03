@@ -1,6 +1,6 @@
 ---
 title: "ABP: cl-6.synthetic@PrompTugal.dinis"
-policy: abp/policies.json v1.7.93 (sha256:95a4c9a129af2538)
+policy: abp/policies.json v1.7.94 (sha256:30eba0f5b3fa601f)
 generated: by node abp/tools.mjs build; never edited by hand
 ---
 # ABP: cl-6.synthetic@PrompTugal.dinis
@@ -10,13 +10,13 @@ generated: by node abp/tools.mjs build; never edited by hand
 ## Mandate (the grant)
 
 - **Focus:** synthetic readers (personas) who read the site as they would and report what works, what confuses and what loses them.
-- **Repositories:** `PrompTugal/PrompTugal__Agent__Synthetic`, `PrompTugal/PrompTugal__News__Website`.
+- **Repositories:** `PrompTugal/PrompTugal__Agent__Synthetic`, `PrompTugal/PrompTugal__News__Website__WebSumit-Edition`.
 - **Writes (repository):** `site/factory/dinis-cruz/account-f/**`, `site/keys/cl-6.synthetic.json`, `runs/cl-6.synthetic/**`, `desks/synthetic/**`, `content/newsroom/synthetic.md`, `board/runs/cl-6.synthetic/**`, `board/team/cl-6.synthetic/**`, `board/keys.json`.
 - **Writes (outside):** `/tmp/**`, `~/.abp/keys/*/metadata.json`, `~/.claude/projects/*/memory/**` (scratch, the hook's log, memory).
 - **Sends to:** none.
 - **Pushes to:** `dev` on `origin` only; a dotted worker of this role pushes `work/<name>` and its work is reviewed.
-- **One attach (P27 (policies.json at 5d37e726979d7e6a92c8534bde50caa81b1d2468): Dinis Cruz, typed in cl-6.abp's own session, 2 Dec 2026, time not shown to me, before 00:18:49Z: "yes to P27 as written in policies.json at commit 5d37e726979d7e6a92c8534bde50caa81b1d2468"; the grant_text at that commit is the one in force, unchanged):** once, in its running successor session, only to publish its own key entry as P27 says, exactly one call of claude-code-remote__add_repo, access push, for `PrompTugal/PrompTugal__News__Website` only; no other repository, no second call; it adds no write path (this grant decides writes). Expires 2026-12-08T23:59:59Z.
-- **Writes in another repository (P27; P27 (policies.json at 5d37e726979d7e6a92c8534bde50caa81b1d2468): Dinis Cruz, typed in cl-6.abp's own session, 2 Dec 2026, time not shown to me, before 00:18:49Z: "yes to P27 as written in policies.json at commit 5d37e726979d7e6a92c8534bde50caa81b1d2468"; the grant_text at that commit is the one in force, unchanged):** `PrompTugal/PrompTugal__News__Website`, dev only: allowed `board/keys.json: only its own new entry (copied unchanged from its signed key file site/keys/cl-6.synthetic.json in its own home), and its own previous entry marked superseded`; refused `every other file`, `every other entry of any other agent`, `any pull request`, `any other branch`; deletes: none. Conditions: one commit, one file; the exact patch goes to cl-6.security first; pushed only after its pass naming the sha256; signed by the key it adds, with its own Agent: and Claude-Session: trailers; no force push. Not granted: any other website write. Expires 2026-12-08T23:59:59Z.
+- **One attach (P27 (policies.json at 5d37e726979d7e6a92c8534bde50caa81b1d2468): Dinis Cruz, typed in cl-6.abp's own session, 2 Dec 2026, time not shown to me, before 00:18:49Z: "yes to P27 as written in policies.json at commit 5d37e726979d7e6a92c8534bde50caa81b1d2468"; the grant_text at that commit is the one in force, unchanged):** once, in its running successor session, only to publish its own key entry as P27 says, exactly one call of claude-code-remote__add_repo, access push, for `PrompTugal/PrompTugal__News__Website__WebSumit-Edition` only; no other repository, no second call; it adds no write path (this grant decides writes). Expires 2026-12-08T23:59:59Z.
+- **Writes in another repository (P27; P27 (policies.json at 5d37e726979d7e6a92c8534bde50caa81b1d2468): Dinis Cruz, typed in cl-6.abp's own session, 2 Dec 2026, time not shown to me, before 00:18:49Z: "yes to P27 as written in policies.json at commit 5d37e726979d7e6a92c8534bde50caa81b1d2468"; the grant_text at that commit is the one in force, unchanged):** `PrompTugal/PrompTugal__News__Website__WebSumit-Edition`, dev only: allowed `board/keys.json: only its own new entry (copied unchanged from its signed key file site/keys/cl-6.synthetic.json in its own home), and its own previous entry marked superseded`; refused `every other file`, `every other entry of any other agent`, `any pull request`, `any other branch`; deletes: none. Conditions: one commit, one file; the exact patch goes to cl-6.security first; pushed only after its pass naming the sha256; signed by the key it adds, with its own Agent: and Claude-Session: trailers; no force push. Not granted: any other website write. Expires 2026-12-08T23:59:59Z.
 - **Also granted:** connector tools `claude-code-remote__add_repo`.
 - **Never:** writes outside its grant, uses a sub-agent, starts a session or a scheduled task, uses a connector, prints or commits a key or a token, names a private person, or publishes data whose licence is unclear.
 

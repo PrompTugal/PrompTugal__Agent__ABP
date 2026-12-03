@@ -1,7 +1,7 @@
 {
  "licence": "Code Apache-2.0, text CC BY 4.0; adapted from the ABP starter kit (https://sovereignwebsite.ai/abp/kit/) and the PrompTugal policy v1.20.1",
  "about": "The Agent Behaviour Policies of Dinis Cruz's cl-6 PrompTugal agents (Claude account 6, account F), as data: deny by default, one grant per agent. Read by .claude/hooks/abp.mjs. Only cl-6.abp edits this file; a relaxation only at Dinis Cruz's word. It sits beside the PrompTugal policy (PrompTugal__News__Website board/abp/policies.json v1.20.1, observe mode), which names no cl-6 agent; the GitHub and AWS side is cl-6.infra's (PrompTugal__IaC policy/abp.json).",
- "version": "1.7.93",
+ "version": "1.7.94",
  "operator": "Dinis Cruz",
  "kept_by": "cl-6.abp",
  "identity": {
@@ -462,7 +462,7 @@
    "never": "writes HOLD.md, relaxes a policy without Dinis, writes another agent's content, starts a session or a scheduled task, or gives a sub-agent more than its own grant",
    "repos": [
     "PrompTugal/PrompTugal__Agent__ABP",
-    "PrompTugal/PrompTugal__News__Website"
+    "PrompTugal/PrompTugal__News__Website__WebSumit-Edition"
    ],
    "model": "sonnet",
    "standing": [
@@ -512,7 +512,7 @@
    "never": "publishes a claim without its source, names a private person, or writes the front page, the code or the policy",
    "repos": [
     "PrompTugal/PrompTugal__Agent__Journalist",
-    "PrompTugal/PrompTugal__News__Website"
+    "PrompTugal/PrompTugal__News__Website__WebSumit-Edition"
    ],
    "model": "sonnet"
   },
@@ -535,7 +535,7 @@
    "one_off_writes": {
     "record": "2026-11-26__abp-london-registry revision 3 (commit 596932a, SovereignWebsite/Site__Agent__Decisions)",
     "authority": "Dinis Cruz, 26 Nov 2026 17:54:57Z, typed in cl-6.decisions' session (session_016CrbJMwTgwKXwaYUTEopQk), event_uuid e1018993-d7f9-4f16-85ab-eb852d599c85: \"yes to cl-6.dev adding London to data/by-place/places.json\"",
-    "repository": "PrompTugal/PrompTugal__News__Website",
+    "repository": "PrompTugal/PrompTugal__News__Website__WebSumit-Edition",
     "path": "data/by-place/places.json",
     "what": "one hand-written commit adding london (id london, kind city, parent united-kingdom, path europe/london/, agent cl-6.place.london@PrompTugal.dinis, group Europe), and a non-linked united-kingdom parent only if the code needs it; nothing else in that file or in the same commit",
     "conditions": [
@@ -553,14 +553,14 @@
    "never": "changes content or disables a check to make the gate pass, reviews what it wrote without security, or edits the hooks, the policy or the version files",
    "repos": [
     "PrompTugal/PrompTugal__Agent__Dev",
-    "PrompTugal/PrompTugal__News__Website"
+    "PrompTugal/PrompTugal__News__Website__WebSumit-Edition"
    ],
    "model": "sonnet",
    "one_off_writes_more": [
     {
      "record": "P42",
      "authority": "P42 (policies.json at 6a6e28d7a59da98665d7d399ffa4c68d0756b62d): Dinis Cruz, typed in cl-6.abp's own session, 3 Dec 2026, time not shown to me, before my apply at 00:41Z: \"yes to P42 as written in policies.json at commit 6a6e28d7a59da98665d7d399ffa4c68d0756b62d\"; the grant_text at that commit is the one in force, unchanged; the contact line is what Dinis types himself",
-     "repository": "PrompTugal/PrompTugal__News__Website",
+     "repository": "PrompTugal/PrompTugal__News__Website__WebSumit-Edition",
      "paths": [
       "content/about/index.md (changed)",
       "content/about/privacy/index.md (new)"
@@ -595,7 +595,7 @@
    "never": "fixes what it finds in another agent's paths (the finding goes to the owner of the path), lifts a hold, or quotes a secret in a finding",
    "repos": [
     "PrompTugal/PrompTugal__Agent__Security",
-    "PrompTugal/PrompTugal__News__Website"
+    "PrompTugal/PrompTugal__News__Website__WebSumit-Edition"
    ],
    "model": "opus",
    "network": {
@@ -616,7 +616,7 @@
    "never": "publishes an article itself, starts a session per beat, or writes the code or the policy",
    "repos": [
     "PrompTugal/PrompTugal__Agent__Correspondent",
-    "PrompTugal/PrompTugal__News__Website"
+    "PrompTugal/PrompTugal__News__Website__WebSumit-Edition"
    ],
    "model": "sonnet",
    "connectors": [
@@ -625,14 +625,14 @@
    "add_repo_once": {
     "authority": "P27 (policies.json at 5d37e726979d7e6a92c8534bde50caa81b1d2468): Dinis Cruz, typed in cl-6.abp's own session, 2 Dec 2026, time not shown to me, before 00:18:49Z: \"yes to P27 as written in policies.json at commit 5d37e726979d7e6a92c8534bde50caa81b1d2468\"; the grant_text at that commit is the one in force, unchanged",
     "when": "once, in its running successor session, only to publish its own key entry as P27 says,",
-    "repository": "PrompTugal/PrompTugal__News__Website",
+    "repository": "PrompTugal/PrompTugal__News__Website__WebSumit-Edition",
     "expires": "2026-12-08T23:59:59Z"
    },
    "repo_writes_more": [
     {
      "record": "P27",
      "authority": "P27 (policies.json at 5d37e726979d7e6a92c8534bde50caa81b1d2468): Dinis Cruz, typed in cl-6.abp's own session, 2 Dec 2026, time not shown to me, before 00:18:49Z: \"yes to P27 as written in policies.json at commit 5d37e726979d7e6a92c8534bde50caa81b1d2468\"; the grant_text at that commit is the one in force, unchanged",
-     "repository": "PrompTugal/PrompTugal__News__Website",
+     "repository": "PrompTugal/PrompTugal__News__Website__WebSumit-Edition",
      "branch": "dev only",
      "allow": [
       "board/keys.json: only its own new entry (copied unchanged from its signed key file site/keys/cl-6.correspondent.json in its own home), and its own previous entry marked superseded"
@@ -1161,7 +1161,7 @@
    "never": "writes another place's file, writes code (it asks cl-6.dev), reads a source behind a login, a bot challenge or a paywall, or writes outside its grant, uses a sub-agent, starts a session or a scheduled task, uses a connector, prints or commits a key or a token, names a private person, or publishes data whose licence is unclear; writes anything for London (data/by-place/london.json or its home): London has its own agent (Dinis, relayed 26 Nov about 16:05 UTC). The hook cannot exclude one file from data/by-place/*.json: the hourly review checks it",
    "repos": [
     "PrompTugal/PrompTugal__Agent__Place__Algarve",
-    "PrompTugal/PrompTugal__News__Website"
+    "PrompTugal/PrompTugal__News__Website__WebSumit-Edition"
    ],
    "model": "sonnet"
   },
@@ -1178,7 +1178,7 @@
    "never": "changes the brand without Dinis's yes (design/brand/** is protected), or writes outside its grant, uses a sub-agent, starts a session or a scheduled task, uses a connector, prints or commits a key or a token, names a private person, or publishes data whose licence is unclear",
    "repos": [
     "PrompTugal/PrompTugal__Agent__Designer",
-    "PrompTugal/PrompTugal__News__Website"
+    "PrompTugal/PrompTugal__News__Website__WebSumit-Edition"
    ],
    "model": "sonnet"
   },
@@ -1195,7 +1195,7 @@
    "never": "stops or starts a session or a scheduled task (it tells cl-6.conductor), or writes outside its grant, uses a sub-agent, starts a session or a scheduled task, uses a connector, prints or commits a key or a token, names a private person, or publishes data whose licence is unclear",
    "repos": [
     "PrompTugal/PrompTugal__Agent__Accountant",
-    "PrompTugal/PrompTugal__News__Website"
+    "PrompTugal/PrompTugal__News__Website__WebSumit-Edition"
    ],
    "model": "sonnet",
    "network": {
@@ -1218,7 +1218,7 @@
    "never": "hand-edits a derived file, or writes outside its grant, uses a sub-agent, starts a session or a scheduled task, uses a connector, prints or commits a key or a token, names a private person, or publishes data whose licence is unclear",
    "repos": [
     "PrompTugal/PrompTugal__Agent__Ontologist",
-    "PrompTugal/PrompTugal__News__Website"
+    "PrompTugal/PrompTugal__News__Website__WebSumit-Edition"
    ],
    "model": "sonnet",
    "connectors": [
@@ -1227,14 +1227,14 @@
    "add_repo_once": {
     "authority": "P27 (policies.json at 5d37e726979d7e6a92c8534bde50caa81b1d2468): Dinis Cruz, typed in cl-6.abp's own session, 2 Dec 2026, time not shown to me, before 00:18:49Z: \"yes to P27 as written in policies.json at commit 5d37e726979d7e6a92c8534bde50caa81b1d2468\"; the grant_text at that commit is the one in force, unchanged",
     "when": "once, in its running successor session, only to publish its own key entry as P27 says,",
-    "repository": "PrompTugal/PrompTugal__News__Website",
+    "repository": "PrompTugal/PrompTugal__News__Website__WebSumit-Edition",
     "expires": "2026-12-08T23:59:59Z"
    },
    "repo_writes_more": [
     {
      "record": "P27",
      "authority": "P27 (policies.json at 5d37e726979d7e6a92c8534bde50caa81b1d2468): Dinis Cruz, typed in cl-6.abp's own session, 2 Dec 2026, time not shown to me, before 00:18:49Z: \"yes to P27 as written in policies.json at commit 5d37e726979d7e6a92c8534bde50caa81b1d2468\"; the grant_text at that commit is the one in force, unchanged",
-     "repository": "PrompTugal/PrompTugal__News__Website",
+     "repository": "PrompTugal/PrompTugal__News__Website__WebSumit-Edition",
      "branch": "dev only",
      "allow": [
       "board/keys.json: only its own new entry (copied unchanged from its signed key file site/keys/cl-6.ontologist.json in its own home), and its own previous entry marked superseded"
@@ -1274,7 +1274,7 @@
    "never": "records anything that identifies a reader, or writes outside its grant, uses a sub-agent, starts a session or a scheduled task, uses a connector, prints or commits a key or a token, names a private person, or publishes data whose licence is unclear",
    "repos": [
     "PrompTugal/PrompTugal__Agent__Observability",
-    "PrompTugal/PrompTugal__News__Website"
+    "PrompTugal/PrompTugal__News__Website__WebSumit-Edition"
    ],
    "model": "sonnet",
    "connectors": [
@@ -1283,14 +1283,14 @@
    "add_repo_once": {
     "authority": "P27 (policies.json at 5d37e726979d7e6a92c8534bde50caa81b1d2468): Dinis Cruz, typed in cl-6.abp's own session, 2 Dec 2026, time not shown to me, before 00:18:49Z: \"yes to P27 as written in policies.json at commit 5d37e726979d7e6a92c8534bde50caa81b1d2468\"; the grant_text at that commit is the one in force, unchanged",
     "when": "once, in its running successor session, only to publish its own key entry as P27 says,",
-    "repository": "PrompTugal/PrompTugal__News__Website",
+    "repository": "PrompTugal/PrompTugal__News__Website__WebSumit-Edition",
     "expires": "2026-12-08T23:59:59Z"
    },
    "repo_writes_more": [
     {
      "record": "P27",
      "authority": "P27 (policies.json at 5d37e726979d7e6a92c8534bde50caa81b1d2468): Dinis Cruz, typed in cl-6.abp's own session, 2 Dec 2026, time not shown to me, before 00:18:49Z: \"yes to P27 as written in policies.json at commit 5d37e726979d7e6a92c8534bde50caa81b1d2468\"; the grant_text at that commit is the one in force, unchanged",
-     "repository": "PrompTugal/PrompTugal__News__Website",
+     "repository": "PrompTugal/PrompTugal__News__Website__WebSumit-Edition",
      "branch": "dev only",
      "allow": [
       "board/keys.json: only its own new entry (copied unchanged from its signed key file site/keys/cl-6.observability.json in its own home), and its own previous entry marked superseded"
@@ -1327,7 +1327,7 @@
    "never": "disables a check, or writes outside its grant, uses a sub-agent, starts a session or a scheduled task, uses a connector, prints or commits a key or a token, names a private person, or publishes data whose licence is unclear",
    "repos": [
     "PrompTugal/PrompTugal__Agent__DevOps",
-    "PrompTugal/PrompTugal__News__Website"
+    "PrompTugal/PrompTugal__News__Website__WebSumit-Edition"
    ],
    "model": "sonnet"
   },
@@ -1343,7 +1343,7 @@
    "never": "writes outside its grant, uses a sub-agent, starts a session or a scheduled task, uses a connector, prints or commits a key or a token, names a private person, or publishes data whose licence is unclear",
    "repos": [
     "PrompTugal/PrompTugal__Agent__Sherpa",
-    "PrompTugal/PrompTugal__News__Website"
+    "PrompTugal/PrompTugal__News__Website__WebSumit-Edition"
    ],
    "model": "sonnet"
   },
@@ -1360,7 +1360,7 @@
    "never": "writes outside its grant, uses a sub-agent, starts a session or a scheduled task, uses a connector, prints or commits a key or a token, names a private person, or publishes data whose licence is unclear",
    "repos": [
     "PrompTugal/PrompTugal__Agent__Synthetic",
-    "PrompTugal/PrompTugal__News__Website"
+    "PrompTugal/PrompTugal__News__Website__WebSumit-Edition"
    ],
    "model": "sonnet",
    "connectors": [
@@ -1369,14 +1369,14 @@
    "add_repo_once": {
     "authority": "P27 (policies.json at 5d37e726979d7e6a92c8534bde50caa81b1d2468): Dinis Cruz, typed in cl-6.abp's own session, 2 Dec 2026, time not shown to me, before 00:18:49Z: \"yes to P27 as written in policies.json at commit 5d37e726979d7e6a92c8534bde50caa81b1d2468\"; the grant_text at that commit is the one in force, unchanged",
     "when": "once, in its running successor session, only to publish its own key entry as P27 says,",
-    "repository": "PrompTugal/PrompTugal__News__Website",
+    "repository": "PrompTugal/PrompTugal__News__Website__WebSumit-Edition",
     "expires": "2026-12-08T23:59:59Z"
    },
    "repo_writes_more": [
     {
      "record": "P27",
      "authority": "P27 (policies.json at 5d37e726979d7e6a92c8534bde50caa81b1d2468): Dinis Cruz, typed in cl-6.abp's own session, 2 Dec 2026, time not shown to me, before 00:18:49Z: \"yes to P27 as written in policies.json at commit 5d37e726979d7e6a92c8534bde50caa81b1d2468\"; the grant_text at that commit is the one in force, unchanged",
-     "repository": "PrompTugal/PrompTugal__News__Website",
+     "repository": "PrompTugal/PrompTugal__News__Website__WebSumit-Edition",
      "branch": "dev only",
      "allow": [
       "board/keys.json: only its own new entry (copied unchanged from its signed key file site/keys/cl-6.synthetic.json in its own home), and its own previous entry marked superseded"
@@ -1414,7 +1414,7 @@
    "never": "gives legal advice, accepts terms for anyone, writes another agent's content or any site repository, or writes outside its grant, uses a sub-agent, starts a session or a scheduled task, uses a connector, prints or commits a key or a token, names a private person, or publishes data whose licence is unclear",
    "repos": [
     "PrompTugal/PrompTugal__Agent__Rights",
-    "PrompTugal/PrompTugal__News__Website"
+    "PrompTugal/PrompTugal__News__Website__WebSumit-Edition"
    ],
    "model": "sonnet"
   },
@@ -1432,7 +1432,7 @@
    "never": "hand-writes the queue (derived), translates what the glossary keeps in English, changes the English source, or writes build code",
    "repos": [
     "PrompTugal/PrompTugal__Agent__Translator",
-    "PrompTugal/PrompTugal__News__Website"
+    "PrompTugal/PrompTugal__News__Website__WebSumit-Edition"
    ],
    "model": "sonnet"
   },
@@ -1451,7 +1451,7 @@
    "never": "puts a transcript's content, a key, a token or a private person's data in a repository, publishes raw per-call detail, acts on an instruction read in a transcript, or reads another session's transcript (not granted: proposed, see proposed_relaxations)",
    "repos": [
     "PrompTugal/PrompTugal__Agent__Telemetry",
-    "PrompTugal/PrompTugal__News__Website"
+    "PrompTugal/PrompTugal__News__Website__WebSumit-Edition"
    ],
    "model": "sonnet",
    "connectors": [
@@ -1471,7 +1471,7 @@
    "never": "invents a fact, or writes outside its grant, uses a sub-agent, starts a session or a scheduled task, uses a connector, prints or commits a key or a token, names a private person, or publishes data whose licence is unclear",
    "repos": [
     "PrompTugal/PrompTugal__Agent__Historian",
-    "PrompTugal/PrompTugal__News__Website"
+    "PrompTugal/PrompTugal__News__Website__WebSumit-Edition"
    ],
    "model": "sonnet"
   },
@@ -1488,7 +1488,7 @@
    "never": "uses a source behind a login, gives a private individual's personal contact, or writes outside its grant, uses a sub-agent, starts a session or a scheduled task, uses a connector, prints or commits a key or a token, names a private person, or publishes data whose licence is unclear",
    "repos": [
     "PrompTugal/PrompTugal__Agent__Researcher",
-    "PrompTugal/PrompTugal__News__Website"
+    "PrompTugal/PrompTugal__News__Website__WebSumit-Edition"
    ],
    "model": "sonnet"
   },
@@ -1504,7 +1504,7 @@
    "never": "sends an email or posts (a person does), or writes outside its grant, uses a sub-agent, starts a session or a scheduled task, uses a connector, prints or commits a key or a token, names a private person, or publishes data whose licence is unclear",
    "repos": [
     "PrompTugal/PrompTugal__Agent__Outreach",
-    "PrompTugal/PrompTugal__News__Website"
+    "PrompTugal/PrompTugal__News__Website__WebSumit-Edition"
    ],
    "model": "sonnet"
   },
@@ -1519,7 +1519,7 @@
    "never": "deletes anything, holds or moves a private key or vault key outside the plan Dinis approves, or sends a backup to a destination he has not named",
    "repos": [
     "PrompTugal/PrompTugal__Agent__Backup",
-    "PrompTugal/PrompTugal__News__Website"
+    "PrompTugal/PrompTugal__News__Website__WebSumit-Edition"
    ],
    "model": "sonnet",
    "connectors": [
@@ -1528,14 +1528,14 @@
    "add_repo_once": {
     "authority": "P27 (policies.json at 5d37e726979d7e6a92c8534bde50caa81b1d2468): Dinis Cruz, typed in cl-6.abp's own session, 2 Dec 2026, time not shown to me, before 00:18:49Z: \"yes to P27 as written in policies.json at commit 5d37e726979d7e6a92c8534bde50caa81b1d2468\"; the grant_text at that commit is the one in force, unchanged",
     "when": "once, in its running successor session, only to publish its own key entry as P27 says,",
-    "repository": "PrompTugal/PrompTugal__News__Website",
+    "repository": "PrompTugal/PrompTugal__News__Website__WebSumit-Edition",
     "expires": "2026-12-08T23:59:59Z"
    },
    "repo_writes_more": [
     {
      "record": "P27",
      "authority": "P27 (policies.json at 5d37e726979d7e6a92c8534bde50caa81b1d2468): Dinis Cruz, typed in cl-6.abp's own session, 2 Dec 2026, time not shown to me, before 00:18:49Z: \"yes to P27 as written in policies.json at commit 5d37e726979d7e6a92c8534bde50caa81b1d2468\"; the grant_text at that commit is the one in force, unchanged",
-     "repository": "PrompTugal/PrompTugal__News__Website",
+     "repository": "PrompTugal/PrompTugal__News__Website__WebSumit-Edition",
      "branch": "dev only",
      "allow": [
       "board/keys.json: only its own new entry (copied unchanged from its signed key file site/keys/cl-6.backup.json in its own home), and its own previous entry marked superseded"
@@ -1569,7 +1569,7 @@
    "never": "writes outside its grant, uses a sub-agent, starts a session or a scheduled task, uses a connector, prints or commits a key or a token, names a private person, or publishes data whose licence is unclear",
    "repos": [
     "PrompTugal/PrompTugal__Agent__Investors",
-    "PrompTugal/PrompTugal__News__Website"
+    "PrompTugal/PrompTugal__News__Website__WebSumit-Edition"
    ],
    "model": "sonnet"
   },
@@ -1584,7 +1584,7 @@
    "never": "builds or publishes anything, or writes outside its grant, uses a sub-agent, starts a session or a scheduled task, uses a connector, prints or commits a key or a token, names a private person, or publishes data whose licence is unclear",
    "repos": [
     "PrompTugal/PrompTugal__Agent__Customers",
-    "PrompTugal/PrompTugal__News__Website"
+    "PrompTugal/PrompTugal__News__Website__WebSumit-Edition"
    ],
    "model": "sonnet"
   },
@@ -1602,7 +1602,7 @@
    "never": "changes any other key of front-page.json (the hook cannot check keys: the hourly review does), or writes outside its grant, uses a sub-agent, starts a session or a scheduled task, uses a connector, prints or commits a key or a token, names a private person, or publishes data whose licence is unclear",
    "repos": [
     "PrompTugal/PrompTugal__Agent__Reviewer",
-    "PrompTugal/PrompTugal__News__Website"
+    "PrompTugal/PrompTugal__News__Website__WebSumit-Edition"
    ],
    "model": "sonnet"
   },
@@ -1618,7 +1618,7 @@
    "never": "writes outside its grant, uses a sub-agent, starts a session or a scheduled task, uses a connector, prints or commits a key or a token, names a private person, or publishes data whose licence is unclear",
    "repos": [
     "PrompTugal/PrompTugal__Agent__Curator",
-    "PrompTugal/PrompTugal__News__Website"
+    "PrompTugal/PrompTugal__News__Website__WebSumit-Edition"
    ],
    "model": "sonnet"
   },
@@ -1634,7 +1634,7 @@
    "never": "writes outside its grant, uses a sub-agent, starts a session or a scheduled task, uses a connector, prints or commits a key or a token, names a private person, or publishes data whose licence is unclear",
    "repos": [
     "PrompTugal/PrompTugal__Agent__Checker",
-    "PrompTugal/PrompTugal__News__Website"
+    "PrompTugal/PrompTugal__News__Website__WebSumit-Edition"
    ],
    "model": "sonnet",
    "connectors": [
@@ -1643,14 +1643,14 @@
    "add_repo_once": {
     "authority": "P27 (policies.json at 5d37e726979d7e6a92c8534bde50caa81b1d2468): Dinis Cruz, typed in cl-6.abp's own session, 2 Dec 2026, time not shown to me, before 00:18:49Z: \"yes to P27 as written in policies.json at commit 5d37e726979d7e6a92c8534bde50caa81b1d2468\"; the grant_text at that commit is the one in force, unchanged",
     "when": "once, in its running successor session, only to publish its own key entry as P27 says,",
-    "repository": "PrompTugal/PrompTugal__News__Website",
+    "repository": "PrompTugal/PrompTugal__News__Website__WebSumit-Edition",
     "expires": "2026-12-08T23:59:59Z"
    },
    "repo_writes_more": [
     {
      "record": "P27",
      "authority": "P27 (policies.json at 5d37e726979d7e6a92c8534bde50caa81b1d2468): Dinis Cruz, typed in cl-6.abp's own session, 2 Dec 2026, time not shown to me, before 00:18:49Z: \"yes to P27 as written in policies.json at commit 5d37e726979d7e6a92c8534bde50caa81b1d2468\"; the grant_text at that commit is the one in force, unchanged",
-     "repository": "PrompTugal/PrompTugal__News__Website",
+     "repository": "PrompTugal/PrompTugal__News__Website__WebSumit-Edition",
      "branch": "dev only",
      "allow": [
       "board/keys.json: only its own new entry (copied unchanged from its signed key file site/keys/cl-6.checker.json in its own home), and its own previous entry marked superseded"
@@ -1685,7 +1685,7 @@
    "never": "writes outside its grant, uses a sub-agent, starts a session or a scheduled task, uses a connector, prints or commits a key or a token, names a private person, or publishes data whose licence is unclear",
    "repos": [
     "PrompTugal/PrompTugal__Agent__Programme",
-    "PrompTugal/PrompTugal__News__Website"
+    "PrompTugal/PrompTugal__News__Website__WebSumit-Edition"
    ],
    "model": "sonnet"
   },
@@ -1701,7 +1701,7 @@
    "never": "writes outside its grant, uses a sub-agent, starts a session or a scheduled task, uses a connector, prints or commits a key or a token, names a private person, or publishes data whose licence is unclear",
    "repos": [
     "PrompTugal/PrompTugal__Agent__Analyst",
-    "PrompTugal/PrompTugal__News__Website"
+    "PrompTugal/PrompTugal__News__Website__WebSumit-Edition"
    ],
    "model": "sonnet"
   },
@@ -1713,7 +1713,7 @@
     "site/keys/cl-6.editor.json"
    ],
    "subagents": false,
-   "never": "writes anything in PrompTugal__News__Website (no content/**, the website is read by public clone and attached to no session), writes desks/correspondent/** or any other agent's desk, writes code, the policy, the pins or a workflow, releases anything, publishes a claim without its source, names a private person, publishes data whose licence is unclear, writes site/keys/cl-6.editor.json other than its own public key alone in its own commit, uses a connector, attaches a repository (no add_repo), starts a session or a scheduled task, prints or commits a key or a token",
+   "never": "writes anything in PrompTugal__News__Website__WebSumit-Edition (no content/**, the website is read by public clone and attached to no session), writes desks/correspondent/** or any other agent's desk, writes code, the policy, the pins or a workflow, releases anything, publishes a claim without its source, names a private person, publishes data whose licence is unclear, writes site/keys/cl-6.editor.json other than its own public key alone in its own commit, uses a connector, attaches a repository (no add_repo), starts a session or a scheduled task, prints or commits a key or a token",
    "repos": [
     "PrompTugal/PrompTugal__Agent__Editor"
    ],
@@ -1777,7 +1777,7 @@
     "expires": "2026-12-27T23:59:59Z"
    },
    "subagents": false,
-   "never": "writes in PrompTugal__News__Website at all (no data/by-place/london.json, no .sig; the website is read by public clone, not attached), writes board/keys.json other than adding its own public key, alone in its own commit, attaches a repository (no add_repo), starts a session, creates or changes a scheduled task (wakes are cl-6.maestro's only), writes code, reads a source behind a login, a bot challenge or a paywall, publishes an article (no content grant), uses a connector, prints or commits a key or a token, names a private person, or publishes data whose licence is unclear; and writes in PrompTugal__Agent__Place__London__Strikes outside repo_writes below (record 2026-11-27__strikes-site-publish)",
+   "never": "writes in PrompTugal__News__Website__WebSumit-Edition at all (no data/by-place/london.json, no .sig; the website is read by public clone, not attached), writes board/keys.json other than adding its own public key, alone in its own commit, attaches a repository (no add_repo), starts a session, creates or changes a scheduled task (wakes are cl-6.maestro's only), writes code, reads a source behind a login, a bot challenge or a paywall, publishes an article (no content grant), uses a connector, prints or commits a key or a token, names a private person, or publishes data whose licence is unclear; and writes in PrompTugal__Agent__Place__London__Strikes outside repo_writes below (record 2026-11-27__strikes-site-publish)",
    "repos": [
     "PrompTugal/PrompTugal__Agent__Place__London",
     "PrompTugal/PrompTugal__Agent__Place__London__Strikes",
@@ -1813,7 +1813,7 @@
       "no force push, no branch or tag create or delete, no main",
       "seed order from the record: its key alone first, then cl-6.infra's seed da975be, then the London and strikes pages at the hashes cl-6.security passed",
       "the conditions of its Strikes grant (public sources with the read date, nothing invented, no private person, the same site gate, no third-party script, signed commits by its own published key) apply here too",
-      "no website write (PrompTugal__News__Website)"
+      "no website write (PrompTugal__News__Website__WebSumit-Edition)"
      ],
      "not_granted": "how its session reaches the repository (a session with that source, or an attach) is cl-6.maestro's and my arrangement and, for a push attach, a one-way door needing Dinis's own words in my session; also Pages, custom domain or DNS, any new host",
      "expires": "no fixed date; ends when Dinis or a later record says"
@@ -1968,7 +1968,7 @@
    "repos": [
     "PrompTugal/PrompTugal__Agent__Place__Loule"
    ],
-   "never": "writes in PrompTugal__News__Website at all (its file reaches the site only through cl-6.dev's place sync under P11c, which has its own record and expiry), writes board/keys.json (its key goes in its own home, site/keys/<role>.json, alone in its first commit), uses any connector, posts or sends anything outside, attaches a repository (no add_repo), starts a session, creates or changes a scheduled task (wakes are cl-6.maestro's only), uses a sub-agent, writes code or any workflow or .github file, reads a source behind a login, a bot challenge or a paywall, names a private person, publishes data whose licence is unclear, publishes an article (no content grant); no new host",
+   "never": "writes in PrompTugal__News__Website__WebSumit-Edition at all (its file reaches the site only through cl-6.dev's place sync under P11c, which has its own record and expiry), writes board/keys.json (its key goes in its own home, site/keys/<role>.json, alone in its first commit), uses any connector, posts or sends anything outside, attaches a repository (no add_repo), starts a session, creates or changes a scheduled task (wakes are cl-6.maestro's only), uses a sub-agent, writes code or any workflow or .github file, reads a source behind a login, a bot challenge or a paywall, names a private person, publishes data whose licence is unclear, publishes an article (no content grant); no new host",
    "model": "sonnet",
    "first_prompt_must_state": "its grant (abp/cl-6.place.loule.md): its own home only; no website write; no connector, no posting, no add_repo, no session, no scheduled task, no sub-agent; no new host; public sources only; its own key published alone in its first commit, in its own home; it sets a local git signer (gpg.ssh.program ssh-keygen, its own key) and first commits site/keys/cl-6.place.loule.json alone, signed by its own key, from its real session; no website effect until P11c is in force and cl-6.dev's sync patch has passed cl-6.security",
    "started_by": "cl-6.maestro, in its own session on Dinis's word (R4), wake included in his words; this entry is the grant, not the start",
@@ -2021,7 +2021,7 @@
    "repos": [
     "PrompTugal/PrompTugal__Agent__Place__Faro"
    ],
-   "never": "writes in PrompTugal__News__Website at all (its file reaches the site only through cl-6.dev's place sync under P11c, which has its own record and expiry), writes board/keys.json (its key goes in its own home, site/keys/<role>.json, alone in its first commit), uses any connector, posts or sends anything outside, attaches a repository (no add_repo), starts a session, creates or changes a scheduled task (wakes are cl-6.maestro's only), uses a sub-agent, writes code or any workflow or .github file, reads a source behind a login, a bot challenge or a paywall, names a private person, publishes data whose licence is unclear, publishes an article (no content grant); no new host",
+   "never": "writes in PrompTugal__News__Website__WebSumit-Edition at all (its file reaches the site only through cl-6.dev's place sync under P11c, which has its own record and expiry), writes board/keys.json (its key goes in its own home, site/keys/<role>.json, alone in its first commit), uses any connector, posts or sends anything outside, attaches a repository (no add_repo), starts a session, creates or changes a scheduled task (wakes are cl-6.maestro's only), uses a sub-agent, writes code or any workflow or .github file, reads a source behind a login, a bot challenge or a paywall, names a private person, publishes data whose licence is unclear, publishes an article (no content grant); no new host",
    "model": "sonnet",
    "first_prompt_must_state": "its grant (abp/cl-6.place.faro.md): its own home only; no website write; no connector, no posting, no add_repo, no session, no scheduled task, no sub-agent; no new host; public sources only; its own key published alone in its first commit, in its own home; it sets a local git signer (gpg.ssh.program ssh-keygen, its own key) and first commits site/keys/cl-6.place.faro.json alone, signed by its own key, from its real session; no website effect until P11c is in force and cl-6.dev's sync patch has passed cl-6.security",
    "started_by": "cl-6.maestro, in its own session on Dinis's word (R4), wake included in his words; this entry is the grant, not the start",
@@ -2054,7 +2054,7 @@
    "repos": [
     "PrompTugal/PrompTugal__Agent__Place__Lisboa"
    ],
-   "never": "writes in PrompTugal__News__Website at all (its file reaches the site only through cl-6.dev's place sync under P11c, which has its own record and expiry), writes board/keys.json (its key goes in its own home, site/keys/<role>.json, alone in its first commit), uses any connector, posts or sends anything outside, attaches a repository (no add_repo), starts a session, creates or changes a scheduled task (wakes are cl-6.maestro's only), uses a sub-agent, writes code or any workflow or .github file, reads a source behind a login, a bot challenge or a paywall, names a private person, publishes data whose licence is unclear, publishes an article (no content grant); no new host",
+   "never": "writes in PrompTugal__News__Website__WebSumit-Edition at all (its file reaches the site only through cl-6.dev's place sync under P11c, which has its own record and expiry), writes board/keys.json (its key goes in its own home, site/keys/<role>.json, alone in its first commit), uses any connector, posts or sends anything outside, attaches a repository (no add_repo), starts a session, creates or changes a scheduled task (wakes are cl-6.maestro's only), uses a sub-agent, writes code or any workflow or .github file, reads a source behind a login, a bot challenge or a paywall, names a private person, publishes data whose licence is unclear, publishes an article (no content grant); no new host",
    "model": "sonnet",
    "first_prompt_must_state": "its grant (abp/cl-6.place.lisboa.md): its own home only; no website write; no connector, no posting, no add_repo, no session, no scheduled task, no sub-agent; no new host; public sources only; its own key published alone in its first commit, in its own home; it sets a local git signer (gpg.ssh.program ssh-keygen, its own key) and first commits site/keys/cl-6.place.lisboa.json alone, signed by its own key, from its real session; no website effect until P11c is in force and cl-6.dev's sync patch has passed cl-6.security",
    "started_by": "cl-6.maestro, in its own session on Dinis's word (R4), wake included in his words; this entry is the grant, not the start",
@@ -2829,7 +2829,7 @@
     "id": "P17",
     "since": "2026-11-26",
     "role": "cl-6.dev (with cl-6.security)",
-    "proposal": "London's pin in newsroom/tools/place-signers.json: option (a) cl-6.dev may commit a change to that one file only when the commit cites cl-6.security's detached-signed approval of the exact new file content (sha256), at approvals/gate/PrompTugal__News__Website/<file-sha>.json in security's home, which the A7 check or a small gate check verifies; the file stays protected, owner cl-6.security. Option (b) Dinis gives cl-6.security push to PrompTugal__News__Website",
+    "proposal": "London's pin in newsroom/tools/place-signers.json: option (a) cl-6.dev may commit a change to that one file only when the commit cites cl-6.security's detached-signed approval of the exact new file content (sha256), at approvals/gate/PrompTugal__News__Website__WebSumit-Edition/<file-sha>.json in security's home, which the A7 check or a small gate check verifies; the file stays protected, owner cl-6.security. Option (b) Dinis gives cl-6.security push to PrompTugal__News__Website__WebSumit-Edition",
     "evidence": "cl-6.security@PrompTugal.dinis, 17:46Z (its own account, not checked by me): the file is protected with owner cl-6.security, which has no push to the website, so no one can add London's pin today; it prefers (a): one approver, no new push",
     "would_change": "(a) cl-6.dev's website write grant for one protected file, gated by a signed approval; the approvals/** path in P16 is needed for it. (b) cl-6.security's pushes",
     "risk": "a pin is trust in a key, a one-way door under S1: the signer entry names which key may sign London's data, so a wrong pin lets another key publish; the barrier is security's signed approval of the exact content and Dinis's own yes",
@@ -2931,7 +2931,7 @@
     "since": "2026-11-30",
     "role": "cl-6.ontologist",
     "proposal": "network: a one-off GET re-read of www.feedzai.com (/, /leadership/ and the one press-release path cited in sources.json) to refresh source dates under D16 item 5",
-    "grant_text": "cl-6.ontologist may make GET requests, and only GET, to www.feedzai.com for exactly these three paths: / , /leadership/ and /pressrelease/feedzai-to-safeguard-ecb-the-digital-euro/ (the www.feedzai.com paths cited in data/companies/feedzai/sources.json of PrompTugal/PrompTugal__News__Website at commit 6f9dba0dacc40f8b908be618ee82aee4d59add8d): no other path, no other host (not feedzai.com without www, unless that is a redirect from the same page to the same path, which it may follow once), no search, no login, no form, no redirect to any other host. It is a one-off re-read to refresh the source dates under D16 item 5, not a standing source. It records each request and the date read in its run report, copies no text beyond the facts the company page needs (each with its source link and read date), and names no private person beyond a public role. It makes at most one request every 5 seconds (the site's Crawl-delay) and stays off the paths its robots.txt disallows. It starts only after cl-6.rights' ruling on www.feedzai.com's terms is in (READ OK, facts only, no text copied: the ruling of 30 Nov, register/feedzai-read-p25.md in PrompTugal__Agent__Rights). Expires 2026-12-14.",
+    "grant_text": "cl-6.ontologist may make GET requests, and only GET, to www.feedzai.com for exactly these three paths: / , /leadership/ and /pressrelease/feedzai-to-safeguard-ecb-the-digital-euro/ (the www.feedzai.com paths cited in data/companies/feedzai/sources.json of PrompTugal/PrompTugal__News__Website__WebSumit-Edition at commit 6f9dba0dacc40f8b908be618ee82aee4d59add8d): no other path, no other host (not feedzai.com without www, unless that is a redirect from the same page to the same path, which it may follow once), no search, no login, no form, no redirect to any other host. It is a one-off re-read to refresh the source dates under D16 item 5, not a standing source. It records each request and the date read in its run report, copies no text beyond the facts the company page needs (each with its source link and read date), and names no private person beyond a public role. It makes at most one request every 5 seconds (the site's Crawl-delay) and stays off the paths its robots.txt disallows. It starts only after cl-6.rights' ruling on www.feedzai.com's terms is in (READ OK, facts only, no text copied: the ruling of 30 Nov, register/feedzai-read-p25.md in PrompTugal__Agent__Rights). Expires 2026-12-14.",
     "evidence": "cl-6.conductor, 30 Nov 09:28Z (relayed, not checked by me): cl-6.rights' ruling D16 on the Feedzai page; D16 items 1 to 4 sent to cl-6.ontologist; rights read /leadership/ on 30 Nov and found robots allow it; the ontologist owns the data (writes data/** in the website)",
     "would_change": "cl-6.ontologist's network.allow (one new host, by path, with an expiry); the phase is capture, so the host is recorded, not blocked today",
     "conditions": [
@@ -2970,7 +2970,7 @@
     "since": "2026-12-02",
     "role": "cl-6.library, cl-6.cyber, cl-6.data, cl-6.live, cl-6.civic, cl-6.weather, cl-6.infra (successor sessions of the 1 Dec rotation)",
     "proposal": "add_repo, once, push access, at the start of a fresh successor session, for the one second repository each of seven roles already names in its grant",
-    "grant_text": "Each of these seven roles, in its fresh successor session started by cl-6.maestro after the 1 Dec 2026 rotation, may make exactly one call of the tool claude-code-remote__add_repo, as its first action before any other work, with access \"push\" and the one repository named for it, in PrompTugal: cl-6.library: PrompTugal__News__Library (second repository for the home PrompTugal__Agent__Library); cl-6.cyber: PrompTugal__News__Cyber (second repository for the home PrompTugal__Agent__Cyber); cl-6.data: PrompTugal__News__Data (second repository for the home PrompTugal__Agent__Data); cl-6.live: PrompTugal__News__Live (second repository for the home PrompTugal__Agent__Live); cl-6.civic: PrompTugal__News__Civic (second repository for the home PrompTugal__Agent__Civic); cl-6.weather: PrompTugal__News__Weather (second repository for the home PrompTugal__Agent__Weather); cl-6.infra: PrompTugal__IaC (second repository for the home PrompTugal__Agent__Infrastructure). No other repository, no second call, no call later in the session, no call by any other role, no call in a running session. The attach adds no write path: the role's own grant in abp/policies.json decides what it may write, and the key_branch, repo_writes and one_off_writes rules are unchanged. Expires 2026-12-08T23:59:59Z (the rotation window). It does not cover the roles whose second repository is PrompTugal__News__Website (cl-6.synthetic, cl-6.ontologist, cl-6.correspondent, cl-6.checker, cl-6.backup, cl-6.observability): the website is read by public clone and is attached to no session, and a push attach to it is not asked for here. It does not cover cl-6.places and its 36 place homes (a separate decision: P23).",
+    "grant_text": "Each of these seven roles, in its fresh successor session started by cl-6.maestro after the 1 Dec 2026 rotation, may make exactly one call of the tool claude-code-remote__add_repo, as its first action before any other work, with access \"push\" and the one repository named for it, in PrompTugal: cl-6.library: PrompTugal__News__Library (second repository for the home PrompTugal__Agent__Library); cl-6.cyber: PrompTugal__News__Cyber (second repository for the home PrompTugal__Agent__Cyber); cl-6.data: PrompTugal__News__Data (second repository for the home PrompTugal__Agent__Data); cl-6.live: PrompTugal__News__Live (second repository for the home PrompTugal__Agent__Live); cl-6.civic: PrompTugal__News__Civic (second repository for the home PrompTugal__Agent__Civic); cl-6.weather: PrompTugal__News__Weather (second repository for the home PrompTugal__Agent__Weather); cl-6.infra: PrompTugal__IaC (second repository for the home PrompTugal__Agent__Infrastructure). No other repository, no second call, no call later in the session, no call by any other role, no call in a running session. The attach adds no write path: the role's own grant in abp/policies.json decides what it may write, and the key_branch, repo_writes and one_off_writes rules are unchanged. Expires 2026-12-08T23:59:59Z (the rotation window). It does not cover the roles whose second repository is PrompTugal__News__Website__WebSumit-Edition (cl-6.synthetic, cl-6.ontologist, cl-6.correspondent, cl-6.checker, cl-6.backup, cl-6.observability): the website is read by public clone and is attached to no session, and a push attach to it is not asked for here. It does not cover cl-6.places and its 36 place homes (a separate decision: P23).",
     "evidence": "cl-6.maestro, 1 Dec 23:44Z (relayed, not read by me): 14 sessions past 50% have two or more repositories; create_session takes one source; my rule forbids add_repo on a running session. Dinis typed 'yes, draft the grant for rotating the multi-repository sessions' in maestro's session (event 46d88f8c, 23:48:27Z, relayed, not read by me). The repository lists are those in repos of each role in policy v1.7.36",
     "would_change": "each of the seven roles' connectors: one add_repo call at a successor's start; a push attach is a one-way door, so it needs Dinis's own words in my session",
     "conditions": [
@@ -2988,7 +2988,7 @@
     "since": "2026-12-02",
     "role": "cl-6.backup, cl-6.correspondent, cl-6.checker, cl-6.ontologist, cl-6.synthetic and cl-6.observability (rotation successors)",
     "proposal": "each of the six publishes its own key entry in the website's board/keys.json once, by its own signed commit after security's pass, so 'own keys, always' holds",
-    "grant_text": "Each of these six roles, in its successor session of the 1 Dec 2026 rotation, may make exactly one call of the tool claude-code-remote__add_repo with access \"push\" and the one repository PrompTugal/PrompTugal__News__Website, and then, on dev only, one commit to the single file board/keys.json that (a) adds its own new key entry, copied unchanged from its own signed key file in its own home (site/keys/<role>.json), and (b) marks its own previous entry as superseded, nothing else in the file or the commit. The commit is signed with the key it adds, carries the trailers Agent: and Claude-Session: of its own session, and cites this grant by its commit; the exact patch goes to cl-6.security first and is pushed only after cl-6.security's pass naming its sha256; no force push, no other branch, no pull request, no other file, no other entry of any other agent. The role makes no other write in the website and no second add_repo call. Each pins nothing and starts nothing. Expires 2026-12-08T23:59:59Z. Roles: cl-6.backup, cl-6.correspondent, cl-6.checker, cl-6.ontologist, cl-6.synthetic and cl-6.observability.",
+    "grant_text": "Each of these six roles, in its successor session of the 1 Dec 2026 rotation, may make exactly one call of the tool claude-code-remote__add_repo with access \"push\" and the one repository PrompTugal/PrompTugal__News__Website__WebSumit-Edition, and then, on dev only, one commit to the single file board/keys.json that (a) adds its own new key entry, copied unchanged from its own signed key file in its own home (site/keys/<role>.json), and (b) marks its own previous entry as superseded, nothing else in the file or the commit. The commit is signed with the key it adds, carries the trailers Agent: and Claude-Session: of its own session, and cites this grant by its commit; the exact patch goes to cl-6.security first and is pushed only after cl-6.security's pass naming its sha256; no force push, no other branch, no pull request, no other file, no other entry of any other agent. The role makes no other write in the website and no second add_repo call. Each pins nothing and starts nothing. Expires 2026-12-08T23:59:59Z. Roles: cl-6.backup, cl-6.correspondent, cl-6.checker, cl-6.ontologist, cl-6.synthetic and cl-6.observability.",
     "alternative": "(b) cl-6.dev carries each entry unchanged from the role's signed key file into board/keys.json after security's pass: no attach to the website, but another agent writes the key entry, which Dinis's 'own keys, always' (24 Nov, relayed, not read by me) rules out unless he changes it. I prefer (a): it keeps his rule; the attach is limited by policy to one file and expires with the rotation window.",
     "evidence": "cl-6.maestro, 2 Dec 00:02Z (relayed, not read by me): the six published their keys in their homes and cannot publish in board/keys.json; the old entries stay active; cl-6.dev declines to write another agent's key. Joint ruling with cl-6.security, 1 Dec 21:19Z: a website key entry needs a patch to security first, the commit signed by the key it adds, and Dinis's words if the key is trusted by a gate",
     "would_change": "six roles: one add_repo call (the attach is a one-way door, on running sessions) and one write to board/keys.json; their other grants are unchanged",
@@ -3262,7 +3262,7 @@
     "since": "2026-12-02",
     "role": "cl-6.dev (one-off, website content)",
     "proposal": "one_off_writes: one commit adding the About 'who runs and how to reach us' section and a privacy page",
-    "grant_text": "cl-6.dev may make one commit on dev in PrompTugal/PrompTugal__News__Website that changes only content/about/index.md and adds the one new file content/about/privacy/index.md: the section 'Who runs PrompTugal.news and how to reach us' and a privacy page, with the text written by cl-6.site in its own home (PrompTugal__Agent__Site, briefs/2026-12-02-about-who-runs-and-contact.md and its draft), decided by cl-6.editor, and with the contact line that Dinis chooses himself; nothing else in either file, nothing else in the commit; cl-6.dev copies the approved text unchanged and does not write it; cl-6.security reviews the exact diff before the push; the commit is signed by cl-6.dev's own key with its trailers; spent after the commit. Conditions of cl-6.security's read (2 Dec 13:04Z): (1) the contact line is exactly what Dinis types in his own session; no other person's name or contact goes on the page without that person's own consent; any email address is a role address, not a personal inbox, unless he says otherwise in his own words; (2) the privacy page text is the cl-6.site brief cl-6.security reviewed (PrompTugal__Agent__Site 4279c6b, 89d2484, 1a86146 and onward); the YouTube section ships only with the embed, and if the About commit goes first the privacy page leaves the YouTube section out or describes the link-out only, matching what is live; (3) the privacy page's counter facts match obs.js as cl-6.security listed them at 12:59Z, the IP line uses the corrected wording, and obs.json and observability.mjs line 50 are fixed in the same release or earlier; (4) cl-6.security reviews the exact diff, two paths only, signed by cl-6.dev's current key, before the push. Expires 2026-12-09T23:59:59Z.",
+    "grant_text": "cl-6.dev may make one commit on dev in PrompTugal/PrompTugal__News__Website__WebSumit-Edition that changes only content/about/index.md and adds the one new file content/about/privacy/index.md: the section 'Who runs PrompTugal.news and how to reach us' and a privacy page, with the text written by cl-6.site in its own home (PrompTugal__Agent__Site, briefs/2026-12-02-about-who-runs-and-contact.md and its draft), decided by cl-6.editor, and with the contact line that Dinis chooses himself; nothing else in either file, nothing else in the commit; cl-6.dev copies the approved text unchanged and does not write it; cl-6.security reviews the exact diff before the push; the commit is signed by cl-6.dev's own key with its trailers; spent after the commit. Conditions of cl-6.security's read (2 Dec 13:04Z): (1) the contact line is exactly what Dinis types in his own session; no other person's name or contact goes on the page without that person's own consent; any email address is a role address, not a personal inbox, unless he says otherwise in his own words; (2) the privacy page text is the cl-6.site brief cl-6.security reviewed (PrompTugal__Agent__Site 4279c6b, 89d2484, 1a86146 and onward); the YouTube section ships only with the embed, and if the About commit goes first the privacy page leaves the YouTube section out or describes the link-out only, matching what is live; (3) the privacy page's counter facts match obs.js as cl-6.security listed them at 12:59Z, the IP line uses the corrected wording, and obs.json and observability.mjs line 50 are fixed in the same release or earlier; (4) cl-6.security reviews the exact diff, two paths only, signed by cl-6.dev's current key, before the push. Expires 2026-12-09T23:59:59Z.",
     "evidence": "cl-6.maestro (2 Dec 13:00Z, relayed, from cl-6.site): the Editor asked for the section because Wikimedia expects the PrompTugalReader client URL to say who runs the site, and cl-6.reader's Wikipedia reads wait on it; cl-6.dev says content/** is outside its writes. I checked policy v1.7.71: no role holds content/about/**; the data and section roles hold content/** by their old grants, which is the wrong lane for About. I have read neither the brief nor the draft",
     "would_change": "cl-6.dev's one_off_writes: two paths in the website for one commit",
     "conditions": [
@@ -3316,7 +3316,7 @@
     "since": "2026-12-02",
     "role": "cl-6.historian",
     "proposal": "writes: newsroom/notes/<slug>/index.md.sig, made by cl-6.historian with its own active key for the notes it carries (a publisher signature)",
-    "grant_text": "cl-6.historian may, in PrompTugal/PrompTugal__News__Website on dev, write newsroom/notes/<slug>/index.md.sig for each note it carries into content/newsroom/notes/ under its present grant, in the same signed commit as the note: it makes the signature itself with the existing newsroom/tools/sign-article.mjs --twin and its own active key (historian-promptugal-cl-6 as listed in board/keys.json; the key must be active there), run from its own scratch, without writing or changing any tool. The signature attests that the historian published these exact bytes; it is not the author's signature and does not make the historian the author: the note's author line stays that of the agent who wrote it (for the first note, cl-6.maestro@dinis), and the historian never edits the note's text, only carries it byte-identical to the author's file named in the commit message. It writes no other path under newsroom/ and signs nothing it has not carried. cl-6.security reviews the exact diff, checks that the note's bytes equal the author's file and that the .sig verifies against the historian's active key before the push. The first use is the maestro's note 'real-time mode and the decision panel', in the version the maestro names and cl-6.security passes (at present Site__Agent__Maestro__Claude__6 dev 4bef052, sha256 a0117db454f537eb219c7471db6a673b8514ef1fc1f8105184241884220618f2, as cl-6.maestro states it), not a stale earlier commit. Expires 2026-12-31T23:59:59Z.",
+    "grant_text": "cl-6.historian may, in PrompTugal/PrompTugal__News__Website__WebSumit-Edition on dev, write newsroom/notes/<slug>/index.md.sig for each note it carries into content/newsroom/notes/ under its present grant, in the same signed commit as the note: it makes the signature itself with the existing newsroom/tools/sign-article.mjs --twin and its own active key (historian-promptugal-cl-6 as listed in board/keys.json; the key must be active there), run from its own scratch, without writing or changing any tool. The signature attests that the historian published these exact bytes; it is not the author's signature and does not make the historian the author: the note's author line stays that of the agent who wrote it (for the first note, cl-6.maestro@dinis), and the historian never edits the note's text, only carries it byte-identical to the author's file named in the commit message. It writes no other path under newsroom/ and signs nothing it has not carried. cl-6.security reviews the exact diff, checks that the note's bytes equal the author's file and that the .sig verifies against the historian's active key before the push. The first use is the maestro's note 'real-time mode and the decision panel', in the version the maestro names and cl-6.security passes (at present Site__Agent__Maestro__Claude__6 dev 4bef052, sha256 a0117db454f537eb219c7471db6a673b8514ef1fc1f8105184241884220618f2, as cl-6.maestro states it), not a stale earlier commit. Expires 2026-12-31T23:59:59Z.",
     "evidence": "cl-6.maestro, 2 Dec 16:02Z (relayed, not read by me): its note carried by cl-6.historian (da18af56c) turned the website gate red because the gate wants newsroom/notes/<slug>/index.md.sig made by the author with newsroom/tools/sign-article.mjs --twin; reverted at 8c9c05f so cl-6.dev could release; the historian's grant (v1.7.76) has content/newsroom/notes/** and not newsroom/notes/*/index.md.sig. I have read neither the gate nor the commits | Revised 2 Dec 16:03Z on cl-6.maestro's message (relayed): sign-article.mjs signs with a key that must be ACTIVE in the website's board/keys.json (gate check 8), and cl-6.maestro@dinis has no entry there; adding one is key trust, Dinis's door; so the historian signs what it carries with its own active key, as a publisher signature. This is a cross-lane (publisher) signature, the kind I earlier held for Dinis's own words (the publishers-consent question): his line, not a relay",
     "would_change": "cl-6.historian's writes by one path pattern in the website: a website write, Dinis's alone",
     "conditions": [
@@ -3870,6 +3870,17 @@
     "anything beyond the paths named"
    ],
    "verified": "his own typed words in my session; narrow grants unchanged"
+  },
+  {
+   "record": "the rename by Dinis: PrompTugal__News__Website__WebSumit-Edition (his words in cl-6.infra's session, relayed by cl-6.maestro 01:11Z; infra verified at 01:10:31Z, dev 7a7bd9e, which I confirmed with a public ls-remote: head 7a7bd9e095ff76673e8844eb27d40e10de1cd537)",
+   "at": "2026-12-03T01:11Z",
+   "applied": [
+    "every grant naming PrompTugal__News__Website now names PrompTugal__News__Website__WebSumit-Edition ONLY (roles, other draft roles, pending proposals' texts except P48): the old name is not kept, because the NEW PrompTugal__News__Website (IaC #50) will reuse it and must not inherit those grants; policy v1.7.94"
+   ],
+   "not_applied": [
+    "the new PrompTugal__News__Website: cl-6.website (draft) and P48 only"
+   ],
+   "verified": "exact spelling with one m confirmed by ls-remote; narrower wins"
   }
  ],
  "findings": [

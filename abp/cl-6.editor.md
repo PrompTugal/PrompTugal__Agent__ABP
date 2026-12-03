@@ -1,6 +1,6 @@
 ---
 title: "ABP: cl-6.editor@PrompTugal.dinis"
-policy: abp/policies.json v1.7.93 (sha256:95a4c9a129af2538)
+policy: abp/policies.json v1.7.94 (sha256:30eba0f5b3fa601f)
 generated: by node abp/tools.mjs build; never edited by hand
 ---
 # ABP: cl-6.editor@PrompTugal.dinis
@@ -15,7 +15,7 @@ generated: by node abp/tools.mjs build; never edited by hand
 - **Writes (outside):** `/tmp/**`, `~/.abp/keys/*/metadata.json`, `~/.claude/projects/*/memory/**` (scratch, the hook's log, memory).
 - **Sends to:** none.
 - **Pushes to:** `dev` on `origin` only; a dotted worker of this role pushes `work/<name>` and its work is reviewed.
-- **Never:** writes anything in PrompTugal__News__Website (no content/**, the website is read by public clone and attached to no session), writes desks/correspondent/** or any other agent's desk, writes code, the policy, the pins or a workflow, releases anything, publishes a claim without its source, names a private person, publishes data whose licence is unclear, writes site/keys/cl-6.editor.json other than its own public key alone in its own commit, uses a connector, attaches a repository (no add_repo), starts a session or a scheduled task, prints or commits a key or a token.
+- **Never:** writes anything in PrompTugal__News__Website__WebSumit-Edition (no content/**, the website is read by public clone and attached to no session), writes desks/correspondent/** or any other agent's desk, writes code, the policy, the pins or a workflow, releases anything, publishes a claim without its source, names a private person, publishes data whose licence is unclear, writes site/keys/cl-6.editor.json other than its own public key alone in its own commit, uses a connector, attaches a repository (no add_repo), starts a session or a scheduled task, prints or commits a key or a token.
 
 ## Network (default deny; phase capture)
 
