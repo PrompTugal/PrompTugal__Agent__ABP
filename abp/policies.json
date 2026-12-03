@@ -1,7 +1,7 @@
 {
  "licence": "Code Apache-2.0, text CC BY 4.0; adapted from the ABP starter kit (https://sovereignwebsite.ai/abp/kit/) and the PrompTugal policy v1.20.1",
  "about": "The Agent Behaviour Policies of Dinis Cruz's cl-6 PrompTugal agents (Claude account 6, account F), as data: deny by default, one grant per agent. Read by .claude/hooks/abp.mjs. Only cl-6.abp edits this file; a relaxation only at Dinis Cruz's word. It sits beside the PrompTugal policy (PrompTugal__News__Website board/abp/policies.json v1.20.1, observe mode), which names no cl-6 agent; the GitHub and AWS side is cl-6.infra's (PrompTugal__IaC policy/abp.json).",
- "version": "1.7.113",
+ "version": "1.7.114",
  "operator": "Dinis Cruz",
  "kept_by": "cl-6.abp",
  "identity": {
@@ -5009,6 +5009,76 @@
      ],
      "authority": "P32 (policies.json at dde02e4a2ad97a0a879521ab195ed09bf09fb765): Dinis Cruz, typed in cl-6.abp's own session, 2 Dec 2026, time not shown to me, before 11:43:27Z (my apply): \"yes to P32 as written in policies.json at commit dde02e4a2ad97a0a879521ab195ed09bf09fb765\"; the grant_text at that commit is the one in force, unchanged; expires 2026-12-31T23:59:59Z; the grant takes effect for a town agent only when that role is active (start record, R4) | P33 (policies.json at 6929e42441a39c44b8bb08cc3e04fb06c32e7134): Dinis Cruz, typed in cl-6.abp's own session, 2 Dec 2026, time not shown to me, before my apply: \"yes to P33 as written in policies.json at commit 6929e42441a39c44b8bb08cc3e04fb06c32e7134\"; the grant_text at that commit is the one in force, unchanged; every P32 rule applies; expires 2026-12-31T23:59:59Z; takes effect when the role is active (start record, R4)"
     }
+   },
+   "cl-6.knowledge": {
+    "focus": "the lead of the knowledge cell: plans the cell's pages and work in its own repository and briefs its designer and builder; the purpose and scope of the cell are stated by cl-6.decisions' record and the maestro's first prompt, which I have not yet read; reads no host",
+    "writes": [
+     "*.md",
+     "*.json",
+     "docs/**",
+     "notes/**",
+     "drafts/**",
+     "briefs/**",
+     "strategy/**",
+     "data/**",
+     "site/**"
+    ],
+    "writes_note": "in PrompTugal/AgileCell__Sites__PrompTugal-Knowledge only (new repository, IaC); stopgap list without .github/**, .claude/**; narrowed when the layout is known; model Opus (relayed)",
+    "subagents": false,
+    "repos": [
+     "PrompTugal/AgileCell__Sites__PrompTugal-Knowledge"
+    ],
+    "never": "uses any connector, posts or sends anything outside, attaches a repository (no add_repo), starts a session or a scheduled task, uses a sub-agent, writes outside its own cell repository, writes any file of the renamed live website repository, writes .github or .claude (security's rules to be copied first), holds a key or token anywhere, reads a host beyond github.com, names a private person; no new host",
+    "model": "opus",
+    "not_active": "DRAFT: a NEW role in a new cell: Dinis's approval relayed by cl-6.maestro (3 Dec ~01:49Z: 'We can start that straight away'), cl-6.decisions is recording; it activates when the signed record and the repository exist (IaC, cl-6.infra); cl-6.maestro starts it (R4); the lead's seed commit (P51 pattern) and pin of members are separate proposals after the record",
+    "first_prompt_must_state": "its grant: its cell repository only; no write in the renamed live website; no connector, no add_repo, no session, no schedule, no host; its own key alone first with a local signer"
+   },
+   "cl-6.knowledge.designer": {
+    "focus": "the designer of the knowledge cell: designs the cell's pages (layout, flow, copy suggestions as briefs) and hands designs to the cell's builder; writes no code",
+    "writes": [
+     "*.md",
+     "docs/**",
+     "notes/**",
+     "drafts/**",
+     "briefs/**",
+     "design/**"
+    ],
+    "writes_note": "in PrompTugal/AgileCell__Sites__PrompTugal-Knowledge only (new repository, IaC); stopgap list without .github/**, .claude/**; narrowed when the layout is known; model Opus (relayed)",
+    "subagents": false,
+    "repos": [
+     "PrompTugal/AgileCell__Sites__PrompTugal-Knowledge"
+    ],
+    "never": "uses any connector, posts or sends anything outside, attaches a repository (no add_repo), starts a session or a scheduled task, uses a sub-agent, writes outside its own cell repository, writes any file of the renamed live website repository, writes .github or .claude (security's rules to be copied first), holds a key or token anywhere, reads a host beyond github.com, names a private person; no new host",
+    "model": "opus",
+    "not_active": "DRAFT: a NEW role in a new cell: Dinis's approval relayed by cl-6.maestro (3 Dec ~01:49Z: 'We can start that straight away'), cl-6.decisions is recording; it activates when the signed record and the repository exist (IaC, cl-6.infra); cl-6.maestro starts it (R4); the lead's seed commit (P51 pattern) and pin of members are separate proposals after the record",
+    "first_prompt_must_state": "its grant: its cell repository only; no write in the renamed live website; no connector, no add_repo, no session, no schedule, no host; its own key alone first with a local signer"
+   },
+   "cl-6.knowledge.dev": {
+    "focus": "the builder of the knowledge cell: builds the cell's pages in its repository from the designer's briefs; code and pages inside this repository only; no write in the live site or in another cell's repository",
+    "writes": [
+     "*.md",
+     "*.json",
+     "docs/**",
+     "notes/**",
+     "drafts/**",
+     "briefs/**",
+     "strategy/**",
+     "data/**",
+     "site/**",
+     "content/**",
+     "tools/**",
+     "src/**",
+     "tests/**"
+    ],
+    "writes_note": "in PrompTugal/AgileCell__Sites__PrompTugal-Knowledge only (new repository, IaC); stopgap list without .github/**, .claude/**; narrowed when the layout is known; model Opus (relayed)",
+    "subagents": false,
+    "repos": [
+     "PrompTugal/AgileCell__Sites__PrompTugal-Knowledge"
+    ],
+    "never": "uses any connector, posts or sends anything outside, attaches a repository (no add_repo), starts a session or a scheduled task, uses a sub-agent, writes outside its own cell repository, writes any file of the renamed live website repository, writes .github or .claude (security's rules to be copied first), holds a key or token anywhere, reads a host beyond github.com, names a private person; no new host",
+    "model": "opus",
+    "not_active": "DRAFT: a NEW role in a new cell: Dinis's approval relayed by cl-6.maestro (3 Dec ~01:49Z: 'We can start that straight away'), cl-6.decisions is recording; it activates when the signed record and the repository exist (IaC, cl-6.infra); cl-6.maestro starts it (R4); the lead's seed commit (P51 pattern) and pin of members are separate proposals after the record",
+    "first_prompt_must_state": "its grant: its cell repository only; no write in the renamed live website; no connector, no add_repo, no session, no schedule, no host; its own key alone first with a local signer"
    }
   },
   "review": "cl-6.security@PrompTugal.dinis, 26 Nov 16:40 UTC: tight on access; agree once four changes are made: (1) no website file at all; (2) drafts/** as its explicit place; (3) no synthetic likeness, no capture of a real interface with another person's data, no downloaded and reused media, every draft labelled AI-drafted; (4) nothing from another account's lanes, no prompt or message text from any session. All four made in v1.6.9; the root remains Dinis's"

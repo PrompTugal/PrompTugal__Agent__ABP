@@ -1,6 +1,6 @@
 ---
 title: "ABP: cl-6.scout.lvt@PrompTugal.dinis"
-policy: abp/policies.json v1.7.113 (sha256:716dd574cbfd37e3)
+policy: abp/policies.json v1.7.114 (sha256:ef5c12a4d9fb38b4)
 generated: by node abp/tools.mjs build; never edited by hand
 ---
 # ABP: cl-6.scout.lvt@PrompTugal.dinis
