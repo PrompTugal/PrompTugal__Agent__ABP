@@ -1,7 +1,7 @@
 {
  "licence": "Code Apache-2.0, text CC BY 4.0; adapted from the ABP starter kit (https://sovereignwebsite.ai/abp/kit/) and the PrompTugal policy v1.20.1",
  "about": "The Agent Behaviour Policies of Dinis Cruz's cl-6 PrompTugal agents (Claude account 6, account F), as data: deny by default, one grant per agent. Read by .claude/hooks/abp.mjs. Only cl-6.abp edits this file; a relaxation only at Dinis Cruz's word. It sits beside the PrompTugal policy (PrompTugal__News__Website board/abp/policies.json v1.20.1, observe mode), which names no cl-6 agent; the GitHub and AWS side is cl-6.infra's (PrompTugal__IaC policy/abp.json).",
- "version": "1.7.160",
+ "version": "1.7.161",
  "operator": "Dinis Cruz",
  "kept_by": "cl-6.abp",
  "identity": {
@@ -4146,7 +4146,7 @@
      "cl-6.rights classes www.dgterritorio.gov.pt (public mapping agency, CAOP metadata) for this one file",
      "cl-6.security passes the text"
     ],
-    "status": "cl-6.security's pass (17685f5 and 3849665/2b80004) covers the 'once each' text ONLY; the monthly re-check needs security's pass of this line and #sources saying it; waits for cl-6.rights' class; not applied"
+    "status": "cl-6.security PASSED the 'once each' text and the monthly line (bc18dc4, 03:44Z, relayed); waits for #sources saying the monthly re-check (a website follow-up) and cl-6.rights' class; not applied"
    },
    {
     "id": "P61",
@@ -4258,7 +4258,7 @@
     "since": "2026-12-03",
     "role": "cl-6.reader",
     "proposal": "download: the Geofabrik Portugal extract once, to read the municipalities' OSM relations locally (instead of 308 OSM API reads)",
-    "grant_text": "DRAFT. cl-6.reader may make GET requests, and only GET, to exactly these URLs on download.geofabrik.de, with the client name 'PrompTugalReader/0.1 (+https://promptugal.github.io/PrompTugal__News__Website/about/reader/)' and nothing else in the user agent, no redirect to another host: https://download.geofabrik.de/robots.txt (first, once), https://download.geofabrik.de/europe/portugal-latest.osm.pbf.md5 (if it exists, once) and https://download.geofabrik.de/europe/portugal-latest.osm.pbf (ONE download per run, at most one run a day, streamed to scratch, never committed). It reads the file locally and keeps only the relations with boundary=administrative and admin_level=7 and from them only the tags wikidata, name, admin_level, ref and any dicofre tag, as 'code|osm_relation|Q-id' lines for cl-6.collection, credited '© OpenStreetMap contributors' (ODbL); the rest of the file is deleted after the extraction; no person, no node or way data kept, no other region. It stops at an explicit Disallow covering /europe/ or naming Claude or Anthropic, at the first 403, 429 or challenge or a connection reset on robots.txt (a gap, never worked round), and tells cl-6.abp and cl-6.rights. Every Q-id so obtained is checked against its DICOFRE code on its Wikidata entity (Special:EntityData) before use. Expires 2026-12-10T23:59:59Z.",
+    "grant_text": "DRAFT. cl-6.reader may make GET requests, and only GET, to exactly these URLs on download.geofabrik.de, with the client name 'PrompTugalReader/0.1 (+https://promptugal.github.io/PrompTugal__News__Website/about/reader/)' and nothing else in the user agent, no redirect to another host: https://download.geofabrik.de/robots.txt (first, once), https://download.geofabrik.de/europe/portugal-latest.osm.pbf.md5 (if it exists, once) and https://download.geofabrik.de/europe/portugal-latest.osm.pbf (ONE download for the first load, streamed to scratch, never committed; afterwards downloaded again only when the .md5 differs from the one kept: no daily re-download of an unchanged extract). It reads the file locally and keeps only the relations with boundary=administrative and admin_level=7 and from them only the tags wikidata, name, admin_level, ref and any dicofre tag, as 'code|osm_relation|Q-id' lines for cl-6.collection, credited '© OpenStreetMap contributors' (ODbL); the rest of the file is deleted after the extraction; no person, no node or way data kept, no other region. It stops at an explicit Disallow covering /europe/ or naming Claude or Anthropic, at the first 403, 429 or challenge or a connection reset on robots.txt (a gap, never worked round), and tells cl-6.abp and cl-6.rights. Every Q-id so obtained is checked against its DICOFRE code on its Wikidata entity (Special:EntityData) before use. Expires 2026-12-10T23:59:59Z.",
     "evidence": "cl-6.collection, relayed 03:38Z (data), passing on cl-6.rights (to be recorded as Addendum 7 in register/more-data-sources-1.md, not yet read by me): NO to 308 OSM API reads (api.openstreetmap.org/robots.txt, via a 301 to www.openstreetmap.org/robots.txt, disallows /api/ for *, which I read myself); the Geofabrik extract is the primary route; not overpass-api.de ('not cleared'). I could NOT read https://download.geofabrik.de/robots.txt: the connection was reset (curl 35) in my environment at 03:40Z, also for the .md5 and the .pbf HEAD: it may be this environment's network, not the host: a gap for me, not worked round; the reader's own read of robots.txt is the first step and a reset there stops it",
     "would_change": "cl-6.reader's network by one new host and three exact URLs, including a download of a few hundred megabytes (the .pbf), outside the sizes granted so far: a host and volume widening on a rights ruling, so it needs cl-6.rights' Addendum 7, cl-6.security's pass, and the reader's confirmation that its container can hold the file in scratch",
     "conditions": [
@@ -4267,7 +4267,7 @@
      "cl-6.reader reads download.geofabrik.de/robots.txt first and reports it to me; no download if it is unreadable or disallows",
      "cl-6.reader confirms its container can stream or hold a file of that size"
     ],
-    "status": "draft: not applied"
+    "status": "cl-6.security PASSED (bc18dc4, 03:44Z, relayed) with that addition now in the text; waits for cl-6.rights' Addendum 7 (ODbL for the published Q-id list), the reader's own robots.txt read and report (security's proxy also got no answer from the host), and the container size; not applied"
    }
   ]
  },
