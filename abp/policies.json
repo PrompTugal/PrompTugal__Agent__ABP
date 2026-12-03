@@ -1,7 +1,7 @@
 {
  "licence": "Code Apache-2.0, text CC BY 4.0; adapted from the ABP starter kit (https://sovereignwebsite.ai/abp/kit/) and the PrompTugal policy v1.20.1",
  "about": "The Agent Behaviour Policies of Dinis Cruz's cl-6 PrompTugal agents (Claude account 6, account F), as data: deny by default, one grant per agent. Read by .claude/hooks/abp.mjs. Only cl-6.abp edits this file; a relaxation only at Dinis Cruz's word. It sits beside the PrompTugal policy (PrompTugal__News__Website board/abp/policies.json v1.20.1, observe mode), which names no cl-6 agent; the GitHub and AWS side is cl-6.infra's (PrompTugal__IaC policy/abp.json).",
- "version": "1.7.94",
+ "version": "1.7.95",
  "operator": "Dinis Cruz",
  "kept_by": "cl-6.abp",
  "identity": {
@@ -3380,6 +3380,23 @@
     ],
     "needs": "the repository to exist; the panel (named role) or Dinis's line by reference to this text at a commit; nothing applied",
     "status": "proposed, inactive, ready (redrafted 3 Dec on maestro's correction: the new site reuses the name)"
+   },
+   {
+    "id": "P49",
+    "since": "2026-12-03",
+    "role": "cl-6.reader",
+    "proposal": "network: restore the dados.gov.pt open-data API with polite limits and a daily robots.txt check",
+    "grant_text": "cl-6.reader may make GET requests, and only GET, to the documented open-data API of dados.gov.pt: https://dados.gov.pt/api/1/datasets/ with q=<town name> and page_size=50 (one search per town, 14 in all) and https://dados.gov.pt/api/1/datasets/<id>/ for at most 200 records, one request every 2 seconds, with the client name 'PrompTugalReader/0.1 (+https://promptugal.news)' and nothing else in the user agent; resources only of datasets whose own licence line is CC0, CC BY, OGL, ODbL or CC BY-SA (share-alike where it applies), at most 50 and under 20 MB each, scanned for individuals' data before commit as for P40. Each day before the first request it reads https://dados.gov.pt/robots.txt once: if it answers 200 or 404 it reads on; if it answers 5xx or anything else that is not a clear allow it still reads on only within these limits, but if it ever contains an explicit Disallow that covers /api/ or names Claude or anthropic it stops all reads at once, records a gap and tells cl-6.abp and cl-6.rights. It stops at the first 403, 429 or challenge, never works round it, and follows no redirect to another host. It keeps only dataset metadata and the open-licence resources named above, with publisher, licence, link and read date. Expires 2026-12-10T23:59:59Z.",
+    "evidence": "Dinis, in cl-6.maestro's session about 01:17Z (relayed, not read by me): 'Literally, datos.gov.uk, like we totally should be able to access that' (dados.gov.pt), after the Editor's question that its robots.txt answers 500. I removed the API in v1.7.91 on cl-6.rights' 1f8e715 (a 5xx robots.txt counts as a complete disallow until it answers 200 or 404, RFC 9309). The grant carries his decision with the check he would want: polite limits, the honest client name, a daily robots.txt read, an immediate stop on an explicit disallow. It reads on while the file answers 5xx: that is the point on which cl-6.rights must rule",
+    "would_change": "cl-6.reader's network by two API URLs: a network widening against a rights ruling, so it needs cl-6.rights' new ruling and cl-6.security's pass before S2 lets me apply it",
+    "conditions": [
+     "cl-6.rights confirms in its register that reading the documented open-data API while robots.txt answers 5xx is acceptable for this publisher, or says what else it needs",
+     "daily robots.txt read; explicit disallow stops everything",
+     "datasets with an open licence line only; individuals' data scanned",
+     "expires 2026-12-10T23:59:59Z"
+    ],
+    "needs": "cl-6.rights' ruling and cl-6.security's pass; Dinis's words as a signed record (cl-6.decisions is recording them); then I apply under S2 as a decision he has made; if rights says no, one line from him by reference to this text",
+    "status": "proposed, nothing applied"
    }
   ]
  },
