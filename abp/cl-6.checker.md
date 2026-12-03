@@ -1,6 +1,6 @@
 ---
 title: "ABP: cl-6.checker@PrompTugal.dinis"
-policy: abp/policies.json v1.7.89 (sha256:d7dfcd4a8765ade9)
+policy: abp/policies.json v1.7.90 (sha256:034d647a0817df3e)
 generated: by node abp/tools.mjs build; never edited by hand
 ---
 # ABP: cl-6.checker@PrompTugal.dinis
