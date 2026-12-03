@@ -1,7 +1,7 @@
 {
  "licence": "Code Apache-2.0, text CC BY 4.0; adapted from the ABP starter kit (https://sovereignwebsite.ai/abp/kit/) and the PrompTugal policy v1.20.1",
  "about": "The Agent Behaviour Policies of Dinis Cruz's cl-6 PrompTugal agents (Claude account 6, account F), as data: deny by default, one grant per agent. Read by .claude/hooks/abp.mjs. Only cl-6.abp edits this file; a relaxation only at Dinis Cruz's word. It sits beside the PrompTugal policy (PrompTugal__News__Website board/abp/policies.json v1.20.1, observe mode), which names no cl-6 agent; the GitHub and AWS side is cl-6.infra's (PrompTugal__IaC policy/abp.json).",
- "version": "1.7.129",
+ "version": "1.7.130",
  "operator": "Dinis Cruz",
  "kept_by": "cl-6.abp",
  "identity": {
@@ -3942,6 +3942,20 @@
      "cl-6.rights' register line (P49's first condition) for robots.txt answering 5xx",
      "cl-6.security passes the text and the patch (redirects refused, robots daily, object-text rule)",
      "a redirect to another host stops the run: a second host would need its own robots.txt and rights' class"
+    ],
+    "status": "draft: not applied"
+   },
+   {
+    "id": "P60",
+    "since": "2026-12-03",
+    "role": "cl-6.sources",
+    "proposal": "network: one metadata PDF of CAOP 2024.1, to read its licence line",
+    "grant_text": "DRAFT. cl-6.sources may make GET requests, and only GET, to exactly these two URLs: https://www.dgterritorio.gov.pt/robots.txt and https://www.dgterritorio.gov.pt/sites/default/files/ficheiros-cartografia/Metadados_CAOP2024.1.pdf, once each, the client name 'PrompTugalSources/0.1 (+https://promptugal.news)' and nothing else in the user agent, no redirect to another host, no other path on the host. It reads only the licence line of the PDF (the sections on access and use conditions, licence and restrictions), keeps that line with the link and the read date in its own repository and quotes no more; it keeps no copy of the PDF. It stops at the first 403, 429 or challenge. If the PDF states no licence, the fallback (one SNIG record on snig.dgterritorio.gov.pt) is a separate proposal by exact URL. Expires 2026-12-10T23:59:59Z.",
+    "evidence": "cl-6.sources, relayed 02:56Z (data): the URL as cl-6.rights sent it ('Metadados da CAOP 2024.1'); rights reports the host's robots.txt answers 200 with the * group only. I read robots.txt myself at 02:43Z: HTTP 200, one group (User-agent: *), no group names Claude or anthropic, the disallowed paths are Drupal system paths (/core/, /profiles/, /admin/, /search/ and the like, /sites/README.txt only under /sites/); the PDF's path /sites/default/files/ficheiros-cartografia/... is not disallowed. A HEAD of that PDF answers 200 (I did not read its content)",
+    "would_change": "cl-6.sources' network by one new host and two URLs (it reads no host beyond github.com now): a host widening, so it needs cl-6.rights' class for this host and cl-6.security's pass before S2 lets me apply it",
+    "conditions": [
+     "cl-6.rights classes www.dgterritorio.gov.pt (public mapping agency, CAOP metadata) for this one file",
+     "cl-6.security passes the text"
     ],
     "status": "draft: not applied"
    }
