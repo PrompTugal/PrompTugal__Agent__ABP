@@ -1,7 +1,7 @@
 {
  "licence": "Code Apache-2.0, text CC BY 4.0; adapted from the ABP starter kit (https://sovereignwebsite.ai/abp/kit/) and the PrompTugal policy v1.20.1",
  "about": "The Agent Behaviour Policies of Dinis Cruz's cl-6 PrompTugal agents (Claude account 6, account F), as data: deny by default, one grant per agent. Read by .claude/hooks/abp.mjs. Only cl-6.abp edits this file; a relaxation only at Dinis Cruz's word. It sits beside the PrompTugal policy (PrompTugal__News__Website board/abp/policies.json v1.20.1, observe mode), which names no cl-6 agent; the GitHub and AWS side is cl-6.infra's (PrompTugal__IaC policy/abp.json).",
- "version": "1.7.106",
+ "version": "1.7.107",
  "operator": "Dinis Cruz",
  "kept_by": "cl-6.abp",
  "identity": {
@@ -2563,7 +2563,29 @@
    "model": "opus",
    "first_prompt_must_state": "its grant: its own repository only; no write in the live website; no connector, no add_repo, no session, no schedule; its own key alone first with a local signer",
    "started_by": "cl-6.maestro, in its own session, on Dinis's word (R4); this entry is the grant, not the start",
-   "authority": "record 2026-12-03__squads-named-start (d975d9d, SovereignWebsite/Site__Agent__Decisions): signature verified against the cl-6.decisions key confirmed by Dinis in my session, revoked.json empty; Dinis's own words with session and event_uuid (99582e90-8d67-4a7f-b3a6-70b5d8aa9b49, cl-6.maestro's session, 2026-12-03T01:21:59Z): \"yes, I name the squads as written, start them on Opus\", answering my line shown to him at 01:20:58Z (event 248993dd); not covered: the sources repository (IaC #52), any write to the renamed live site, wakes, any host; the repositories exist (public ls-remote: News__Website fd47d80, News__Newsroom 8059332, Collection 0880f98)"
+   "authority": "record 2026-12-03__squads-named-start (d975d9d, SovereignWebsite/Site__Agent__Decisions): signature verified against the cl-6.decisions key confirmed by Dinis in my session, revoked.json empty; Dinis's own words with session and event_uuid (99582e90-8d67-4a7f-b3a6-70b5d8aa9b49, cl-6.maestro's session, 2026-12-03T01:21:59Z): \"yes, I name the squads as written, start them on Opus\", answering my line shown to him at 01:20:58Z (event 248993dd); not covered: the sources repository (IaC #52), any write to the renamed live site, wakes, any host; the repositories exist (public ls-remote: News__Website fd47d80, News__Newsroom 8059332, Collection 0880f98)",
+   "one_off_writes_more": [
+    {
+     "record": "P51",
+     "authority": "P51 (policies.json at f0d309198dae06d1e7215beac7b89d1facceb21f): Dinis Cruz, typed in cl-6.abp's own session, 3 Dec 2026, time not shown to me: \"yes to P51 as written in policies.json at commit f0d309198dae06d1e7215beac7b89d1facceb21f\"; the grant_text at that commit is the one in force, unchanged; cl-6.security passed it (01:36Z, relayed)",
+     "repository": "PrompTugal/PrompTugal__News__Website",
+     "paths": [
+      ".github/ci/signers.mjs (sha256 45f91eae357d989f5b8c096a066f15c23b448c011e637944847797902113873c)",
+      ".github/ci/release-fetch.mjs (sha256 9abbac026f81174865710d69994f6b323a5771e4d709c9852447ff3344289b8e)",
+      ".github/workflows/signers.yml (sha256 f64e18bbcac05ccb31f58e17e3799411b861e08b5c32180d6dd0e4126628b64b)",
+      ".github/workflows/release.yml (sha256 66432490af23b5b1368148616f4b414c0e031431949e4db3c26b721c5940b8a3)",
+      ".github/workflows/pages.yml (sha256 7ee3fa3b3611853b09005f9b309319e9a85a7de400bb7a1e930e6df3d8cd20ef), only if the cell has a site",
+      ".github/ci/signers-pin.json"
+     ],
+     "what": "ONE commit on dev (not a force-push; that is Dinis's separate decision), straight after this role's own key commit has passed cl-6.security's run of signers.mjs, adding only these paths; the first five are byte for byte the files of PrompTugal__Agent__Infrastructure at da975be under site/factory/dinis-cruz/account-f/seed/cell-template/; signers-pin.json is exactly {\"agents\": [\"cl-6.website@PrompTugal.dinis\"], \"taggers\": [\"cl-6.website@PrompTugal.dinis\"]} and a newline; cl-6.infra cannot seed (signers.mjs accepts only pinned agents), so the lead makes it; spent when pushed",
+     "conditions": [
+      "no board/keys.json, no other .github path, no edit after the commit",
+      "one byte different from the list and cl-6.security refuses it",
+      "cl-6.security reviews the commit; later .github changes go to cl-6.security and cl-6.abp"
+     ],
+     "expires": "2026-12-10T23:59:59Z"
+    }
+   ]
   },
   "cl-6.website.designer": {
    "focus": "the designer of the website cell: designs the main site (layout, flow, copy suggestions as briefs) and hands designs to the cell's builder; writes no code",
@@ -2637,7 +2659,29 @@
    "model": "opus",
    "first_prompt_must_state": "its grant: its own repository only; no write in the live website; no connector, no add_repo, no session, no schedule; its own key alone first with a local signer",
    "started_by": "cl-6.maestro, in its own session, on Dinis's word (R4); this entry is the grant, not the start",
-   "authority": "record 2026-12-03__squads-named-start (d975d9d, SovereignWebsite/Site__Agent__Decisions): signature verified against the cl-6.decisions key confirmed by Dinis in my session, revoked.json empty; Dinis's own words with session and event_uuid (99582e90-8d67-4a7f-b3a6-70b5d8aa9b49, cl-6.maestro's session, 2026-12-03T01:21:59Z): \"yes, I name the squads as written, start them on Opus\", answering my line shown to him at 01:20:58Z (event 248993dd); not covered: the sources repository (IaC #52), any write to the renamed live site, wakes, any host; the repositories exist (public ls-remote: News__Website fd47d80, News__Newsroom 8059332, Collection 0880f98)"
+   "authority": "record 2026-12-03__squads-named-start (d975d9d, SovereignWebsite/Site__Agent__Decisions): signature verified against the cl-6.decisions key confirmed by Dinis in my session, revoked.json empty; Dinis's own words with session and event_uuid (99582e90-8d67-4a7f-b3a6-70b5d8aa9b49, cl-6.maestro's session, 2026-12-03T01:21:59Z): \"yes, I name the squads as written, start them on Opus\", answering my line shown to him at 01:20:58Z (event 248993dd); not covered: the sources repository (IaC #52), any write to the renamed live site, wakes, any host; the repositories exist (public ls-remote: News__Website fd47d80, News__Newsroom 8059332, Collection 0880f98)",
+   "one_off_writes_more": [
+    {
+     "record": "P51",
+     "authority": "P51 (policies.json at f0d309198dae06d1e7215beac7b89d1facceb21f): Dinis Cruz, typed in cl-6.abp's own session, 3 Dec 2026, time not shown to me: \"yes to P51 as written in policies.json at commit f0d309198dae06d1e7215beac7b89d1facceb21f\"; the grant_text at that commit is the one in force, unchanged; cl-6.security passed it (01:36Z, relayed)",
+     "repository": "PrompTugal/PrompTugal__News__Newsroom",
+     "paths": [
+      ".github/ci/signers.mjs (sha256 45f91eae357d989f5b8c096a066f15c23b448c011e637944847797902113873c)",
+      ".github/ci/release-fetch.mjs (sha256 9abbac026f81174865710d69994f6b323a5771e4d709c9852447ff3344289b8e)",
+      ".github/workflows/signers.yml (sha256 f64e18bbcac05ccb31f58e17e3799411b861e08b5c32180d6dd0e4126628b64b)",
+      ".github/workflows/release.yml (sha256 66432490af23b5b1368148616f4b414c0e031431949e4db3c26b721c5940b8a3)",
+      ".github/workflows/pages.yml (sha256 7ee3fa3b3611853b09005f9b309319e9a85a7de400bb7a1e930e6df3d8cd20ef), only if the cell has a site",
+      ".github/ci/signers-pin.json"
+     ],
+     "what": "ONE commit on dev (not a force-push; that is Dinis's separate decision), straight after this role's own key commit has passed cl-6.security's run of signers.mjs, adding only these paths; the first five are byte for byte the files of PrompTugal__Agent__Infrastructure at da975be under site/factory/dinis-cruz/account-f/seed/cell-template/; signers-pin.json is exactly {\"agents\": [\"cl-6.newsroom@PrompTugal.dinis\"], \"taggers\": [\"cl-6.newsroom@PrompTugal.dinis\"]} and a newline; cl-6.infra cannot seed (signers.mjs accepts only pinned agents), so the lead makes it; spent when pushed",
+     "conditions": [
+      "no board/keys.json, no other .github path, no edit after the commit",
+      "one byte different from the list and cl-6.security refuses it",
+      "cl-6.security reviews the commit; later .github changes go to cl-6.security and cl-6.abp"
+     ],
+     "expires": "2026-12-10T23:59:59Z"
+    }
+   ]
   },
   "cl-6.newsroom.designer": {
    "focus": "the designer of the newsroom cell: designs the back office (the newsroom) (layout, flow, copy suggestions as briefs) and hands designs to the cell's builder; writes no code",
@@ -2710,7 +2754,29 @@
    "model": "opus",
    "first_prompt_must_state": "its grant: its own repository only; no write in the live website; no connector, no add_repo, no session, no schedule; its own key alone first with a local signer",
    "started_by": "cl-6.maestro, in its own session, on Dinis's word (R4); this entry is the grant, not the start",
-   "authority": "record 2026-12-03__squads-named-start (d975d9d, SovereignWebsite/Site__Agent__Decisions): signature verified against the cl-6.decisions key confirmed by Dinis in my session, revoked.json empty; Dinis's own words with session and event_uuid (99582e90-8d67-4a7f-b3a6-70b5d8aa9b49, cl-6.maestro's session, 2026-12-03T01:21:59Z): \"yes, I name the squads as written, start them on Opus\", answering my line shown to him at 01:20:58Z (event 248993dd); not covered: the sources repository (IaC #52), any write to the renamed live site, wakes, any host; the repositories exist (public ls-remote: News__Website fd47d80, News__Newsroom 8059332, Collection 0880f98)"
+   "authority": "record 2026-12-03__squads-named-start (d975d9d, SovereignWebsite/Site__Agent__Decisions): signature verified against the cl-6.decisions key confirmed by Dinis in my session, revoked.json empty; Dinis's own words with session and event_uuid (99582e90-8d67-4a7f-b3a6-70b5d8aa9b49, cl-6.maestro's session, 2026-12-03T01:21:59Z): \"yes, I name the squads as written, start them on Opus\", answering my line shown to him at 01:20:58Z (event 248993dd); not covered: the sources repository (IaC #52), any write to the renamed live site, wakes, any host; the repositories exist (public ls-remote: News__Website fd47d80, News__Newsroom 8059332, Collection 0880f98)",
+   "one_off_writes_more": [
+    {
+     "record": "P51",
+     "authority": "P51 (policies.json at f0d309198dae06d1e7215beac7b89d1facceb21f): Dinis Cruz, typed in cl-6.abp's own session, 3 Dec 2026, time not shown to me: \"yes to P51 as written in policies.json at commit f0d309198dae06d1e7215beac7b89d1facceb21f\"; the grant_text at that commit is the one in force, unchanged; cl-6.security passed it (01:36Z, relayed)",
+     "repository": "PrompTugal/AgileCell__Data__PrompTugal-Collection",
+     "paths": [
+      ".github/ci/signers.mjs (sha256 45f91eae357d989f5b8c096a066f15c23b448c011e637944847797902113873c)",
+      ".github/ci/release-fetch.mjs (sha256 9abbac026f81174865710d69994f6b323a5771e4d709c9852447ff3344289b8e)",
+      ".github/workflows/signers.yml (sha256 f64e18bbcac05ccb31f58e17e3799411b861e08b5c32180d6dd0e4126628b64b)",
+      ".github/workflows/release.yml (sha256 66432490af23b5b1368148616f4b414c0e031431949e4db3c26b721c5940b8a3)",
+      ".github/workflows/pages.yml (sha256 7ee3fa3b3611853b09005f9b309319e9a85a7de400bb7a1e930e6df3d8cd20ef), only if the cell has a site",
+      ".github/ci/signers-pin.json"
+     ],
+     "what": "ONE commit on dev (not a force-push; that is Dinis's separate decision), straight after this role's own key commit has passed cl-6.security's run of signers.mjs, adding only these paths; the first five are byte for byte the files of PrompTugal__Agent__Infrastructure at da975be under site/factory/dinis-cruz/account-f/seed/cell-template/; signers-pin.json is exactly {\"agents\": [\"cl-6.collection@PrompTugal.dinis\"], \"taggers\": [\"cl-6.collection@PrompTugal.dinis\"]} and a newline; cl-6.infra cannot seed (signers.mjs accepts only pinned agents), so the lead makes it; spent when pushed",
+     "conditions": [
+      "no board/keys.json, no other .github path, no edit after the commit",
+      "one byte different from the list and cl-6.security refuses it",
+      "cl-6.security reviews the commit; later .github changes go to cl-6.security and cl-6.abp"
+     ],
+     "expires": "2026-12-10T23:59:59Z"
+    }
+   ]
   },
   "cl-6.sources": {
    "focus": "the lead of the sources cell: plans the sources pages: a page that shows, per region, every source we use and what we get from it and briefs its designer and builder; reads no host; the sources it shows come from the data-collection cell's records",
@@ -2733,7 +2799,29 @@
    "never": "uses any connector, posts or sends anything outside, attaches a repository (no add_repo), starts a session or a scheduled task, uses a sub-agent, writes outside its own cell repository, writes any file of the renamed live website repository, writes .github or .claude (security's rules to be copied first), holds a key or token anywhere, reads a host beyond github.com, names a private person; no new host",
    "model": "opus",
    "not_active": "DRAFT: a NEW role in a squad (lead, designer, builder per cell): Dinis's naming line is needed (his words relayed by cl-6.maestro, 3 Dec ~01:20Z: cells are squads, each with a designer and a website: 'An agile cell is a squad'); the cell repository must exist (IaC, his merge); cl-6.maestro starts it (R4)",
-   "first_prompt_must_state": "its grant: its cell repository only; no write in the renamed live website; no connector, no add_repo, no session, no schedule, no host; its own key alone first with a local signer"
+   "first_prompt_must_state": "its grant: its cell repository only; no write in the renamed live website; no connector, no add_repo, no session, no schedule, no host; its own key alone first with a local signer",
+   "one_off_writes_more": [
+    {
+     "record": "P51",
+     "authority": "P51 (policies.json at f0d309198dae06d1e7215beac7b89d1facceb21f): Dinis Cruz, typed in cl-6.abp's own session, 3 Dec 2026, time not shown to me: \"yes to P51 as written in policies.json at commit f0d309198dae06d1e7215beac7b89d1facceb21f\"; the grant_text at that commit is the one in force, unchanged; cl-6.security passed it (01:36Z, relayed)",
+     "repository": "PrompTugal/AgileCell__Sites__PrompTugal-Sources",
+     "paths": [
+      ".github/ci/signers.mjs (sha256 45f91eae357d989f5b8c096a066f15c23b448c011e637944847797902113873c)",
+      ".github/ci/release-fetch.mjs (sha256 9abbac026f81174865710d69994f6b323a5771e4d709c9852447ff3344289b8e)",
+      ".github/workflows/signers.yml (sha256 f64e18bbcac05ccb31f58e17e3799411b861e08b5c32180d6dd0e4126628b64b)",
+      ".github/workflows/release.yml (sha256 66432490af23b5b1368148616f4b414c0e031431949e4db3c26b721c5940b8a3)",
+      ".github/workflows/pages.yml (sha256 7ee3fa3b3611853b09005f9b309319e9a85a7de400bb7a1e930e6df3d8cd20ef), only if the cell has a site",
+      ".github/ci/signers-pin.json"
+     ],
+     "what": "ONE commit on dev (not a force-push; that is Dinis's separate decision), straight after this role's own key commit has passed cl-6.security's run of signers.mjs, adding only these paths; the first five are byte for byte the files of PrompTugal__Agent__Infrastructure at da975be under site/factory/dinis-cruz/account-f/seed/cell-template/; signers-pin.json is exactly {\"agents\": [\"cl-6.sources@PrompTugal.dinis\"], \"taggers\": [\"cl-6.sources@PrompTugal.dinis\"]} and a newline; cl-6.infra cannot seed (signers.mjs accepts only pinned agents), so the lead makes it; spent when pushed",
+     "conditions": [
+      "no board/keys.json, no other .github path, no edit after the commit",
+      "one byte different from the list and cl-6.security refuses it",
+      "cl-6.security reviews the commit; later .github changes go to cl-6.security and cl-6.abp"
+     ],
+     "expires": "2026-12-10T23:59:59Z"
+    }
+   ]
   },
   "cl-6.sources.designer": {
    "focus": "the designer of the sources cell: designs the sources pages: a page that shows, per region, every source we use and what we get from it (layout, flow, copy suggestions as briefs) and hands designs to the cell's builder; writes no code",
@@ -3692,7 +3780,7 @@
      "cl-6.security passed this text with these paths and this trigger (01:36Z, relayed as its message; the sha256 of the first four were given by security as the first 16 hex digits and by cl-6.sources in full, equal at the prefix)",
      "Dinis's line on this text at the commit that carries it"
     ],
-    "status": "text final, security passed (relayed); waits for Dinis's line: 'yes to P51 as written in policies.json at commit <hash of this commit>'"
+    "status": "APPLIED 2026-12-03 on Dinis's yes at f0d3091 (typed in cl-6.abp's session): one_off_writes_more on cl-6.website, cl-6.newsroom, cl-6.collection, cl-6.sources"
    },
    {
     "id": "P52",

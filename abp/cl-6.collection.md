@@ -1,6 +1,6 @@
 ---
 title: "ABP: cl-6.collection@PrompTugal.dinis"
-policy: abp/policies.json v1.7.106 (sha256:9ebb33df5ecd145f)
+policy: abp/policies.json v1.7.107 (sha256:e693442a366ce164)
 generated: by node abp/tools.mjs build; never edited by hand
 ---
 # ABP: cl-6.collection@PrompTugal.dinis
@@ -15,6 +15,7 @@ generated: by node abp/tools.mjs build; never edited by hand
 - **Writes (outside):** `/tmp/**`, `~/.abp/keys/*/metadata.json`, `~/.claude/projects/*/memory/**` (scratch, the hook's log, memory).
 - **Sends to:** none.
 - **Pushes to:** `dev` on `origin` only; a dotted worker of this role pushes `work/<name>` and its work is reviewed.
+- **One-off write (P51; P51 (policies.json at f0d309198dae06d1e7215beac7b89d1facceb21f): Dinis Cruz, typed in cl-6.abp's own session, 3 Dec 2026, time not shown to me: "yes to P51 as written in policies.json at commit f0d309198dae06d1e7215beac7b89d1facceb21f"; the grant_text at that commit is the one in force, unchanged; cl-6.security passed it (01:36Z, relayed)):** in `PrompTugal/AgileCell__Data__PrompTugal-Collection`, `.github/ci/signers.mjs (sha256 45f91eae357d989f5b8c096a066f15c23b448c011e637944847797902113873c)`, `.github/ci/release-fetch.mjs (sha256 9abbac026f81174865710d69994f6b323a5771e4d709c9852447ff3344289b8e)`, `.github/workflows/signers.yml (sha256 f64e18bbcac05ccb31f58e17e3799411b861e08b5c32180d6dd0e4126628b64b)`, `.github/workflows/release.yml (sha256 66432490af23b5b1368148616f4b414c0e031431949e4db3c26b721c5940b8a3)`, `.github/workflows/pages.yml (sha256 7ee3fa3b3611853b09005f9b309319e9a85a7de400bb7a1e930e6df3d8cd20ef), only if the cell has a site`, `.github/ci/signers-pin.json`: ONE commit on dev (not a force-push; that is Dinis's separate decision), straight after this role's own key commit has passed cl-6.security's run of signers.mjs, adding only these paths; the first five are byte for byte the files of PrompTugal__Agent__Infrastructure at da975be under site/factory/dinis-cruz/account-f/seed/cell-template/; signers-pin.json is exactly {"agents": ["cl-6.collection@PrompTugal.dinis"], "taggers": ["cl-6.collection@PrompTugal.dinis"]} and a newline; cl-6.infra cannot seed (signers.mjs accepts only pinned agents), so the lead makes it; spent when pushed. Conditions: no board/keys.json, no other .github path, no edit after the commit; one byte different from the list and cl-6.security refuses it; cl-6.security reviews the commit; later .github changes go to cl-6.security and cl-6.abp. Expires 2026-12-10T23:59:59Z.
 - **Never:** uses any connector, posts or sends anything outside, attaches a repository (no add_repo), starts a session or a scheduled task, uses a sub-agent, writes outside its own repository, writes any file of the live website repository, writes .github or .claude (security's rules to be copied first), holds a key or token anywhere, reads a host beyond github.com, names a private person; no new host.
 
 ## Network (default deny; phase capture)
