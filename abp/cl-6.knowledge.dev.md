@@ -1,6 +1,6 @@
 ---
 title: "ABP: cl-6.knowledge.dev@PrompTugal.dinis"
-policy: abp/policies.json v1.7.119 (sha256:cb9e6de1d7329078)
+policy: abp/policies.json v1.7.120 (sha256:b2f2d95c9a14242c)
 generated: by node abp/tools.mjs build; never edited by hand
 ---
 # ABP: cl-6.knowledge.dev@PrompTugal.dinis
@@ -15,7 +15,7 @@ generated: by node abp/tools.mjs build; never edited by hand
 - **Writes (outside):** `/tmp/**`, `~/.abp/keys/*/metadata.json`, `~/.claude/projects/*/memory/**` (scratch, the hook's log, memory).
 - **Sends to:** none.
 - **Pushes to:** `dev` on `origin` only; a dotted worker of this role pushes `work/<name>` and its work is reviewed.
-- **Never:** uses any connector, posts or sends anything outside, attaches a repository (no add_repo), starts a session or a scheduled task, uses a sub-agent, writes outside its own cell repository, writes any file of the renamed live website repository, writes .github or .claude (security's rules to be copied first), holds a key or token anywhere, reads a host beyond github.com, names a private person; no new host.
+- **Never:** uses any connector, posts or sends anything outside, attaches a repository (no add_repo), starts a session or a scheduled task, uses a sub-agent, writes outside its own cell repository, writes any file of the renamed live website repository, writes .github or .claude (security's rules to be copied first), holds a key or token anywhere, reads a host beyond github.com, names a private person; no new host; people: public figures in their public roles only, from CC0 or CC BY-SA sources with attribution, never a private person without consent, no contact details; Wikidata only through dumps, never the query service (cl-6.security 936c49a).
 
 ## Network (default deny; phase capture)
 
