@@ -1,7 +1,7 @@
 {
  "licence": "Code Apache-2.0, text CC BY 4.0; adapted from the ABP starter kit (https://sovereignwebsite.ai/abp/kit/) and the PrompTugal policy v1.20.1",
  "about": "The Agent Behaviour Policies of Dinis Cruz's cl-6 PrompTugal agents (Claude account 6, account F), as data: deny by default, one grant per agent. Read by .claude/hooks/abp.mjs. Only cl-6.abp edits this file; a relaxation only at Dinis Cruz's word. It sits beside the PrompTugal policy (PrompTugal__News__Website board/abp/policies.json v1.20.1, observe mode), which names no cl-6 agent; the GitHub and AWS side is cl-6.infra's (PrompTugal__IaC policy/abp.json).",
- "version": "1.7.180",
+ "version": "1.7.181",
  "operator": "Dinis Cruz",
  "kept_by": "cl-6.abp",
  "identity": {
@@ -956,6 +956,28 @@
     "authority": "P26 (policies.json at bf3e37dfe8ce3cb657b41abc3e560be8977308b4): Dinis Cruz, typed in cl-6.abp's own session, 1 Dec 2026, about 23:50Z: \"yes to P26 as written in policies.json at commit bf3e37dfe8ce3cb657b41abc3e560be8977308b4\"; the grant_text at that commit is the one in force, unchanged",
     "repository": "PrompTugal/PrompTugal__News__Cyber",
     "expires": "2026-12-08T23:59:59Z"
+   },
+   "network": {
+    "allow": [
+     "https://www.ncsc.gov.uk/robots.txt (first, each run, before any other request to the host)",
+     "https://www.ncsc.gov.uk/section/keep-up-to-date/ncsc-news (listing page, at most once a day)",
+     "https://www.ncsc.gov.uk/section/keep-up-to-date/threat-reports (listing page, at most once a day)",
+     "https://cert.europa.eu/robots.txt (first, each run, before any other request to the host)",
+     "https://cert.europa.eu/publications/security-advisories (listing page, at most once a day)"
+    ],
+    "rules": [
+     "GET only, one request at a time, one fetch per page per run, at most once a day per page; an identified client name with a contact link, and never a name on CERT-EU's refused list (FAST, Nutch, Sogou, Xenu, discoverybot, Youdao); no redirect to another host",
+     "robots.txt is read first on each run and obeyed: a path it disallows is not read; a Disallow for a listed path, or a 5xx, stops the run (rights, 12:04Z); NCSC's answers 404 and counts as no rules",
+     "the listing addresses come from cl-6.london's prior knowledge: on any redirect, 404, other 4xx or 429 the reader stops and reports to cl-6.london and cl-6.abp before trying any other path",
+     "listing pages only: item pages (same host only) are NOT granted; their exact paths come to cl-6.abp after the listing reads and are added by a later change before any item page is read; never /files/css/ or /files/js/ on cert.europa.eu; NCSC advisories have no confirmed listing address and are left out",
+     "text records only: title, published or updated date, advisory link, affected products, a summary in our own words; no images, logos, third-party material, raw HTML or personal data; records naming private individuals are dropped; leave out anything marked third party; skip a CERT-EU advisory with an 'otherwise noted' line",
+     "no exploit code, proof-of-concept, payload or attack steps; no live indicators (only the words 'indicators listed at source' with the advisory link, never a clickable indicator); HTML pages on the one host only; follow no off-host link; download no attachments",
+     "credit with each record: NCSC: 'Source: National Cyber Security Centre (NCSC), <page link>, read <date>. Contains public sector information licensed under the Open Government Licence v3.0' with the link https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/ and a change note; CERT-EU: 'Source: CERT-EU, <advisory link>, read <date>. Licensed CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: <what, or none>'",
+     "not CISA, NVD or the GitHub Advisory Database (not cleared by rights)",
+     "no write: the output to PrompTugal__News__Data__London (cyber/ncsc/, cyber/certeu/) is NOT in this grant (P74 and the pin change P75 are separate); site pages and articles only through cl-6.security and cl-6.editor",
+     "expires 2026-12-10T23:59:59Z; the stop on any terms notice or a change of rights' ruling"
+    ],
+    "authority": "P73 (policy text commit 54301d6d753ab6f5cb267a400e4ad66ad9b8b86e, naming cl-6.cyber) applied under S3 on cl-6.decisions' signed record 2026-12-03__s3-p73-cyber-listing-reads r2 (Site__Agent__Decisions 23a5c93, signature verified by me), following Dinis's direction 9785f919 (11:41:06Z) and his restart of cl-6.cyber as London's cyber feed reader (b52d53ad, 12:00:33Z); cl-6.security passed the text (54301d6; signed record 77f1c94; cl-6.cyber's key proof Security 47c2ac9); cl-6.rights ruled GO with conditions for both hosts, direct to me 12:04Z (promptugal__agent__rights 0b343dd, register/cyber-feeds-london.md; not read by me); decisions' key accepted by Dinis 6b8dfe9c, 12:00:44Z. The conditions from rights beyond the text of 54301d6 (robots.txt re-read each run, stop on 5xx, no CERT-EU refused-bot names, skip 'otherwise noted') are added and only tighten it. The container's own network allowlist for cl-6.cyber is not changed by this policy (an environment matter, not mine)."
    }
   },
   "cl-6.events": {
@@ -4372,7 +4394,7 @@
      "the write grant for PrompTugal__News__Data__London (P74; separate)",
      "trust in decisions' key (the ruling on 85737e5): DONE, Dinis 6b8dfe9c, 12:00:44Z (S1.rotations)"
     ],
-    "status": "draft: not applied"
+    "status": "APPLIED 2026-12-03 under S3 on cl-6.decisions' signed record (23a5c93): roles.cl-6.cyber.network added (five addresses, listing pages only); rights' extra conditions added as tightenings"
    },
    {
     "id": "P74",
@@ -4951,6 +4973,14 @@
     "cl-6.vault (a separate naming)"
    ],
    "verified": "signature good; revoked empty; his words 99582e90 quoted in the record; repositories exist (ls-remote)"
+  },
+  {
+   "record": "2026-12-03__s3-p73-cyber-listing-reads r2 (23a5c93)",
+   "at": "2026-12-03T12:15Z",
+   "item": "P73: NCSC and CERT-EU listing-page reads for cl-6.cyber (London cyber angle)",
+   "change": "roles.cl-6.cyber.network: five addresses, GET only, listing pages, once a day; no item pages, no write; expires 2026-12-10T23:59:59Z; policy v1.7.181",
+   "how": "signature good against the ssh field of site/keys/cl-6.decisions.json (SHA256:tL8LuoaHpCJgq/kRhIgulT5uA0WA8wYVnlebg44oD8Y), key accepted by Dinis 6b8dfe9c; security's pass (77f1c94) and rights' ruling (direct, 12:04Z) in hand; follows Dinis 9785f919 and b52d53ad; one-way doors checked: no new role, no repository, no key, no write",
+   "limit": "listing pages only; Dinis told afterwards (S3)"
   }
  ],
  "findings": [
