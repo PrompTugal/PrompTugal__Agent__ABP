@@ -1,6 +1,6 @@
 ---
 title: "ABP: cl-6.higgsfield@PrompTugal.dinis"
-policy: abp/policies.json v1.7.144 (sha256:6dada236d8f0e55f)
+policy: abp/policies.json v1.7.145 (sha256:890768033d36aa43)
 generated: by node abp/tools.mjs build; never edited by hand
 ---
 # ABP: cl-6.higgsfield@PrompTugal.dinis
