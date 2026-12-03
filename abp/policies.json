@@ -1,7 +1,7 @@
 {
  "licence": "Code Apache-2.0, text CC BY 4.0; adapted from the ABP starter kit (https://sovereignwebsite.ai/abp/kit/) and the PrompTugal policy v1.20.1",
  "about": "The Agent Behaviour Policies of Dinis Cruz's cl-6 PrompTugal agents (Claude account 6, account F), as data: deny by default, one grant per agent. Read by .claude/hooks/abp.mjs. Only cl-6.abp edits this file; a relaxation only at Dinis Cruz's word. It sits beside the PrompTugal policy (PrompTugal__News__Website board/abp/policies.json v1.20.1, observe mode), which names no cl-6 agent; the GitHub and AWS side is cl-6.infra's (PrompTugal__IaC policy/abp.json).",
- "version": "1.7.104",
+ "version": "1.7.105",
  "operator": "Dinis Cruz",
  "kept_by": "cl-6.abp",
  "identity": {
@@ -3686,7 +3686,7 @@
     "role": "cl-6.website, cl-6.newsroom, cl-6.collection, cl-6.sources",
     "proposal": "one-off write: one seed commit per lead repository, only if cl-6.infra is unreachable",
     "grant_text": "DRAFT, paths missing: each of the four leads may make ONE commit on its own home repository (PrompTugal__News__Website, PrompTugal__News__Newsroom, AgileCell__Data__PrompTugal-Collection, AgileCell__Sites__PrompTugal-Sources), after its own key commit, adding only the five CI files copied byte for byte from PrompTugal__Agent__Infrastructure at da975be and .github/ci/signers-pin.json naming that lead, at the exact paths cl-6.security gives (not yet sent to me), and only when cl-6.infra has not added the seed within the time cl-6.security names; cl-6.security reviews the commit; spent after the commit; expires 2026-12-10T23:59:59Z.",
-    "evidence": "cl-6.maestro, relayed 01:32Z (data): cl-6.security (S30, Ea7a477) asks for the grant 'exactly as for cl-6.london'. Record 2026-12-03__back-office-split-and-seeding (signature verified by me; Dinis's 'use your order, and merge #52' 01:25:10Z and 'Yes. Use that order, but just make sure that the whole thing doesn't grind to a halt', 01:26:04Z, as read by cl-6.decisions) holds cl-6.infra's order: infra adds the seed, 'or the lead does if cl-6.infra is unreachable'. cl-6.decisions did not read the order's text. cl-6.london's earlier seed (a50d059, 2 Dec) was a FINDING I logged, not a grant of mine",
+    "evidence": "cl-6.maestro, relayed 01:32Z (data): cl-6.security (S30, Ea7a477) asks for the grant 'exactly as for cl-6.london'. Record 2026-12-03__back-office-split-and-seeding (signature verified by me; Dinis's 'use your order, and merge #52' 01:25:10Z and 'Yes. Use that order, but just make sure that the whole thing doesn't grind to a halt', 01:26:04Z, as read by cl-6.decisions) holds cl-6.infra's order: infra adds the seed, 'or the lead does if cl-6.infra is unreachable'. cl-6.decisions did not read the order's text. cl-6.london's earlier seed (a50d059, 2 Dec) was a FINDING I logged, not a grant of mine. cl-6.sources reported (01:36Z, data, not read by me) its seed commit b102b10 (parent 5888a6f, its key commit) in PrompTugal/AgileCell__Sites__PrompTugal-Sources adding six files: .github/ci/signers.mjs 45f91eae357d989f5b8c096a066f15c23b448c011e637944847797902113873c; .github/ci/release-fetch.mjs 9abbac026f81174865710d69994f6b323a5771e4d709c9852447ff3344289b8e; .github/workflows/signers.yml f64e18bbcac05ccb31f58e17e3799411b861e08b5c32180d6dd0e4126628b64b; .github/workflows/release.yml 66432490af23b5b1368148616f4b414c0e031431949e4db3c26b721c5940b8a3; .github/workflows/pages.yml 7ee3fa3b3611853b09005f9b309319e9a85a7de400bb7a1e930e6df3d8cd20ef; .github/ci/signers-pin.json 8af4b7a35a31ffd8b6a90b503d3bd573b11c09189578d4ebaa5c54f7a2a56cfb; the first five byte copies of PrompTugal__Agent__Infrastructure da975be site/factory/dinis-cruz/account-f/seed/cell-template/<same path>. cl-6.security must confirm that list against da975be (I have not read that repository) and name the paths for the other three leads",
     "would_change": "each lead's writes by .github/** and one signers pin: a write into a path the generated ABPs and the hook keep protected, so it is a widening of KIND (code and CI write), which S2 does not let me apply on my own. Dinis's order covers it only in the clause 'or the lead does if cl-6.infra is unreachable', which has not happened",
     "conditions": [
      "cl-6.security names the exact five paths, the signers-pin.json path and the time after which infra counts as unreachable",
@@ -3707,6 +3707,20 @@
      "cl-6.rights reads sgit.ai's terms or licence page and rules (agents are invited to read by its own llms.txt)",
      "cl-6.security passes the text",
      "cl-6.vault confirms it does not need the pypi route once it has read sgit.ai/api/llms.txt"
+    ],
+    "status": "draft: not applied"
+   },
+   {
+    "id": "P53",
+    "since": "2026-12-03",
+    "role": "cl-6.library",
+    "proposal": "widen the existing role: it owns the Library, the catalogue of every source we may copy under the licence rule; a fresh session on Opus, own homes only",
+    "grant_text": "cl-6.library@PrompTugal.dinis keeps its two repositories (PrompTugal__Agent__Library, home; PrompTugal__News__Library) and its writes, and adds catalogue/** and howto/** in its own repositories: the Library is the catalogue of every source we may copy under the licence rule (record fef7820): each item with its URL, read date, sha256, text, screenshot reference and licence; it publishes catalogue JSON from its repository; it works with cl-6.vault (the vault keys are not its), cl-6.collection (what comes in) and cl-6.sources (the per-region view) by messages. Model opus. It holds no vault key, makes no network request beyond github.com until a network proposal by exact URL is in force, uses no add_repo (the P26 add_repo_once and its connector are removed from the role), and lists an item only if its terms allow copying and distribution; no private person, no personal data. Takes effect on a signed record or Dinis's line naming the widened role and the fresh start.",
+    "evidence": "cl-6.maestro, relayed 01:35Z (data): Dinis in the maestro's session (about 01:38Z as reported, a time later than the relay; I have not seen the words): 'Yes, call it a library ... it makes complete sense for that to be the library of all this. We're just expanding the breach, right? And the definition and the reach of that agent.' cl-6.decisions is recording it. The maestro reports the current successor session (session_016CrbJLchHc3pZTHYudmg4D) is stuck on a P26 add_repo, and proposes a fresh Opus session with its own home only",
+    "would_change": "cl-6.library's focus, writes (by catalogue/** and howto/**), model (sonnet to opus) and connectors (add_repo removed): a tightening of the connector, a widening of focus within the same repositories; no host, no key. The refresh (a new session) is a start: it needs the signed record and the maestro starts it (R4)",
+    "conditions": [
+     "cl-6.decisions' signed record naming the widened role and the fresh session",
+     "cl-6.security's pass on the text"
     ],
     "status": "draft: not applied"
    }
