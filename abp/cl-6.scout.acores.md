@@ -1,6 +1,6 @@
 ---
 title: "ABP: cl-6.scout.acores@PrompTugal.dinis"
-policy: abp/policies.json v1.7.201 (sha256:cf7559f1c738b79e)
+policy: abp/policies.json v1.7.202 (sha256:98e22199ba9ee114)
 generated: by node abp/tools.mjs build; never edited by hand
 ---
 # ABP: cl-6.scout.acores@PrompTugal.dinis
