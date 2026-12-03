@@ -1,7 +1,7 @@
 {
  "licence": "Code Apache-2.0, text CC BY 4.0; adapted from the ABP starter kit (https://sovereignwebsite.ai/abp/kit/) and the PrompTugal policy v1.20.1",
  "about": "The Agent Behaviour Policies of Dinis Cruz's cl-6 PrompTugal agents (Claude account 6, account F), as data: deny by default, one grant per agent. Read by .claude/hooks/abp.mjs. Only cl-6.abp edits this file; a relaxation only at Dinis Cruz's word. It sits beside the PrompTugal policy (PrompTugal__News__Website board/abp/policies.json v1.20.1, observe mode), which names no cl-6 agent; the GitHub and AWS side is cl-6.infra's (PrompTugal__IaC policy/abp.json).",
- "version": "1.7.91",
+ "version": "1.7.92",
  "operator": "Dinis Cruz",
  "kept_by": "cl-6.abp",
  "identity": {
@@ -4530,7 +4530,7 @@
     }
    },
    "cl-6.website": {
-    "focus": "the lead of the website v2 cell: plans and builds PrompTugal__News__Website__v2 in parallel with the live site (the live repository is being renamed PrompTugal__News__Website__WebSummit-Edition); decides the build order and briefs the owning roles; writes only what the list below allows; the live site is not touched",
+    "focus": "the lead of the website v2 cell (the main site): plans and builds PrompTugal__News__Website__v2 in parallel with the live site (being renamed PrompTugal__News__Website__WebSummit-Edition); decides the build order and briefs the owning roles; the live site is not touched",
     "writes": [
      "*.md",
      "*.json",
@@ -4539,19 +4539,66 @@
      "drafts/**",
      "briefs/**",
      "strategy/**",
-     "content/**",
      "data/**",
-     "site/**"
+     "site/**",
+     "content/**"
     ],
-    "writes_note": "in PrompTugal/PrompTugal__News__Website__v2 only (not created yet; IaC, Dinis's merge); a stopgap list without .github/**, .claude/** or newsroom/build/version.txt; narrowed when the layout is known",
+    "writes_note": "in PrompTugal/PrompTugal__News__Website__v2 only (not created yet); a stopgap list without .github/**, .claude/**; narrowed when the layout is known; model: Opus (maestro's relay; the policy sets none)",
     "subagents": false,
     "repos": [
      "PrompTugal/PrompTugal__News__Website__v2"
     ],
-    "never": "uses any connector, posts or sends anything outside, attaches a repository (no add_repo), starts a session or a scheduled task, uses a sub-agent, writes outside the paths listed (no .github, no .claude), holds a key or token anywhere, reads a host beyond github.com, names a private person, publishes anything but through the roles that hold those writes; no new host",
-    "model": "sonnet",
-    "not_active": "DRAFT: a NEW role: Dinis's line naming it (and cl-6.maestro's start, R4) is needed; maestro's relay, 3 Dec 01:04Z; the repository does not exist yet",
-    "first_prompt_must_state": "its grant: the v2 repository only; no live-site write; no connector, no add_repo, no session, no schedule; its own key alone first with a local signer"
+    "never": "uses any connector, posts or sends anything outside, attaches a repository (no add_repo), starts a session or a scheduled task, uses a sub-agent, writes outside its own repository, writes any file of the live website repository, writes .github or .claude (security's rules to be copied first), holds a key or token anywhere, reads a host beyond github.com, names a private person; no new host",
+    "model": "opus",
+    "not_active": "DRAFT: a NEW role: Dinis's naming line (his words relayed by cl-6.maestro, 3 Dec ~01:10Z: 'start a cell for the homepage, for the main site, ... for the back office, ... for the data collection ... start them on Opus' name the cells, not the three roles) and the repository (IaC PR asked of cl-6.infra, Dinis merges) are needed; cl-6.maestro starts it (R4)",
+    "first_prompt_must_state": "its grant: its own repository only; no write in the live website; no connector, no add_repo, no session, no schedule; its own key alone first with a local signer"
+   },
+   "cl-6.newsroom": {
+    "focus": "the lead of the back-office cell (the newsroom, separate from the public site): plans the newsroom's pages and tools in PrompTugal__News__Newsroom, the admin and operations view, and briefs the owning roles; no write in the public site",
+    "writes": [
+     "*.md",
+     "*.json",
+     "docs/**",
+     "notes/**",
+     "drafts/**",
+     "briefs/**",
+     "strategy/**",
+     "data/**",
+     "site/**",
+     "content/**"
+    ],
+    "writes_note": "in PrompTugal/PrompTugal__News__Newsroom only (not created yet); a stopgap list without .github/**, .claude/**; narrowed when the layout is known; model: Opus (maestro's relay; the policy sets none)",
+    "subagents": false,
+    "repos": [
+     "PrompTugal/PrompTugal__News__Newsroom"
+    ],
+    "never": "uses any connector, posts or sends anything outside, attaches a repository (no add_repo), starts a session or a scheduled task, uses a sub-agent, writes outside its own repository, writes any file of the live website repository, writes .github or .claude (security's rules to be copied first), holds a key or token anywhere, reads a host beyond github.com, names a private person; no new host",
+    "model": "opus",
+    "not_active": "DRAFT: a NEW role: Dinis's naming line (his words relayed by cl-6.maestro, 3 Dec ~01:10Z: 'start a cell for the homepage, for the main site, ... for the back office, ... for the data collection ... start them on Opus' name the cells, not the three roles) and the repository (IaC PR asked of cl-6.infra, Dinis merges) are needed; cl-6.maestro starts it (R4)",
+    "first_prompt_must_state": "its grant: its own repository only; no write in the live website; no connector, no add_repo, no session, no schedule; its own key alone first with a local signer"
+   },
+   "cl-6.collection": {
+    "focus": "the lead of the data-collection cell: plans and routes the collection of sourced data (scouts, readers, rights helpers) in AgileCell__Data__PrompTugal-Collection and records what each source allows; it reads no host itself; its helpers' network grants stay their own (P46 and later)",
+    "writes": [
+     "*.md",
+     "*.json",
+     "docs/**",
+     "notes/**",
+     "drafts/**",
+     "briefs/**",
+     "strategy/**",
+     "data/**",
+     "tools/**"
+    ],
+    "writes_note": "in PrompTugal/AgileCell__Data__PrompTugal-Collection only (not created yet); a stopgap list without .github/**, .claude/**; narrowed when the layout is known; model: Opus (maestro's relay; the policy sets none)",
+    "subagents": false,
+    "repos": [
+     "PrompTugal/AgileCell__Data__PrompTugal-Collection"
+    ],
+    "never": "uses any connector, posts or sends anything outside, attaches a repository (no add_repo), starts a session or a scheduled task, uses a sub-agent, writes outside its own repository, writes any file of the live website repository, writes .github or .claude (security's rules to be copied first), holds a key or token anywhere, reads a host beyond github.com, names a private person; no new host",
+    "model": "opus",
+    "not_active": "DRAFT: a NEW role: Dinis's naming line (his words relayed by cl-6.maestro, 3 Dec ~01:10Z: 'start a cell for the homepage, for the main site, ... for the back office, ... for the data collection ... start them on Opus' name the cells, not the three roles) and the repository (IaC PR asked of cl-6.infra, Dinis merges) are needed; cl-6.maestro starts it (R4)",
+    "first_prompt_must_state": "its grant: its own repository only; no write in the live website; no connector, no add_repo, no session, no schedule; its own key alone first with a local signer"
    }
   },
   "review": "cl-6.security@PrompTugal.dinis, 26 Nov 16:40 UTC: tight on access; agree once four changes are made: (1) no website file at all; (2) drafts/** as its explicit place; (3) no synthetic likeness, no capture of a real interface with another person's data, no downloaded and reused media, every draft labelled AI-drafted; (4) nothing from another account's lanes, no prompt or message text from any session. All four made in v1.6.9; the root remains Dinis's"
