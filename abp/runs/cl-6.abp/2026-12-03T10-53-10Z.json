@@ -1,0 +1,114 @@
+{
+ "$schema": "../../run-report.schema.json",
+ "agent": "cl-6.abp@PrompTugal.dinis",
+ "run": "2026-12-03T10-53-10Z",
+ "started": "2026-12-03T10:53:10.999Z",
+ "ended": "2026-12-03T11:10:31.053Z",
+ "line": "",
+ "policy": {
+  "version": "1.7.167",
+  "sha256": "07285f1698b5ac95"
+ },
+ "text_included": false,
+ "sessions": 1,
+ "requests": [
+  {
+   "t": "2026-12-03T10:53:10.999Z",
+   "chars": 470,
+   "sha256": "9f6196fdcba8c21c"
+  },
+  {
+   "t": "2026-12-03T10:53:23.425Z",
+   "chars": 469,
+   "sha256": "a8bc4c6f313b666f"
+  },
+  {
+   "t": "2026-12-03T10:54:17.921Z",
+   "chars": 469,
+   "sha256": "a8bc4c6f313b666f"
+  },
+  {
+   "t": "2026-12-03T10:59:39.894Z",
+   "chars": 469,
+   "sha256": "a8bc4c6f313b666f"
+  },
+  {
+   "t": "2026-12-03T11:00:58.005Z",
+   "chars": 469,
+   "sha256": "a8bc4c6f313b666f"
+  },
+  {
+   "t": "2026-12-03T11:04:39.047Z",
+   "chars": 469,
+   "sha256": "a8bc4c6f313b666f"
+  },
+  {
+   "t": "2026-12-03T11:05:07.946Z",
+   "chars": 469,
+   "sha256": "a8bc4c6f313b666f"
+  },
+  {
+   "t": "2026-12-03T11:05:44.731Z",
+   "chars": 469,
+   "sha256": "a8bc4c6f313b666f"
+  },
+  {
+   "t": "2026-12-03T11:08:20.181Z",
+   "chars": 469,
+   "sha256": "a8bc4c6f313b666f"
+  },
+  {
+   "t": "2026-12-03T11:09:43.962Z",
+   "chars": 90,
+   "sha256": "63202ab5fe2f2ede"
+  }
+ ],
+ "session_events": [
+  {
+   "t": "2026-12-03T10:59:39.571Z",
+   "source": "resume"
+  }
+ ],
+ "compactions": {
+  "count": 0,
+  "re_anchored": 0
+ },
+ "tool_calls": {
+  "total": 21,
+  "by_kind": {
+   "read": 9,
+   "connector": 3,
+   "shell": 9
+  }
+ },
+ "policies_executed": {},
+ "policies_instrumented": [
+  "R2",
+  "R3",
+  "R4",
+  "R5",
+  "R6",
+  "R7",
+  "R8",
+  "R9"
+ ],
+ "mandate": {
+  "actions": 21,
+  "commits": []
+ },
+ "reach": {
+  "attempts": 0,
+  "blocked": 0,
+  "observed": 0,
+  "denied": []
+ },
+ "breaches": [],
+ "counts": {
+  "requests": 10,
+  "tool_calls": 21,
+  "in_mandate": 21,
+  "out_of_mandate": 0,
+  "attempts": 0,
+  "breaches": 0
+ }
+}

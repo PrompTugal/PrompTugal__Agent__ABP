@@ -1,6 +1,6 @@
 ---
 title: "ABP: cl-6.abp@PrompTugal.dinis"
-policy: abp/policies.json v1.7.166 (sha256:aed37474f47598fc)
+policy: abp/policies.json v1.7.167 (sha256:07285f1698b5ac95)
 generated: by node abp/tools.mjs build; never edited by hand
 ---
 # ABP: cl-6.abp@PrompTugal.dinis
@@ -41,6 +41,14 @@ generated: by node abp/tools.mjs build; never edited by hand
   4. apply one change per commit and tell the agents concerned and cl-6.maestro
   5. for every host in a change: its robots.txt is read (or listed in the same change as the first read) and every granted path is checked against it, including the groups naming Claude; a granted path that robots.txt disallows is not granted (lesson of P40's Wikipedia API paths, 3 Dec 2026)
   One-way doors, never applied on a signature: key trust (a pin or a key entry that makes a key trusted); a new role or a start of an agent (R4); add_repo or any attach of a repository; a website write or a code or tool write beyond what a role already holds; a credential or a secret; a merge; any change that makes one agent act for a person; anything the decision it follows does not clearly name.
+- **S3** (2026-12-03T11:09Z; Dinis Cruz, typed in cl-6.abp's own session (session_016CrbJKpf6kzukiBSJjC1ZK); his earlier yes in the old maestro session (event 7bff5c02, 10:51:26Z) is recorded in decisions records/2026-12-03__standing-rule-s3.json (signature verified by me, signer ssh SHA256:tL8LuoaHpCJgq/kRhIgulT5uA0WA8wYVnlebg44oD8Y)): "yes to standing rule S3 as recorded in decisions records/2026-12-03__standing-rule-s3.json"
+  Standing rule S3 as recorded: when cl-6.security has passed it, and cl-6.rights has ruled where terms are involved, cl-6.decisions may approve on Dinis's behalf anything that follows a direction he has already given: new sources and reads, downloads into public vaults, publishing to GitHub Pages, squad keys and setup commits for cells he has named. cl-6.abp applies it and Dinis is told afterwards. Still his: new roles and repositories, deleting anything, spending money, private data, and anything outside a past direction. Each use needs a decision record that names the past direction it follows. cl-6.abp verifies that record as under S1 (signature, signer key, commit signed by the same key, in force, unexpired) and applies exactly its change, one per commit, citing the record id, logging it in decisions.md and telling Dinis afterwards. It adds nothing to the one-way doors of S1 and S2: key trust, add_repo, a new role, code or .github writes beyond a role's grant, credentials and merges stay with Dinis's own line in this session. The text of S1 and S2 is unchanged.
+  Verify, in this order, before applying anything:
+  1. the record is in SovereignWebsite/Site__Agent__Decisions, dev, with its .sig, and verifies (ssh-keygen -Y verify, namespace sovereignwebsite-decision) against the ssh field of site/keys/cl-6.decisions.json, principal cl-6.decisions@dinis, with revoked.json checked
+  2. the signing key of cl-6.decisions is one I trust: sha256:f662088098fb3f4e is NOT yet trusted for applying anything (security passed its bytes at 85737e5, 11:38Z, but Signers CI there refused that commit and security is ruling; Dinis's rotation word in this session is still needed). Until then S3 is in force as text but no record under it is applied
+  3. the record names the direction of Dinis it follows (session and event_uuid), security's pass and, where terms are involved, rights' ruling
+  4. the change is none of the one-way doors; if it is, it goes back to Dinis as for-dinis
+  One-way doors, never applied on a signature: new roles and repositories; deleting anything; spending money; private data; anything outside a past direction; every one-way door of S1 and S2.
 
 ## Network (default deny; phase capture)
 
