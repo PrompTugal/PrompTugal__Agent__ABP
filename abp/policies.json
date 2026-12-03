@@ -1,7 +1,7 @@
 {
  "licence": "Code Apache-2.0, text CC BY 4.0; adapted from the ABP starter kit (https://sovereignwebsite.ai/abp/kit/) and the PrompTugal policy v1.20.1",
  "about": "The Agent Behaviour Policies of Dinis Cruz's cl-6 PrompTugal agents (Claude account 6, account F), as data: deny by default, one grant per agent. Read by .claude/hooks/abp.mjs. Only cl-6.abp edits this file; a relaxation only at Dinis Cruz's word. It sits beside the PrompTugal policy (PrompTugal__News__Website board/abp/policies.json v1.20.1, observe mode), which names no cl-6 agent; the GitHub and AWS side is cl-6.infra's (PrompTugal__IaC policy/abp.json).",
- "version": "1.7.133",
+ "version": "1.7.134",
  "operator": "Dinis Cruz",
  "kept_by": "cl-6.abp",
  "identity": {
@@ -814,7 +814,7 @@
    "model": "sonnet"
   },
   "cl-6.library": {
-   "focus": "the Library: the catalogue of every source we may copy under the licence rule (record 2026-12-03__the-library, 218c50f; library-in-place 6675375), each item with URL, read date, sha256, text, screenshot reference and licence; the library section; catalogue JSON and pages in PrompTugal__News__Library__WebSumit-Edition, kept and refactored in place (the Web Summit material frozen as the first collection); works by messages with cl-6.vault (keys are not its), cl-6.collection (what comes in) and cl-6.sources (the per-region view)",
+   "focus": "the Library: the catalogue of every source we may copy under the licence rule (record 2026-12-03__the-library, 218c50f; library-in-place 6675375), each item with URL, read date, sha256, text, screenshot reference and licence; the library section; catalogue JSON and pages in the new PrompTugal__News__Library (the catalogue of collections; the Web Summit edition PrompTugal__News__Library__WebSumit-Edition is frozen and read only as the first collection); works by messages with cl-6.vault (keys are not its), cl-6.collection (what comes in) and cl-6.sources (the per-region view)",
    "writes": [
     "src/**",
     "data/**",
@@ -828,7 +828,7 @@
    "key_branch": {
     "record": "2026-11-26__abp-p9 revision 2 (commit 1cefc01, SovereignWebsite/Site__Agent__Decisions)",
     "authority": "Dinis Cruz, typed in cl-6.abp's own session, 26 Nov 2026: \"yes to P9\"; the record lists the roles in order after the cl-6.data trial: signals, cyber, bulletins, events, library, live, videos, travel",
-    "repository": "PrompTugal/PrompTugal__News__Library__WebSumit-Edition",
+    "repository": "PrompTugal/PrompTugal__News__Library",
     "branch": "key/cl-6.library",
     "files": [
      "team/keys.json (only its own entry, adding or rotating)",
@@ -850,10 +850,10 @@
    "never": "writes outside its grant, uses a sub-agent, starts a session or a scheduled task, uses a connector, prints or commits a key or a token, names a private person, or publishes data whose licence is unclear",
    "repos": [
     "PrompTugal/PrompTugal__Agent__Library",
-    "PrompTugal/PrompTugal__News__Library__WebSumit-Edition"
+    "PrompTugal/PrompTugal__News__Library"
    ],
    "model": "opus",
-   "writes_note": "P53 (policies.json at the commit that carries it, applied 3 Dec 2026 under S2 on cl-6.decisions' signed record the-library, cl-6.security's pass 01:38Z and update 01:39Z): catalogue/** and howto/** added in its two repositories; add_repo and its once-grant removed; opus. Conditions: an item's text is published only where its licence permits redistribution, with the licence and attribution line beside it; screenshot references only, never screenshots in a public repository, never a person; no raw copy of an OUT or class B host (rights d77e0f4); catalogue JSON, pages, links and sha256 only, raw stays in vaults; no vault key; no host beyond github.com until a network proposal is in force; its first catalogue commit in PrompTugal__News__Library__WebSumit-Edition comes to cl-6.security before it is pushed; any release or publication workflow change goes to cl-6.security and cl-6.devops; 3 Dec 2026: re-pointed from PrompTugal__News__Library to PrompTugal__News__Library__WebSumit-Edition (Dinis's rename, IaC #56 merged 78fbf69, relayed by cl-6.maestro 02:37Z); the NEW empty PrompTugal__News__Library is held for a lead Dinis has not named and is not in this role's grant"
+   "writes_note": "P53 (policies.json at the commit that carries it, applied 3 Dec 2026 under S2 on cl-6.decisions' signed record the-library, cl-6.security's pass 01:38Z and update 01:39Z): catalogue/** and howto/** added in its two repositories; add_repo and its once-grant removed; opus. Conditions: an item's text is published only where its licence permits redistribution, with the licence and attribution line beside it; screenshot references only, never screenshots in a public repository, never a person; no raw copy of an OUT or class B host (rights d77e0f4); catalogue JSON, pages, links and sha256 only, raw stays in vaults; no vault key; no host beyond github.com until a network proposal is in force; its first catalogue commit in PrompTugal__News__Library__WebSumit-Edition comes to cl-6.security before it is pushed; any release or publication workflow change goes to cl-6.security and cl-6.devops; 3 Dec 2026: re-pointed from PrompTugal__News__Library to PrompTugal__News__Library__WebSumit-Edition (Dinis's rename, IaC #56 merged 78fbf69, relayed by cl-6.maestro 02:37Z); the NEW empty PrompTugal__News__Library is held for a lead Dinis has not named and is not in this role's grant; 3 Dec 2026, P61 part 1 (record 2026-12-03__new-library-refactor, 0889c53, signature verified; Dinis 60872fa5 at 02:51:37Z in cl-6.library's session): its repositories are PrompTugal__Agent__Library (home) and the NEW PrompTugal__News__Library (write, ordinary write list, no .github, no .claude); PrompTugal__News__Library__WebSumit-Edition is READ ONLY (removed from its repositories; it reads it as github.com files and writes nothing there); the .github seed commit (P61 part 2) is NOT in force until Dinis's line and security's pass"
   },
   "cl-6.signals": {
    "focus": "the signals section",
@@ -2489,6 +2489,21 @@
       "a later change to a pin is a new proposal"
      ],
      "expires": "2026-12-10T23:59:59Z"
+    },
+    {
+     "record": "P56",
+     "authority": "P56 (policies.json at 5b950f69d6ce2b31d857ee2120638b750b8c79ac, the form without the weekly schedule): Dinis Cruz's words 74132023 at 02:54:56Z (\"Yes, I approve them.\") and 1e08f080 at 02:55:28Z (\"Sorry, not the weekly rebuild. The build should happen every push.\") in cl-6.website's session, recorded by cl-6.decisions in the signed record 2026-12-03__p55-p56-website-publishing (0889c53, signature verified by me); cl-6.security's pass aa9aabe on the text with cron, and its 02:56Z word that the no-cron version narrows it and still passes (relayed); the 4f3b39e text with cron lines is NOT in force",
+     "repository": "PrompTugal/PrompTugal__News__Website",
+     "paths": [
+      ".github/workflows/pages.yml (changed from the da975be seed, only as the diff in P56 shows: build dist/ with node build/build.mjs and node build/check.mjs, upload only dist/; the on: block unchanged, push to dev only)"
+     ],
+     "what": "ONE commit on dev changing only .github/workflows/pages.yml as cl-6.website's 01:51Z diff shows (setup-node pinned 49933ea5288caeca8642d1e84afbd3f7d6820020, build and check steps, dist/ checked and uploaded, upload-pages-artifact pinned fc324d3547104276b827a68afc52ff2a11cc49c9, signers and deploy jobs unchanged), reviewed by cl-6.security before the push; spent when pushed; no schedule",
+     "conditions": [
+      "no cron or schedule lines; the on: block unchanged",
+      "build/build.mjs and build/check.mjs are those cl-6.security read (cl-6.website.dev 773dc0b)",
+      "any later change to a workflow file is a new proposal"
+     ],
+     "expires": "2026-12-10T23:59:59Z"
     }
    ]
   },
@@ -3899,7 +3914,7 @@
      "the workflow keeps the signers check ahead of deploy and the commit pin on the two actions",
      "Dinis's line on this text (with P55 if he wishes, but each by its own commit)"
     ],
-    "status": "cron lines DROPPED on Dinis's correction (relayed by cl-6.website, 02:56Z); security passed the earlier text with cron (aa9aabe), re-pass of the shorter text asked; waits for Dinis's line in my session or a signed record"
+    "status": "APPLIED 2026-12-03 without the schedule, on cl-6.decisions' signed record p55-p56-website-publishing (0889c53)"
    },
    {
     "id": "P57",
@@ -3972,7 +3987,7 @@
      "cl-6.security passes the text and confirms the six sha256",
      "Dinis's line on this text"
     ],
-    "status": "draft: not applied; until it is, cl-6.library's grant stays as in v1.7.129 (the renamed repository write, the new Library none)"
+    "status": "part 1 (the new Library write, Web Summit edition read only) APPLIED under S1 on the signed record new-library-refactor (0889c53); part 2 (the .github seed commit) NOT applied: needs security's pass and Dinis's line"
    }
   ]
  },
