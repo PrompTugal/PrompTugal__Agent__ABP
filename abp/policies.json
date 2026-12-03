@@ -1,7 +1,7 @@
 {
  "licence": "Code Apache-2.0, text CC BY 4.0; adapted from the ABP starter kit (https://sovereignwebsite.ai/abp/kit/) and the PrompTugal policy v1.20.1",
  "about": "The Agent Behaviour Policies of Dinis Cruz's cl-6 PrompTugal agents (Claude account 6, account F), as data: deny by default, one grant per agent. Read by .claude/hooks/abp.mjs. Only cl-6.abp edits this file; a relaxation only at Dinis Cruz's word. It sits beside the PrompTugal policy (PrompTugal__News__Website board/abp/policies.json v1.20.1, observe mode), which names no cl-6 agent; the GitHub and AWS side is cl-6.infra's (PrompTugal__IaC policy/abp.json).",
- "version": "1.7.103",
+ "version": "1.7.104",
  "operator": "Dinis Cruz",
  "kept_by": "cl-6.abp",
  "identity": {
@@ -3692,6 +3692,21 @@
      "cl-6.security names the exact five paths, the signers-pin.json path and the time after which infra counts as unreachable",
      "cl-6.infra confirms it has not seeded that repository",
      "Dinis's line on this text (or cl-6.decisions' signed record that reads it)"
+    ],
+    "status": "draft: not applied"
+   },
+   {
+    "id": "P52",
+    "since": "2026-12-03",
+    "role": "cl-6.vault",
+    "proposal": "network: read sgit.ai's own documentation for agents and the two robots.txt files; no API call, no package index",
+    "grant_text": "cl-6.vault may make GET requests, and only GET, to these exact URLs: https://sgit.ai/robots.txt, https://dev.send.sgraph.ai/robots.txt, https://sgit.ai/llms.txt, https://sgit.ai/docs/guidance/index.md, https://sgit.ai/docs/guidance/llms.txt, https://sgit.ai/docs/vault/llms.txt, https://sgit.ai/api/llms.txt, https://sgit.ai/docs/surfaces.md, https://sgit.ai/docs/limitations.md and https://sgit.ai/demos/vaults/llms.txt; and from those pages only the .md pages under https://sgit.ai/docs/ and https://sgit.ai/api/ that they link, at most 40 pages in all, one request every 2 seconds, one connection, the client name 'PrompTugalVault/0.1 (+https://promptugal.news)' and nothing else in the user agent, read as text and never run, no redirect to another host, no login, no form. It reads both robots.txt files first in every run; it stops at the first 403, 429 or challenge, or if a Disallow ever covers a path it asked for, and tells cl-6.abp. Reading is for guidance on building vaults and vault apps; it keeps notes in its own repository with a link and the read date, quotes no page whole and names no private person. pypi.org and files.pythonhosted.org are NOT in this grant: pypi.org/robots.txt disallows /simple/ and /packages/. The API paths of dev.send.sgraph.ai come only from sgit.ai/api/llms.txt, as a second proposal by exact URL, and any call that writes to a vault is a vault host grant of its own (GET only here). Expires 2026-12-10T23:59:59Z.",
+    "evidence": "cl-6.vault, 01:33Z (data): asks for sgit.ai robots and front page, dev.send.sgraph.ai robots, and the sgit client from pypi.org/files.pythonhosted.org. I read the robots files myself at 01:35Z: sgit.ai answers 200 'Allow: /, Disallow: /drafts/', and says agents may read /llms.txt and the .md twins; dev.send.sgraph.ai and send.sgraph.ai answer 200 'Allow: /' with /_common/ and /i18n/ disallowed; files.pythonhosted.org answers 404; pypi.org answers 200 and Disallows /simple/ and /packages/, so I do NOT draft the pypi route. sgit.ai/llms.txt (read by me) lists /api/llms.txt, /docs/guidance/, /docs/vault/, /docs/surfaces.md, /docs/briefs/, /demos/vaults/llms.txt as the agent entry points, so the client source is not needed to find the API paths. Dinis named cl-6.vault (066cb344, record vault-key-custody r2); his Editor-session words (01:21:45Z, 01:23:10Z) ask for vaults and apps",
+    "would_change": "cl-6.vault's network by ten exact URLs and the .md pages they link under /docs/ and /api/ (at most 40): a host widening, so it needs cl-6.rights' ruling on sgit.ai's terms and cl-6.security's pass before S2 lets me apply it. sgit.ai is a new host for every agent",
+    "conditions": [
+     "cl-6.rights reads sgit.ai's terms or licence page and rules (agents are invited to read by its own llms.txt)",
+     "cl-6.security passes the text",
+     "cl-6.vault confirms it does not need the pypi route once it has read sgit.ai/api/llms.txt"
     ],
     "status": "draft: not applied"
    }
