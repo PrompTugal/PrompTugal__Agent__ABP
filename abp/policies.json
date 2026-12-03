@@ -1,7 +1,7 @@
 {
  "licence": "Code Apache-2.0, text CC BY 4.0; adapted from the ABP starter kit (https://sovereignwebsite.ai/abp/kit/) and the PrompTugal policy v1.20.1",
  "about": "The Agent Behaviour Policies of Dinis Cruz's cl-6 PrompTugal agents (Claude account 6, account F), as data: deny by default, one grant per agent. Read by .claude/hooks/abp.mjs. Only cl-6.abp edits this file; a relaxation only at Dinis Cruz's word. It sits beside the PrompTugal policy (PrompTugal__News__Website board/abp/policies.json v1.20.1, observe mode), which names no cl-6 agent; the GitHub and AWS side is cl-6.infra's (PrompTugal__IaC policy/abp.json).",
- "version": "1.7.178",
+ "version": "1.7.179",
  "operator": "Dinis Cruz",
  "kept_by": "cl-6.abp",
  "identity": {
@@ -4443,11 +4443,12 @@
    },
    "rotations": [
     {
-     "at": "2026-12-03T11:55Z",
+     "at": "2026-12-03T12:00:44Z",
      "from": "Dinis Cruz, typed in cl-6.abp's own session (session_016CrbJKpf6kzukiBSJjC1ZK)",
      "words": "accept the refused key commit 85737e5 (verified by cl-6.security: self-signed, session a child of the maestro's), as on 1 Dec (2c51e10); no dev rewrite",
      "effect": "cl-6.decisions' signing key sha256:f662088098fb3f4e (ssh SHA256:tL8LuoaHpCJgq/kRhIgulT5uA0WA8wYVnlebg44oD8Y), published in Site__Agent__Decisions at 85737e5, is trusted to sign decision records for S1 and S3. I recomputed its fingerprints from site/keys/cl-6.decisions.json: the bundle signing key gives f662088098fb3f4e and the ssh line gives tL8LuoaHpCJgq... (both equal the file's fields); no revoked.json exists there. It replaces sha256:2c3824641f5b8470 as the root of that chain, as on 1 Dec. It widens no one-way door, relaxes nothing, and does not trust any other key. Records signed by older decisions keys still need their own key to verify.",
-     "verified_by": "cl-6.security, direct 11:38Z: bytes, self-signature, key proof, session a child of the maestro's; Signers CI refused that one commit and nothing deployed"
+     "verified_by": "cl-6.security, direct 11:38Z: bytes, self-signature, key proof, session a child of the maestro's; Signers CI refused that one commit and nothing deployed",
+     "event": "6b8dfe9c (read at source by cl-6.decisions; record 2026-12-03__accept-key-commit-85737e5); my first entry said 11:55Z, an estimate: corrected"
     }
    ]
   },
