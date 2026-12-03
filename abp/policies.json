@@ -1,7 +1,7 @@
 {
  "licence": "Code Apache-2.0, text CC BY 4.0; adapted from the ABP starter kit (https://sovereignwebsite.ai/abp/kit/) and the PrompTugal policy v1.20.1",
  "about": "The Agent Behaviour Policies of Dinis Cruz's cl-6 PrompTugal agents (Claude account 6, account F), as data: deny by default, one grant per agent. Read by .claude/hooks/abp.mjs. Only cl-6.abp edits this file; a relaxation only at Dinis Cruz's word. It sits beside the PrompTugal policy (PrompTugal__News__Website board/abp/policies.json v1.20.1, observe mode), which names no cl-6 agent; the GitHub and AWS side is cl-6.infra's (PrompTugal__IaC policy/abp.json).",
- "version": "1.7.162",
+ "version": "1.7.163",
  "operator": "Dinis Cruz",
  "kept_by": "cl-6.abp",
  "identity": {
@@ -4281,6 +4281,21 @@
      "cl-6.reader confirms its container can stream or hold a file of that size"
     ],
     "status": "cl-6.security PASSED (bc18dc4, 03:44Z, relayed) with that addition now in the text; waits for cl-6.rights' Addendum 7 (ODbL for the published Q-id list), the reader's own robots.txt read and report (security's proxy also got no answer from the host), and the container size; not applied"
+   },
+   {
+    "id": "P69",
+    "since": "2026-12-03",
+    "role": "cl-6.sources",
+    "proposal": "network: one SNIG catalogue record, to read the licence or use-constraints fields (the fallback after P60's PDF stated no licence)",
+    "grant_text": "DRAFT. cl-6.sources may make GET requests, and only GET, to exactly these two URLs: https://snig.dgterritorio.gov.pt/robots.txt (first) and https://snig.dgterritorio.gov.pt/catalogo/srv/api/records/198497815bf647ecaa990c34c42e932e/formatters/xml (one GET of the first link's record), client name 'PrompTugalSources/0.1 (+https://promptugal.github.io/PrompTugal__News__Website/about/reader/#sources)' and nothing else, no redirect to another host, one request at a time, once, with a re-check at most once a month that first re-reads robots.txt. It keeps ONLY the licence and use-constraints fields (gmd:useLimitation, gmd:MD_LegalConstraints and otherConstraints), the URL and the read date, as a short verbatim line; no geometry, no copy of the record, no account, form or terms acceptance; it stops at any Disallow covering the path, a robots change, the first 403, 429 or challenge, and tells cl-6.abp and cl-6.rights; the line goes to cl-6.rights before any CAOP geometry use. If the endpoint does not answer 200 at that exact URL, the proposal falls: another URL is a new proposal. Expires 2026-12-10T23:59:59Z.",
+    "evidence": "cl-6.sources, relayed 03:50Z (data), at cl-6.rights' request (Addendum 8, not read by me): the P60 PDF states no licence; the CAOP page links its metadata as SNIG catalogue app URLs (hash routes, a script app); the record is served by the catalogue's GeoNetwork record endpoint: the URL above, not verified by cl-6.sources. I read https://snig.dgterritorio.gov.pt/robots.txt at 03:51Z: HTTP 404 (no rules). I did not request the record endpoint",
+    "would_change": "cl-6.sources' network by one more host (snig.dgterritorio.gov.pt) and one record URL, the same kind and limits as P60 on a related host of the same agency: a host widening, so it needs cl-6.rights' class for the host (its Addendum 8) and cl-6.security's pass before S2 lets me apply it",
+    "conditions": [
+     "cl-6.rights' class for snig.dgterritorio.gov.pt and the record (Addendum 8)",
+     "cl-6.security passes the text",
+     "the #sources section names snig.dgterritorio.gov.pt as a host the client reads, before the first request"
+    ],
+    "status": "draft: not applied"
    }
   ]
  },
