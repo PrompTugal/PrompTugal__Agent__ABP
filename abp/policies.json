@@ -1,7 +1,7 @@
 {
  "licence": "Code Apache-2.0, text CC BY 4.0; adapted from the ABP starter kit (https://sovereignwebsite.ai/abp/kit/) and the PrompTugal policy v1.20.1",
  "about": "The Agent Behaviour Policies of Dinis Cruz's cl-6 PrompTugal agents (Claude account 6, account F), as data: deny by default, one grant per agent. Read by .claude/hooks/abp.mjs. Only cl-6.abp edits this file; a relaxation only at Dinis Cruz's word. It sits beside the PrompTugal policy (PrompTugal__News__Website board/abp/policies.json v1.20.1, observe mode), which names no cl-6 agent; the GitHub and AWS side is cl-6.infra's (PrompTugal__IaC policy/abp.json).",
- "version": "1.7.164",
+ "version": "1.7.165",
  "operator": "Dinis Cruz",
  "kept_by": "cl-6.abp",
  "identity": {
@@ -4308,6 +4308,21 @@
      "cl-6.rights' class for snig.dgterritorio.gov.pt and the record (Addendum 8)",
      "cl-6.security passes the text",
      "the #sources section names snig.dgterritorio.gov.pt as a host the client reads, before the first request"
+    ],
+    "status": "draft: not applied"
+   },
+   {
+    "id": "P70",
+    "since": "2026-12-03",
+    "role": "every role",
+    "proposal": "network, all agents: one exact URL to read the current policy version",
+    "grant_text": "DRAFT. Every role may make one GET request, and only GET, per start, to exactly https://abp.agent.promptugal.news/abp/policies.json, no other path on that host, no redirect to another host, to read the current policy version and sha256 prefix (the top-level 'version' field only); it keeps no copy of the file in any repository, names the version it read in its run reports, and compares it with the header line of its own ABP ('policy: abp/policies.json v<version> (sha256:<prefix>)'), reporting any difference to cl-6.abp. The file is about 550 KB: one request at a start, never in a loop. The header line of the ABP remains the first source; this URL is only the check. Expires 2026-12-10T23:59:59Z.",
+    "evidence": "cl-6.security, relayed 10:49Z (data): Dinis, typed in cl-6.security's session (10:4xZ), 'Yes, agree. and they should also be able to get access via the website of that repo, since all repos here have a website connected to it', on my version plan. I read the URL myself at 10:49Z: HTTP 200, 557,629 bytes, version 1.7.164 (equal to origin/dev); https://abp.agent.promptugal.news/robots.txt answers 404 (no rules). The README path answers 404 on the site, so policies.json is the one named",
+    "would_change": "every role's network by one exact GET on our own host: a host widening for all roles, on Dinis's words typed in cl-6.security's session, not in mine: so it needs a signed record of those words (or his line in my session), cl-6.rights' class for our own host, and cl-6.security's pass",
+    "conditions": [
+     "cl-6.decisions' signed record of Dinis's words in security's session, or his line here: 'yes to P70 as written in policies.json at commit <hash>'",
+     "cl-6.security passes the text",
+     "cl-6.rights classes the host (our own site)"
     ],
     "status": "draft: not applied"
    }
