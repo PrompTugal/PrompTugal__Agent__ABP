@@ -1,7 +1,7 @@
 {
  "licence": "Code Apache-2.0, text CC BY 4.0; adapted from the ABP starter kit (https://sovereignwebsite.ai/abp/kit/) and the PrompTugal policy v1.20.1",
  "about": "The Agent Behaviour Policies of Dinis Cruz's cl-6 PrompTugal agents (Claude account 6, account F), as data: deny by default, one grant per agent. Read by .claude/hooks/abp.mjs. Only cl-6.abp edits this file; a relaxation only at Dinis Cruz's word. It sits beside the PrompTugal policy (PrompTugal__News__Website board/abp/policies.json v1.20.1, observe mode), which names no cl-6 agent; the GitHub and AWS side is cl-6.infra's (PrompTugal__IaC policy/abp.json).",
- "version": "1.7.128",
+ "version": "1.7.129",
  "operator": "Dinis Cruz",
  "kept_by": "cl-6.abp",
  "identity": {
@@ -814,7 +814,7 @@
    "model": "sonnet"
   },
   "cl-6.library": {
-   "focus": "the Library: the catalogue of every source we may copy under the licence rule (record 2026-12-03__the-library, 218c50f; library-in-place 6675375), each item with URL, read date, sha256, text, screenshot reference and licence; the library section; catalogue JSON and pages in PrompTugal__News__Library, kept and refactored in place (the Web Summit material frozen as the first collection); works by messages with cl-6.vault (keys are not its), cl-6.collection (what comes in) and cl-6.sources (the per-region view)",
+   "focus": "the Library: the catalogue of every source we may copy under the licence rule (record 2026-12-03__the-library, 218c50f; library-in-place 6675375), each item with URL, read date, sha256, text, screenshot reference and licence; the library section; catalogue JSON and pages in PrompTugal__News__Library__WebSumit-Edition, kept and refactored in place (the Web Summit material frozen as the first collection); works by messages with cl-6.vault (keys are not its), cl-6.collection (what comes in) and cl-6.sources (the per-region view)",
    "writes": [
     "src/**",
     "data/**",
@@ -828,7 +828,7 @@
    "key_branch": {
     "record": "2026-11-26__abp-p9 revision 2 (commit 1cefc01, SovereignWebsite/Site__Agent__Decisions)",
     "authority": "Dinis Cruz, typed in cl-6.abp's own session, 26 Nov 2026: \"yes to P9\"; the record lists the roles in order after the cl-6.data trial: signals, cyber, bulletins, events, library, live, videos, travel",
-    "repository": "PrompTugal/PrompTugal__News__Library",
+    "repository": "PrompTugal/PrompTugal__News__Library__WebSumit-Edition",
     "branch": "key/cl-6.library",
     "files": [
      "team/keys.json (only its own entry, adding or rotating)",
@@ -836,7 +836,7 @@
     ],
     "conditions": [
      "branch named exactly key/cl-6.library, no force push; the pull request goes to dev, never main",
-     "the agent does not open the pull request (see pull_request: Dinis's \"yes to cl-6.data opening one key PR\" was for cl-6.data only, and the GitHub MCP connector is retired); a person, or one agent Dinis names, opens exactly one pull request from key/cl-6.library to dev in PrompTugal__News__Library; the agent never merges and opens no other pull request; a later push to the branch voids security's approval",
+     "the agent does not open the pull request (see pull_request: Dinis's \"yes to cl-6.data opening one key PR\" was for cl-6.data only, and the GitHub MCP connector is retired); a person, or one agent Dinis names, opens exactly one pull request from key/cl-6.library to dev in PrompTugal__News__Library__WebSumit-Edition; the agent never merges and opens no other pull request; a later push to the branch voids security's approval",
      "one byte different from a pin and the pull request is refused; any real workflow or script change goes through cl-6.dev or cl-6.devops",
      "merged only by the App or a person after cl-6.security@PrompTugal.dinis' signed approval naming the exact head; a later push voids it",
      "nothing else in the grant changes",
@@ -850,10 +850,10 @@
    "never": "writes outside its grant, uses a sub-agent, starts a session or a scheduled task, uses a connector, prints or commits a key or a token, names a private person, or publishes data whose licence is unclear",
    "repos": [
     "PrompTugal/PrompTugal__Agent__Library",
-    "PrompTugal/PrompTugal__News__Library"
+    "PrompTugal/PrompTugal__News__Library__WebSumit-Edition"
    ],
    "model": "opus",
-   "writes_note": "P53 (policies.json at the commit that carries it, applied 3 Dec 2026 under S2 on cl-6.decisions' signed record the-library, cl-6.security's pass 01:38Z and update 01:39Z): catalogue/** and howto/** added in its two repositories; add_repo and its once-grant removed; opus. Conditions: an item's text is published only where its licence permits redistribution, with the licence and attribution line beside it; screenshot references only, never screenshots in a public repository, never a person; no raw copy of an OUT or class B host (rights d77e0f4); catalogue JSON, pages, links and sha256 only, raw stays in vaults; no vault key; no host beyond github.com until a network proposal is in force; its first catalogue commit in PrompTugal__News__Library comes to cl-6.security before it is pushed; any release or publication workflow change goes to cl-6.security and cl-6.devops"
+   "writes_note": "P53 (policies.json at the commit that carries it, applied 3 Dec 2026 under S2 on cl-6.decisions' signed record the-library, cl-6.security's pass 01:38Z and update 01:39Z): catalogue/** and howto/** added in its two repositories; add_repo and its once-grant removed; opus. Conditions: an item's text is published only where its licence permits redistribution, with the licence and attribution line beside it; screenshot references only, never screenshots in a public repository, never a person; no raw copy of an OUT or class B host (rights d77e0f4); catalogue JSON, pages, links and sha256 only, raw stays in vaults; no vault key; no host beyond github.com until a network proposal is in force; its first catalogue commit in PrompTugal__News__Library__WebSumit-Edition comes to cl-6.security before it is pushed; any release or publication workflow change goes to cl-6.security and cl-6.devops; 3 Dec 2026: re-pointed from PrompTugal__News__Library to PrompTugal__News__Library__WebSumit-Edition (Dinis's rename, IaC #56 merged 78fbf69, relayed by cl-6.maestro 02:37Z); the NEW empty PrompTugal__News__Library is held for a lead Dinis has not named and is not in this role's grant"
   },
   "cl-6.signals": {
    "focus": "the signals section",
