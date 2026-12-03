@@ -318,3 +318,4 @@
 - 2026-12-03T12:28:31Z: cl-6.cyber ran under P81 with no stop (12:27Z) and sent 20 NCSC and 10 CERT-EU item paths: drafted P82 (item pages, unapplied; I fetched nothing). Policy v1.7.198 (sha256:dfec9001879e3a7f). Needs rights, security, decisions.
 - 2026-12-03T12:29:57Z: rights (direct, Addendum 5): the 30 item paths all appear in the feeds; one wording change to the per-item licence check, written into P82 (policy v1.7.199, sha256:bcfeb993d0a50dd4). Unapplied: security pass and decisions record.
 - 2026-12-03T12:30:36Z: security (direct 12:58Z) passed P82 with one line (plain HTTP client, https only, no browser, no JavaScript, no cookies): written in, policy v1.7.200 (sha256:c2a4646b6f01cfd7).
+- 2026-12-03T12:32:08Z: P82 APPLIED under S3 (record s3-p82 verified, bound to e485de7): cl-6.cyber may read 30 exact item pages (20 NCSC, 10 CERT-EU), each once, licence line first. Policy v1.7.201 (sha256:cf7559f1c738b79e).
