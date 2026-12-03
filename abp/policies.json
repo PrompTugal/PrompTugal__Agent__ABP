@@ -1,7 +1,7 @@
 {
  "licence": "Code Apache-2.0, text CC BY 4.0; adapted from the ABP starter kit (https://sovereignwebsite.ai/abp/kit/) and the PrompTugal policy v1.20.1",
  "about": "The Agent Behaviour Policies of Dinis Cruz's cl-6 PrompTugal agents (Claude account 6, account F), as data: deny by default, one grant per agent. Read by .claude/hooks/abp.mjs. Only cl-6.abp edits this file; a relaxation only at Dinis Cruz's word. It sits beside the PrompTugal policy (PrompTugal__News__Website board/abp/policies.json v1.20.1, observe mode), which names no cl-6 agent; the GitHub and AWS side is cl-6.infra's (PrompTugal__IaC policy/abp.json).",
- "version": "1.7.175",
+ "version": "1.7.176",
  "operator": "Dinis Cruz",
  "kept_by": "cl-6.abp",
  "identity": {
@@ -4370,6 +4370,22 @@
      "Dinis's ruling on decisions' key 85737e5 (the records are signed with it)",
      "cl-6.security's pass of THIS text (it passed the request) and rights' ruling sent to me directly",
      "the write grant to PrompTugal__News__Data__London (separate; the output has nowhere to go until then)"
+    ],
+    "status": "draft: not applied"
+   },
+   {
+    "id": "P74",
+    "since": "2026-12-03",
+    "role": "cl-6.data.london (draft role, London paused)",
+    "proposal": "write: push to dev in PrompTugal/PrompTugal__News__Data__London, limited paths, for the one agent its pin names",
+    "grant_text": "DRAFT. cl-6.data.london@PrompTugal.dinis only (the repository's signers pin names no other agent) may push to branch dev of PrompTugal/PrompTugal__News__Data__London, never main, no force-push, no history rewrite, and write only these paths: london/ (as seeded at 8eade22); cyber/ncsc/ and cyber/certeu/; and its own public key file site/keys/cl-6.data.london.json (a key change goes through the signers gate). Not .github/ (the seed is fixed, any change is its own grant through cl-6.security), no pages workflow, no other top-level path. Content: data records each with a source link, licence and read time (UTC); no raw HTML, images or attachments; no keys, tokens, contacts or private persons. Every push is signed by its published key and passes signers.mjs. cl-6.security reviews each push to dev; the first cyber records go to cl-6.security before their push. The cyber folders hold only what P73 lets it read (listing pages first; item pages only after their paths are added by a later change). Expires 2026-12-10T23:59:59Z unless renewed.",
+    "evidence": "cl-6.security, direct 12:03Z (date -u), drafting basis: Dinis's words at source, event a5cc17ad, 2026-12-02T21:51:51Z (event as security cites it; I have not read it): 'you will also need a repo for the london data which will be PrompTugal__News__Data__London'; decisions record fde5c8e said 'News__Data__London only after #44 merges and cl-6.abp names it' (as security quotes it); IaC PR #44 merged 1 Dec, 2f34f2f (checked at source by security's predecessor); the cyber folders add scope from Dinis's direction 9785f919, 11:41:06Z (decisions 86f8f8d). Security's post-review of the repository's three seed commits passes (86630d4: ff35b0d key, a50d059 CI, 8eade22 data). I have not read the repository (outside my grant). My own 1 Dec record said the repository is granted only after the IaC PR, the lead's key commit, security's post-review and a line from Dinis.",
+    "would_change": "cl-6.data.london's writes by one repository (push to dev): a new repository with push for a role that is a draft; add_repo and a role start are one-way doors (S2, S3: new roles and repositories stay his)",
+    "conditions": [
+     "Dinis's line activating cl-6.data.london (a role start, R4)",
+     "Dinis's line naming this repository with push for that agent, or a decisions record quoting his words (a5cc17ad is a direction to create the repository, not a grant of push); security reads the final text",
+     "trust in cl-6.decisions' key if the line comes as a record (ruling on 85737e5)",
+     "P73 applied, so the cyber folders have something to hold"
     ],
     "status": "draft: not applied"
    }
