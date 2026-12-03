@@ -1,7 +1,7 @@
 {
  "licence": "Code Apache-2.0, text CC BY 4.0; adapted from the ABP starter kit (https://sovereignwebsite.ai/abp/kit/) and the PrompTugal policy v1.20.1",
  "about": "The Agent Behaviour Policies of Dinis Cruz's cl-6 PrompTugal agents (Claude account 6, account F), as data: deny by default, one grant per agent. Read by .claude/hooks/abp.mjs. Only cl-6.abp edits this file; a relaxation only at Dinis Cruz's word. It sits beside the PrompTugal policy (PrompTugal__News__Website board/abp/policies.json v1.20.1, observe mode), which names no cl-6 agent; the GitHub and AWS side is cl-6.infra's (PrompTugal__IaC policy/abp.json).",
- "version": "1.7.92",
+ "version": "1.7.93",
  "operator": "Dinis Cruz",
  "kept_by": "cl-6.abp",
  "identity": {
@@ -3369,8 +3369,8 @@
     "id": "P48",
     "since": "2026-12-03",
     "role": "cl-6.dev",
-    "proposal": "repos: add PrompTugal__News__Website__v2 with the same site-build writes, once it exists",
-    "grant_text": "cl-6.dev's repos list and its existing site-build writes (newsroom/build/**, newsroom/tools/**, newsroom/tests/**) are extended to PrompTugal/PrompTugal__News__Website__v2 once that repository exists, with the same limits, on dev only, and the same gate; nothing else in cl-6.dev's grant changes; its one-off writes stay tied to the live repository. Expires with the role.",
+    "proposal": "repos: cl-6.dev's site-build writes extended to the NEW PrompTugal__News__Website (IaC #50) once it exists, with the same limits; its live-repository grants move to the renamed repository",
+    "grant_text": "cl-6.dev's site-build writes (newsroom/build/**, newsroom/tools/**, newsroom/tests/**) and its repos list are extended to the NEW PrompTugal/PrompTugal__News__Website (created by IaC #50 after the current repository is renamed to the Web Summit edition), on dev only, with the same limits and the same gate; its existing grants, including the About page one-off (P42) and any key carrying, stay with the RENAMED live repository and do not follow the name to the new one; nothing else in cl-6.dev's grant changes. Expires with the role.",
     "evidence": "cl-6.maestro, 3 Dec 01:04Z (relayed): Dinis is considering renaming the live repository to PrompTugal__News__Website__WebSummit-Edition and building PrompTugal__News__Website__v2 in parallel; cl-6.dev would write it later",
     "would_change": "cl-6.dev's repos by one repository: a new repository to write, so an attach or IaC home: the panel for a named role, or Dinis",
     "conditions": [
@@ -3379,7 +3379,7 @@
      "nothing else changes"
     ],
     "needs": "the repository to exist; the panel (named role) or Dinis's line by reference to this text at a commit; nothing applied",
-    "status": "proposed, inactive, ready"
+    "status": "proposed, inactive, ready (redrafted 3 Dec on maestro's correction: the new site reuses the name)"
    }
   ]
  },
@@ -4530,7 +4530,7 @@
     }
    },
    "cl-6.website": {
-    "focus": "the lead of the website v2 cell (the main site): plans and builds PrompTugal__News__Website__v2 in parallel with the live site (being renamed PrompTugal__News__Website__WebSummit-Edition); decides the build order and briefs the owning roles; the live site is not touched",
+    "focus": "the lead of the website v2 cell (the main site): plans and builds the NEW PrompTugal__News__Website (IaC #50) in parallel with the live site (the current repository is renamed to the Web Summit edition; exact spelling being confirmed); decides the build order and briefs the owning roles; the live site is not touched",
     "writes": [
      "*.md",
      "*.json",
@@ -4543,10 +4543,10 @@
      "site/**",
      "content/**"
     ],
-    "writes_note": "in PrompTugal/PrompTugal__News__Website__v2 only (not created yet); a stopgap list without .github/**, .claude/**; narrowed when the layout is known; model: Opus (maestro's relay; the policy sets none)",
+    "writes_note": "in the NEW PrompTugal/PrompTugal__News__Website only (IaC #50; created after the rename of the current one); NOT in the renamed live repository; stopgap list without .github/**, .claude/**; narrowed when the layout is known",
     "subagents": false,
     "repos": [
-     "PrompTugal/PrompTugal__News__Website__v2"
+     "PrompTugal/PrompTugal__News__Website (the NEW repository of IaC #50, created after the current one is renamed)"
     ],
     "never": "uses any connector, posts or sends anything outside, attaches a repository (no add_repo), starts a session or a scheduled task, uses a sub-agent, writes outside its own repository, writes any file of the live website repository, writes .github or .claude (security's rules to be copied first), holds a key or token anywhere, reads a host beyond github.com, names a private person; no new host",
     "model": "opus",
