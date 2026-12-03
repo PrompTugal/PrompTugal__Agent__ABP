@@ -1,7 +1,7 @@
 {
  "licence": "Code Apache-2.0, text CC BY 4.0; adapted from the ABP starter kit (https://sovereignwebsite.ai/abp/kit/) and the PrompTugal policy v1.20.1",
  "about": "The Agent Behaviour Policies of Dinis Cruz's cl-6 PrompTugal agents (Claude account 6, account F), as data: deny by default, one grant per agent. Read by .claude/hooks/abp.mjs. Only cl-6.abp edits this file; a relaxation only at Dinis Cruz's word. It sits beside the PrompTugal policy (PrompTugal__News__Website board/abp/policies.json v1.20.1, observe mode), which names no cl-6 agent; the GitHub and AWS side is cl-6.infra's (PrompTugal__IaC policy/abp.json).",
- "version": "1.7.148",
+ "version": "1.7.149",
  "operator": "Dinis Cruz",
  "kept_by": "cl-6.abp",
  "identity": {
@@ -2995,7 +2995,7 @@
      "(per candidates file: robots.txt and one named terms URL per listed host; none until the file is committed and read by cl-6.security)"
     ],
     "rules": [
-     "GET only, for each host in the scout's own committed candidates file (lets/scouts/<region>/candidates.json in PrompTugal__Agent__Reader, read by cl-6.security before the first request): its robots.txt and the ONE terms or legal-notice URL the scout names in that file; nothing else",
+     "GET only, for each host in the scout's own committed candidates file (lets/scouts/norte.2/candidates.json in PrompTugal__Agent__Reader, read by cl-6.security before the first request): its robots.txt and the ONE terms or legal-notice URL the scout names in that file; nothing else",
      "client 'PrompTugalReader/0.1 (+https://promptugal.news)' and nothing else in the user agent; one request per host per 30 s",
      "no content page, feed, sitemap, search, API, link followed, redirect to another host, login, browser, fetch service or web search tool",
      "stops a host at the first refusal, challenge, 403, 429 or 5xx, records a gap, deletes what the refusal returned, never works round",
@@ -3027,7 +3027,7 @@
      "(per candidates file: robots.txt and one named terms URL per listed host; none until the file is committed and read by cl-6.security)"
     ],
     "rules": [
-     "GET only, for each host in the scout's own committed candidates file (lets/scouts/<region>/candidates.json in PrompTugal__Agent__Reader, read by cl-6.security before the first request): its robots.txt and the ONE terms or legal-notice URL the scout names in that file; nothing else",
+     "GET only, for each host in the scout's own committed candidates file (lets/scouts/centro.2/candidates.json in PrompTugal__Agent__Reader, read by cl-6.security before the first request): its robots.txt and the ONE terms or legal-notice URL the scout names in that file; nothing else",
      "client 'PrompTugalReader/0.1 (+https://promptugal.news)' and nothing else in the user agent; one request per host per 30 s",
      "no content page, feed, sitemap, search, API, link followed, redirect to another host, login, browser, fetch service or web search tool",
      "stops a host at the first refusal, challenge, 403, 429 or 5xx, records a gap, deletes what the refusal returned, never works round",
@@ -3059,7 +3059,7 @@
      "(per candidates file: robots.txt and one named terms URL per listed host; none until the file is committed and read by cl-6.security)"
     ],
     "rules": [
-     "GET only, for each host in the scout's own committed candidates file (lets/scouts/<region>/candidates.json in PrompTugal__Agent__Reader, read by cl-6.security before the first request): its robots.txt and the ONE terms or legal-notice URL the scout names in that file; nothing else",
+     "GET only, for each host in the scout's own committed candidates file (lets/scouts/lvt.2/candidates.json in PrompTugal__Agent__Reader, read by cl-6.security before the first request): its robots.txt and the ONE terms or legal-notice URL the scout names in that file; nothing else",
      "client 'PrompTugalReader/0.1 (+https://promptugal.news)' and nothing else in the user agent; one request per host per 30 s",
      "no content page, feed, sitemap, search, API, link followed, redirect to another host, login, browser, fetch service or web search tool",
      "stops a host at the first refusal, challenge, 403, 429 or 5xx, records a gap, deletes what the refusal returned, never works round",
@@ -3091,7 +3091,7 @@
      "(per candidates file: robots.txt and one named terms URL per listed host; none until the file is committed and read by cl-6.security)"
     ],
     "rules": [
-     "GET only, for each host in the scout's own committed candidates file (lets/scouts/<region>/candidates.json in PrompTugal__Agent__Reader, read by cl-6.security before the first request): its robots.txt and the ONE terms or legal-notice URL the scout names in that file; nothing else",
+     "GET only, for each host in the scout's own committed candidates file (lets/scouts/alentejo.2/candidates.json in PrompTugal__Agent__Reader, read by cl-6.security before the first request): its robots.txt and the ONE terms or legal-notice URL the scout names in that file; nothing else",
      "client 'PrompTugalReader/0.1 (+https://promptugal.news)' and nothing else in the user agent; one request per host per 30 s",
      "no content page, feed, sitemap, search, API, link followed, redirect to another host, login, browser, fetch service or web search tool",
      "stops a host at the first refusal, challenge, 403, 429 or 5xx, records a gap, deletes what the refusal returned, never works round",
