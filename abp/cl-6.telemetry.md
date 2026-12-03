@@ -1,6 +1,6 @@
 ---
 title: "ABP: cl-6.telemetry@PrompTugal.dinis"
-policy: abp/policies.json v1.7.87 (sha256:d0d5ae46e40ba975)
+policy: abp/policies.json v1.7.88 (sha256:92aa722cb2e240c9)
 generated: by node abp/tools.mjs build; never edited by hand
 ---
 # ABP: cl-6.telemetry@PrompTugal.dinis
