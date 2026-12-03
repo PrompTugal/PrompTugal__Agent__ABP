@@ -1,7 +1,7 @@
 {
  "licence": "Code Apache-2.0, text CC BY 4.0; adapted from the ABP starter kit (https://sovereignwebsite.ai/abp/kit/) and the PrompTugal policy v1.20.1",
  "about": "The Agent Behaviour Policies of Dinis Cruz's cl-6 PrompTugal agents (Claude account 6, account F), as data: deny by default, one grant per agent. Read by .claude/hooks/abp.mjs. Only cl-6.abp edits this file; a relaxation only at Dinis Cruz's word. It sits beside the PrompTugal policy (PrompTugal__News__Website board/abp/policies.json v1.20.1, observe mode), which names no cl-6 agent; the GitHub and AWS side is cl-6.infra's (PrompTugal__IaC policy/abp.json).",
- "version": "1.7.81",
+ "version": "1.7.82",
  "operator": "Dinis Cruz",
  "kept_by": "cl-6.abp",
  "identity": {
@@ -3089,7 +3089,7 @@
      "expires 2026-12-10T23:59:59Z"
     ],
     "needs": "cl-6.security's read of each candidates file and of this text; Dinis's own words by reference to this grant_text at a commit; the scout roles active; nothing applied",
-    "status": "proposed, nothing applied"
+    "status": "applied to the seven draft scout roles (Dinis's own words in cl-6.abp's session, 3 Dec 2026), policy v1.7.82; in force for each scout when its role is active and its candidates file is read by cl-6.security"
    }
   ]
  },
@@ -3500,6 +3500,18 @@
     "the summit-page one-off (separate, not applied)"
    ],
    "verified": "Dinis's line quotes the commit hash; grant_text at 6a6e28d equals the policy's (compared by code)"
+  },
+  {
+   "record": "P46 (by reference, 9179613)",
+   "at": "2026-12-03T00:44Z",
+   "applied": [
+    "network rules on the seven draft scout roles: robots.txt and one terms URL per host of its committed candidates file, 30 s per host; policy v1.7.82"
+   ],
+   "not_applied": [
+    "the roles themselves (drafts: a start record naming them is needed)",
+    "any host before its candidates file is committed and read by security"
+   ],
+   "verified": "Dinis's line quotes the commit hash; grant_text at 9179613 equals the policy's (compared by code)"
   }
  ],
  "findings": [
@@ -4173,7 +4185,22 @@
     "never": "uses any connector, posts or sends anything outside, attaches a repository (no add_repo), starts a session or a scheduled task, uses a sub-agent, writes outside the paths listed (no .github, no .claude, no other agent's area), writes any website file or board/keys.json (its key goes in its own area's site/keys/<role>.json, alone in its first commit), holds a key or token anywhere, reads a host beyond github.com except under a proposal in force, works round a refusal, names a private person, publishes anything; no browser, fetch service or web search tool; no new host",
     "model": "sonnet",
     "not_active": "DRAFT: nothing applies until a signed cl-6.decisions start record quotes Dinis's own words (session and event_uuid) covering this agent; his words relayed by cl-6.maestro on 3 Dec ~00:45Z ('you can start more agents if you need ... start more legal agents ... start connecting the dots') are general: whether they name these agents is for the record. Written from cl-6.maestro's relay, not read from a record",
-    "first_prompt_must_state": "its grant: its own paths in the reader's home only; no network read until a proposal is in force (it works from data the reader holds); robots.txt and terms pages only, GET only, one request per host per 30 s, client PrompTugalReader/0.1, stop at the first refusal, once P46 is in force; no content pages; its key alone first with a local signer"
+    "first_prompt_must_state": "its grant: its own paths in the reader's home only; no network read until a proposal is in force (it works from data the reader holds); robots.txt and terms pages only, GET only, one request per host per 30 s, client PrompTugalReader/0.1, stop at the first refusal, once P46 is in force; no content pages; its key alone first with a local signer",
+    "network": {
+     "allow": [
+      "(per candidates file: robots.txt and one named terms URL per listed host; none until the file is committed and read by cl-6.security)"
+     ],
+     "rules": [
+      "GET only, for each host in the scout's own committed candidates file (lets/scouts/<region>/candidates.json in PrompTugal__Agent__Reader, read by cl-6.security before the first request): its robots.txt and the ONE terms or legal-notice URL the scout names in that file; nothing else",
+      "client 'PrompTugalReader/0.1 (+https://promptugal.news)' and nothing else in the user agent; one request per host per 30 s",
+      "no content page, feed, sitemap, search, API, link followed, redirect to another host, login, browser, fetch service or web search tool",
+      "stops a host at the first refusal, challenge, 403, 429 or 5xx, records a gap, deletes what the refusal returned, never works round",
+      "keeps notes of the disallow groups and one line on the terms with the read date, not a copy",
+      "hosts cl-6.rights ruled class D are not requested",
+      "lists every request in its run report and searches.json"
+     ],
+     "authority": "P46 (policies.json at 91796133f6fc62a454450e581aaa7f0df5890f93): Dinis Cruz, typed in cl-6.abp's own session, 3 Dec 2026, time not shown to me, before my apply: \"yes to P46 as written in policies.json at commit 91796133f6fc62a454450e581aaa7f0df5890f93\"; the grant_text at that commit is the one in force, unchanged; expires 2026-12-10T23:59:59Z; takes effect for each scout when its role is active (start record) and its candidates file is committed and read by cl-6.security"
+    }
    },
    "cl-6.scout.centro": {
     "focus": "the Centro scout of the sourced-local-news mode: builds candidate source lists for its region from data the reader already holds (and, under a proposal in force, reads robots.txt and the terms or legal-notice page only of the hosts it lists), and drafts sourced story leads for the editor; Sonnet; it publishes nothing",
@@ -4189,7 +4216,22 @@
     "never": "uses any connector, posts or sends anything outside, attaches a repository (no add_repo), starts a session or a scheduled task, uses a sub-agent, writes outside the paths listed (no .github, no .claude, no other agent's area), writes any website file or board/keys.json (its key goes in its own area's site/keys/<role>.json, alone in its first commit), holds a key or token anywhere, reads a host beyond github.com except under a proposal in force, works round a refusal, names a private person, publishes anything; no browser, fetch service or web search tool; no new host",
     "model": "sonnet",
     "not_active": "DRAFT: nothing applies until a signed cl-6.decisions start record quotes Dinis's own words (session and event_uuid) covering this agent; his words relayed by cl-6.maestro on 3 Dec ~00:45Z ('you can start more agents if you need ... start more legal agents ... start connecting the dots') are general: whether they name these agents is for the record. Written from cl-6.maestro's relay, not read from a record",
-    "first_prompt_must_state": "its grant: its own paths in the reader's home only; no network read until a proposal is in force (it works from data the reader holds); robots.txt and terms pages only, GET only, one request per host per 30 s, client PrompTugalReader/0.1, stop at the first refusal, once P46 is in force; no content pages; its key alone first with a local signer"
+    "first_prompt_must_state": "its grant: its own paths in the reader's home only; no network read until a proposal is in force (it works from data the reader holds); robots.txt and terms pages only, GET only, one request per host per 30 s, client PrompTugalReader/0.1, stop at the first refusal, once P46 is in force; no content pages; its key alone first with a local signer",
+    "network": {
+     "allow": [
+      "(per candidates file: robots.txt and one named terms URL per listed host; none until the file is committed and read by cl-6.security)"
+     ],
+     "rules": [
+      "GET only, for each host in the scout's own committed candidates file (lets/scouts/<region>/candidates.json in PrompTugal__Agent__Reader, read by cl-6.security before the first request): its robots.txt and the ONE terms or legal-notice URL the scout names in that file; nothing else",
+      "client 'PrompTugalReader/0.1 (+https://promptugal.news)' and nothing else in the user agent; one request per host per 30 s",
+      "no content page, feed, sitemap, search, API, link followed, redirect to another host, login, browser, fetch service or web search tool",
+      "stops a host at the first refusal, challenge, 403, 429 or 5xx, records a gap, deletes what the refusal returned, never works round",
+      "keeps notes of the disallow groups and one line on the terms with the read date, not a copy",
+      "hosts cl-6.rights ruled class D are not requested",
+      "lists every request in its run report and searches.json"
+     ],
+     "authority": "P46 (policies.json at 91796133f6fc62a454450e581aaa7f0df5890f93): Dinis Cruz, typed in cl-6.abp's own session, 3 Dec 2026, time not shown to me, before my apply: \"yes to P46 as written in policies.json at commit 91796133f6fc62a454450e581aaa7f0df5890f93\"; the grant_text at that commit is the one in force, unchanged; expires 2026-12-10T23:59:59Z; takes effect for each scout when its role is active (start record) and its candidates file is committed and read by cl-6.security"
+    }
    },
    "cl-6.scout.lvt": {
     "focus": "the Lisboa e Vale do Tejo scout of the sourced-local-news mode: builds candidate source lists for its region from data the reader already holds (and, under a proposal in force, reads robots.txt and the terms or legal-notice page only of the hosts it lists), and drafts sourced story leads for the editor; Sonnet; it publishes nothing",
@@ -4205,7 +4247,22 @@
     "never": "uses any connector, posts or sends anything outside, attaches a repository (no add_repo), starts a session or a scheduled task, uses a sub-agent, writes outside the paths listed (no .github, no .claude, no other agent's area), writes any website file or board/keys.json (its key goes in its own area's site/keys/<role>.json, alone in its first commit), holds a key or token anywhere, reads a host beyond github.com except under a proposal in force, works round a refusal, names a private person, publishes anything; no browser, fetch service or web search tool; no new host",
     "model": "sonnet",
     "not_active": "DRAFT: nothing applies until a signed cl-6.decisions start record quotes Dinis's own words (session and event_uuid) covering this agent; his words relayed by cl-6.maestro on 3 Dec ~00:45Z ('you can start more agents if you need ... start more legal agents ... start connecting the dots') are general: whether they name these agents is for the record. Written from cl-6.maestro's relay, not read from a record",
-    "first_prompt_must_state": "its grant: its own paths in the reader's home only; no network read until a proposal is in force (it works from data the reader holds); robots.txt and terms pages only, GET only, one request per host per 30 s, client PrompTugalReader/0.1, stop at the first refusal, once P46 is in force; no content pages; its key alone first with a local signer"
+    "first_prompt_must_state": "its grant: its own paths in the reader's home only; no network read until a proposal is in force (it works from data the reader holds); robots.txt and terms pages only, GET only, one request per host per 30 s, client PrompTugalReader/0.1, stop at the first refusal, once P46 is in force; no content pages; its key alone first with a local signer",
+    "network": {
+     "allow": [
+      "(per candidates file: robots.txt and one named terms URL per listed host; none until the file is committed and read by cl-6.security)"
+     ],
+     "rules": [
+      "GET only, for each host in the scout's own committed candidates file (lets/scouts/<region>/candidates.json in PrompTugal__Agent__Reader, read by cl-6.security before the first request): its robots.txt and the ONE terms or legal-notice URL the scout names in that file; nothing else",
+      "client 'PrompTugalReader/0.1 (+https://promptugal.news)' and nothing else in the user agent; one request per host per 30 s",
+      "no content page, feed, sitemap, search, API, link followed, redirect to another host, login, browser, fetch service or web search tool",
+      "stops a host at the first refusal, challenge, 403, 429 or 5xx, records a gap, deletes what the refusal returned, never works round",
+      "keeps notes of the disallow groups and one line on the terms with the read date, not a copy",
+      "hosts cl-6.rights ruled class D are not requested",
+      "lists every request in its run report and searches.json"
+     ],
+     "authority": "P46 (policies.json at 91796133f6fc62a454450e581aaa7f0df5890f93): Dinis Cruz, typed in cl-6.abp's own session, 3 Dec 2026, time not shown to me, before my apply: \"yes to P46 as written in policies.json at commit 91796133f6fc62a454450e581aaa7f0df5890f93\"; the grant_text at that commit is the one in force, unchanged; expires 2026-12-10T23:59:59Z; takes effect for each scout when its role is active (start record) and its candidates file is committed and read by cl-6.security"
+    }
    },
    "cl-6.scout.alentejo": {
     "focus": "the Alentejo scout of the sourced-local-news mode: builds candidate source lists for its region from data the reader already holds (and, under a proposal in force, reads robots.txt and the terms or legal-notice page only of the hosts it lists), and drafts sourced story leads for the editor; Sonnet; it publishes nothing",
@@ -4221,7 +4278,22 @@
     "never": "uses any connector, posts or sends anything outside, attaches a repository (no add_repo), starts a session or a scheduled task, uses a sub-agent, writes outside the paths listed (no .github, no .claude, no other agent's area), writes any website file or board/keys.json (its key goes in its own area's site/keys/<role>.json, alone in its first commit), holds a key or token anywhere, reads a host beyond github.com except under a proposal in force, works round a refusal, names a private person, publishes anything; no browser, fetch service or web search tool; no new host",
     "model": "sonnet",
     "not_active": "DRAFT: nothing applies until a signed cl-6.decisions start record quotes Dinis's own words (session and event_uuid) covering this agent; his words relayed by cl-6.maestro on 3 Dec ~00:45Z ('you can start more agents if you need ... start more legal agents ... start connecting the dots') are general: whether they name these agents is for the record. Written from cl-6.maestro's relay, not read from a record",
-    "first_prompt_must_state": "its grant: its own paths in the reader's home only; no network read until a proposal is in force (it works from data the reader holds); robots.txt and terms pages only, GET only, one request per host per 30 s, client PrompTugalReader/0.1, stop at the first refusal, once P46 is in force; no content pages; its key alone first with a local signer"
+    "first_prompt_must_state": "its grant: its own paths in the reader's home only; no network read until a proposal is in force (it works from data the reader holds); robots.txt and terms pages only, GET only, one request per host per 30 s, client PrompTugalReader/0.1, stop at the first refusal, once P46 is in force; no content pages; its key alone first with a local signer",
+    "network": {
+     "allow": [
+      "(per candidates file: robots.txt and one named terms URL per listed host; none until the file is committed and read by cl-6.security)"
+     ],
+     "rules": [
+      "GET only, for each host in the scout's own committed candidates file (lets/scouts/<region>/candidates.json in PrompTugal__Agent__Reader, read by cl-6.security before the first request): its robots.txt and the ONE terms or legal-notice URL the scout names in that file; nothing else",
+      "client 'PrompTugalReader/0.1 (+https://promptugal.news)' and nothing else in the user agent; one request per host per 30 s",
+      "no content page, feed, sitemap, search, API, link followed, redirect to another host, login, browser, fetch service or web search tool",
+      "stops a host at the first refusal, challenge, 403, 429 or 5xx, records a gap, deletes what the refusal returned, never works round",
+      "keeps notes of the disallow groups and one line on the terms with the read date, not a copy",
+      "hosts cl-6.rights ruled class D are not requested",
+      "lists every request in its run report and searches.json"
+     ],
+     "authority": "P46 (policies.json at 91796133f6fc62a454450e581aaa7f0df5890f93): Dinis Cruz, typed in cl-6.abp's own session, 3 Dec 2026, time not shown to me, before my apply: \"yes to P46 as written in policies.json at commit 91796133f6fc62a454450e581aaa7f0df5890f93\"; the grant_text at that commit is the one in force, unchanged; expires 2026-12-10T23:59:59Z; takes effect for each scout when its role is active (start record) and its candidates file is committed and read by cl-6.security"
+    }
    },
    "cl-6.scout.algarve": {
     "focus": "the Algarve scout of the sourced-local-news mode: builds candidate source lists for its region from data the reader already holds (and, under a proposal in force, reads robots.txt and the terms or legal-notice page only of the hosts it lists), and drafts sourced story leads for the editor; Sonnet; it publishes nothing",
@@ -4237,7 +4309,22 @@
     "never": "uses any connector, posts or sends anything outside, attaches a repository (no add_repo), starts a session or a scheduled task, uses a sub-agent, writes outside the paths listed (no .github, no .claude, no other agent's area), writes any website file or board/keys.json (its key goes in its own area's site/keys/<role>.json, alone in its first commit), holds a key or token anywhere, reads a host beyond github.com except under a proposal in force, works round a refusal, names a private person, publishes anything; no browser, fetch service or web search tool; no new host",
     "model": "sonnet",
     "not_active": "DRAFT: nothing applies until a signed cl-6.decisions start record quotes Dinis's own words (session and event_uuid) covering this agent; his words relayed by cl-6.maestro on 3 Dec ~00:45Z ('you can start more agents if you need ... start more legal agents ... start connecting the dots') are general: whether they name these agents is for the record. Written from cl-6.maestro's relay, not read from a record",
-    "first_prompt_must_state": "its grant: its own paths in the reader's home only; no network read until a proposal is in force (it works from data the reader holds); robots.txt and terms pages only, GET only, one request per host per 30 s, client PrompTugalReader/0.1, stop at the first refusal, once P46 is in force; no content pages; its key alone first with a local signer"
+    "first_prompt_must_state": "its grant: its own paths in the reader's home only; no network read until a proposal is in force (it works from data the reader holds); robots.txt and terms pages only, GET only, one request per host per 30 s, client PrompTugalReader/0.1, stop at the first refusal, once P46 is in force; no content pages; its key alone first with a local signer",
+    "network": {
+     "allow": [
+      "(per candidates file: robots.txt and one named terms URL per listed host; none until the file is committed and read by cl-6.security)"
+     ],
+     "rules": [
+      "GET only, for each host in the scout's own committed candidates file (lets/scouts/<region>/candidates.json in PrompTugal__Agent__Reader, read by cl-6.security before the first request): its robots.txt and the ONE terms or legal-notice URL the scout names in that file; nothing else",
+      "client 'PrompTugalReader/0.1 (+https://promptugal.news)' and nothing else in the user agent; one request per host per 30 s",
+      "no content page, feed, sitemap, search, API, link followed, redirect to another host, login, browser, fetch service or web search tool",
+      "stops a host at the first refusal, challenge, 403, 429 or 5xx, records a gap, deletes what the refusal returned, never works round",
+      "keeps notes of the disallow groups and one line on the terms with the read date, not a copy",
+      "hosts cl-6.rights ruled class D are not requested",
+      "lists every request in its run report and searches.json"
+     ],
+     "authority": "P46 (policies.json at 91796133f6fc62a454450e581aaa7f0df5890f93): Dinis Cruz, typed in cl-6.abp's own session, 3 Dec 2026, time not shown to me, before my apply: \"yes to P46 as written in policies.json at commit 91796133f6fc62a454450e581aaa7f0df5890f93\"; the grant_text at that commit is the one in force, unchanged; expires 2026-12-10T23:59:59Z; takes effect for each scout when its role is active (start record) and its candidates file is committed and read by cl-6.security"
+    }
    },
    "cl-6.scout.madeira": {
     "focus": "the Madeira scout of the sourced-local-news mode: builds candidate source lists for its region from data the reader already holds (and, under a proposal in force, reads robots.txt and the terms or legal-notice page only of the hosts it lists), and drafts sourced story leads for the editor; Sonnet; it publishes nothing",
@@ -4253,7 +4340,22 @@
     "never": "uses any connector, posts or sends anything outside, attaches a repository (no add_repo), starts a session or a scheduled task, uses a sub-agent, writes outside the paths listed (no .github, no .claude, no other agent's area), writes any website file or board/keys.json (its key goes in its own area's site/keys/<role>.json, alone in its first commit), holds a key or token anywhere, reads a host beyond github.com except under a proposal in force, works round a refusal, names a private person, publishes anything; no browser, fetch service or web search tool; no new host",
     "model": "sonnet",
     "not_active": "DRAFT: nothing applies until a signed cl-6.decisions start record quotes Dinis's own words (session and event_uuid) covering this agent; his words relayed by cl-6.maestro on 3 Dec ~00:45Z ('you can start more agents if you need ... start more legal agents ... start connecting the dots') are general: whether they name these agents is for the record. Written from cl-6.maestro's relay, not read from a record",
-    "first_prompt_must_state": "its grant: its own paths in the reader's home only; no network read until a proposal is in force (it works from data the reader holds); robots.txt and terms pages only, GET only, one request per host per 30 s, client PrompTugalReader/0.1, stop at the first refusal, once P46 is in force; no content pages; its key alone first with a local signer"
+    "first_prompt_must_state": "its grant: its own paths in the reader's home only; no network read until a proposal is in force (it works from data the reader holds); robots.txt and terms pages only, GET only, one request per host per 30 s, client PrompTugalReader/0.1, stop at the first refusal, once P46 is in force; no content pages; its key alone first with a local signer",
+    "network": {
+     "allow": [
+      "(per candidates file: robots.txt and one named terms URL per listed host; none until the file is committed and read by cl-6.security)"
+     ],
+     "rules": [
+      "GET only, for each host in the scout's own committed candidates file (lets/scouts/<region>/candidates.json in PrompTugal__Agent__Reader, read by cl-6.security before the first request): its robots.txt and the ONE terms or legal-notice URL the scout names in that file; nothing else",
+      "client 'PrompTugalReader/0.1 (+https://promptugal.news)' and nothing else in the user agent; one request per host per 30 s",
+      "no content page, feed, sitemap, search, API, link followed, redirect to another host, login, browser, fetch service or web search tool",
+      "stops a host at the first refusal, challenge, 403, 429 or 5xx, records a gap, deletes what the refusal returned, never works round",
+      "keeps notes of the disallow groups and one line on the terms with the read date, not a copy",
+      "hosts cl-6.rights ruled class D are not requested",
+      "lists every request in its run report and searches.json"
+     ],
+     "authority": "P46 (policies.json at 91796133f6fc62a454450e581aaa7f0df5890f93): Dinis Cruz, typed in cl-6.abp's own session, 3 Dec 2026, time not shown to me, before my apply: \"yes to P46 as written in policies.json at commit 91796133f6fc62a454450e581aaa7f0df5890f93\"; the grant_text at that commit is the one in force, unchanged; expires 2026-12-10T23:59:59Z; takes effect for each scout when its role is active (start record) and its candidates file is committed and read by cl-6.security"
+    }
    },
    "cl-6.scout.acores": {
     "focus": "the Acores scout of the sourced-local-news mode: builds candidate source lists for its region from data the reader already holds (and, under a proposal in force, reads robots.txt and the terms or legal-notice page only of the hosts it lists), and drafts sourced story leads for the editor; Sonnet; it publishes nothing",
@@ -4269,7 +4371,22 @@
     "never": "uses any connector, posts or sends anything outside, attaches a repository (no add_repo), starts a session or a scheduled task, uses a sub-agent, writes outside the paths listed (no .github, no .claude, no other agent's area), writes any website file or board/keys.json (its key goes in its own area's site/keys/<role>.json, alone in its first commit), holds a key or token anywhere, reads a host beyond github.com except under a proposal in force, works round a refusal, names a private person, publishes anything; no browser, fetch service or web search tool; no new host",
     "model": "sonnet",
     "not_active": "DRAFT: nothing applies until a signed cl-6.decisions start record quotes Dinis's own words (session and event_uuid) covering this agent; his words relayed by cl-6.maestro on 3 Dec ~00:45Z ('you can start more agents if you need ... start more legal agents ... start connecting the dots') are general: whether they name these agents is for the record. Written from cl-6.maestro's relay, not read from a record",
-    "first_prompt_must_state": "its grant: its own paths in the reader's home only; no network read until a proposal is in force (it works from data the reader holds); robots.txt and terms pages only, GET only, one request per host per 30 s, client PrompTugalReader/0.1, stop at the first refusal, once P46 is in force; no content pages; its key alone first with a local signer"
+    "first_prompt_must_state": "its grant: its own paths in the reader's home only; no network read until a proposal is in force (it works from data the reader holds); robots.txt and terms pages only, GET only, one request per host per 30 s, client PrompTugalReader/0.1, stop at the first refusal, once P46 is in force; no content pages; its key alone first with a local signer",
+    "network": {
+     "allow": [
+      "(per candidates file: robots.txt and one named terms URL per listed host; none until the file is committed and read by cl-6.security)"
+     ],
+     "rules": [
+      "GET only, for each host in the scout's own committed candidates file (lets/scouts/<region>/candidates.json in PrompTugal__Agent__Reader, read by cl-6.security before the first request): its robots.txt and the ONE terms or legal-notice URL the scout names in that file; nothing else",
+      "client 'PrompTugalReader/0.1 (+https://promptugal.news)' and nothing else in the user agent; one request per host per 30 s",
+      "no content page, feed, sitemap, search, API, link followed, redirect to another host, login, browser, fetch service or web search tool",
+      "stops a host at the first refusal, challenge, 403, 429 or 5xx, records a gap, deletes what the refusal returned, never works round",
+      "keeps notes of the disallow groups and one line on the terms with the read date, not a copy",
+      "hosts cl-6.rights ruled class D are not requested",
+      "lists every request in its run report and searches.json"
+     ],
+     "authority": "P46 (policies.json at 91796133f6fc62a454450e581aaa7f0df5890f93): Dinis Cruz, typed in cl-6.abp's own session, 3 Dec 2026, time not shown to me, before my apply: \"yes to P46 as written in policies.json at commit 91796133f6fc62a454450e581aaa7f0df5890f93\"; the grant_text at that commit is the one in force, unchanged; expires 2026-12-10T23:59:59Z; takes effect for each scout when its role is active (start record) and its candidates file is committed and read by cl-6.security"
+    }
    },
    "cl-6.rights.helper.1": {
     "focus": "rights helper 1: drafts rulings and register entries for cl-6.rights from public terms already read; cl-6.rights alone signs and decides; the helper's drafts are proposals; Sonnet; it reads no host",
