@@ -1,7 +1,7 @@
 {
  "licence": "Code Apache-2.0, text CC BY 4.0; adapted from the ABP starter kit (https://sovereignwebsite.ai/abp/kit/) and the PrompTugal policy v1.20.1",
  "about": "The Agent Behaviour Policies of Dinis Cruz's cl-6 PrompTugal agents (Claude account 6, account F), as data: deny by default, one grant per agent. Read by .claude/hooks/abp.mjs. Only cl-6.abp edits this file; a relaxation only at Dinis Cruz's word. It sits beside the PrompTugal policy (PrompTugal__News__Website board/abp/policies.json v1.20.1, observe mode), which names no cl-6 agent; the GitHub and AWS side is cl-6.infra's (PrompTugal__IaC policy/abp.json).",
- "version": "1.7.167",
+ "version": "1.7.168",
  "operator": "Dinis Cruz",
  "kept_by": "cl-6.abp",
  "identity": {
@@ -4339,6 +4339,21 @@
      "cl-6.rights' ruling on the YouTube API terms and attribution",
      "cl-6.security passes the text and the Actions-path question",
      "Dinis's line ('yes to P71 as written in policies.json at commit <hash>') or a signed cl-6.decisions record, and his saving of the environment network secret"
+    ],
+    "status": "draft: not applied"
+   },
+   {
+    "id": "P72",
+    "since": "2026-12-03",
+    "role": "cl-6.sources",
+    "proposal": "re-word P51 and P55 for cl-6.sources' new session: two local commits replace the two lost ones, pushed in order (seed, then squad keys)",
+    "grant_text": "DRAFT. cl-6.sources (PrompTugal/AgileCell__Sites__PrompTugal-Sources, branch dev) may push, in this order and nothing else: (1) the seed commit 0e7b751766831660de34e75b89131029eab0ac87 (parent 29232f1, its RSA-4096 key addition, on origin 699aba3, its key commit that cl-6.security passed) adding exactly: .github/ci/signers.mjs (sha256 45f91eae357d989f5b8c096a066f15c23b448c011e637944847797902113873c); .github/ci/release-fetch.mjs (9abbac026f81174865710d69994f6b323a5771e4d709c9852447ff3344289b8e); .github/workflows/signers.yml (f64e18bbcac05ccb31f58e17e3799411b861e08b5c32180d6dd0e4126628b64b); .github/workflows/release.yml (66432490af23b5b1368148616f4b414c0e031431949e4db3c26b721c5940b8a3); .github/workflows/pages.yml (7ee3fa3b3611853b09005f9b309319e9a85a7de400bb7a1e930e6df3d8cd20ef), the first five byte for byte the cell-template files of PrompTugal__Agent__Infrastructure at da975be; and .github/ci/signers-pin.json (sha256 1143ddc428597c9d240e515000911fe25e654a08722cf7bd5dc07234a8a9d276), exactly {\"agents\": [\"cl-6.sources@PrompTugal.dinis\", \"cl-6.sources.designer@PrompTugal.dinis\", \"cl-6.sources.dev@PrompTugal.dinis\"], \"taggers\": [\"cl-6.sources@PrompTugal.dinis\"]} and a newline, no areas; (2) the squad keys commit 73edf05015622f72b9e684bbe6a3774852bd9f97 (parent 0e7b751) adding exactly site/keys/cl-6.sources.designer.json (sha256 1f85e1a5635f27c31a0aa852f2b6bd4280e77367c3e8e255dd7216a2c60a91f7, ssh SHA256:Ul+qf5yki3AW6SIWL7TmMQwQFryk1ER6shMR8LERUDo) and site/keys/cl-6.sources.dev.json (fc9b30e7d56da98e00e93dfe9f28170d726bcb00c38b5a3a3239a8099a18e8e6, ssh SHA256:fa7shvjcv/ZVA4UIaw2PiGihSJNdytp9hG9aHLVr528), each byte for byte as its owner published it. The pin already names the squad in commit 1, so the key files follow in commit 2: this replaces the one-commit shape of P55 for sources only. Push order 29232f1, 0e7b751, 73edf05, no force-push, no history rewrite. No other path, no other .github file, no board/keys.json. The grant is spent when 73edf05 is on origin dev. Any later change goes to cl-6.security and cl-6.abp. Expires 2026-12-10T23:59:59Z.",
+    "evidence": "cl-6.sources (session_016CrbJMdLGQqFXceLRcq66z, 11:15Z, data): old session's b102b10 and aa3623d were never pushed and are lost; new local commits 0e7b751 and 73edf05, same content, new key (SHA256:dbbCBeq1dvv3nTJn5pVuIhwuLPLORDxCNsJ+dvEtHl8). cl-6.security, direct to me 12:33Z by its clock (message read 11:15Z by mine): PASS on content for 0e7b751 (the five files recomputed byte-equal to da975be; the pin 1143ddc4... as sources reports) and PASS for 73edf05 (both key proofs verify in promptugal-keyproof; both sessions come from the maestro session where Dinis gave the reset word); it post-reviews the bytes on origin. I have not read the repository (outside my grant) and have not recomputed the hashes.",
+    "would_change": "cl-6.sources' writes by .github files and two other agents' public key files, once: a widening of kind (CI path; key trust), outside S2 and S3. P51 and P55 as applied do not match the new shape (P51 pins the lead only; P55 adds the pin and the keys in one commit).",
+    "conditions": [
+     "Dinis's own line in cl-6.abp's session naming P72 at its commit, or a decision record that quotes his words about P72",
+     "cl-6.security's pass of this text (it has passed the bytes)",
+     "the old P51 and P55 grants for cl-6.sources are treated as unspent and are closed by P72 once it is applied"
     ],
     "status": "draft: not applied"
    }
