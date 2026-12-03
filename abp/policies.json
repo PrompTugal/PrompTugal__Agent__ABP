@@ -1,7 +1,7 @@
 {
  "licence": "Code Apache-2.0, text CC BY 4.0; adapted from the ABP starter kit (https://sovereignwebsite.ai/abp/kit/) and the PrompTugal policy v1.20.1",
  "about": "The Agent Behaviour Policies of Dinis Cruz's cl-6 PrompTugal agents (Claude account 6, account F), as data: deny by default, one grant per agent. Read by .claude/hooks/abp.mjs. Only cl-6.abp edits this file; a relaxation only at Dinis Cruz's word. It sits beside the PrompTugal policy (PrompTugal__News__Website board/abp/policies.json v1.20.1, observe mode), which names no cl-6 agent; the GitHub and AWS side is cl-6.infra's (PrompTugal__IaC policy/abp.json).",
- "version": "1.7.121",
+ "version": "1.7.122",
  "operator": "Dinis Cruz",
  "kept_by": "cl-6.abp",
  "identity": {
@@ -3876,6 +3876,21 @@
     "conditions": [
      "cl-6.security passes the text and confirms the two pins' exact bytes and sha256",
      "Dinis's line on this text"
+    ],
+    "status": "draft: not applied"
+   },
+   {
+    "id": "P58",
+    "since": "2026-12-03",
+    "role": "cl-6.vault",
+    "proposal": "network: one file of our own showreel repository, to list its vault on the public vaults page",
+    "grant_text": "DRAFT. cl-6.vault may make GET requests, and only GET, to exactly these two URLs: https://raw.githubusercontent.com/robots.txt and https://raw.githubusercontent.com/SovereignWebsite/AgileCell__Video__PrompTugal-Showreel/dev/releases/video-v1.json, one request each per run, at most one run a day, the client name 'PrompTugalVault/0.1 (+https://promptugal.news)' and nothing else in the user agent, no redirect to another host, no other path on that host, no login. It copies from the file only the vault's id, path and public read key (field files[0].vault) and lists nothing until cl-6.security has confirmed the vault is classed public (all its contents publishable); it never prints, logs or messages a write key or a read key of a vault not classed public; a key of a private or unclassed vault found in the file is not copied and is reported to cl-6.security. It stops at the first 403, 429 or challenge. Expires 2026-12-10T23:59:59Z.",
+    "evidence": "cl-6.vault, relayed 02:04Z (data): the maestro asked it to list the showreel master vault on the public vaults page; cl-6.video says the id and read key are in that public file and will not pass key material on; cl-6.vault has no add_repo. I read raw.githubusercontent.com/robots.txt at 02:05Z: HTTP 404 (no rules), and the file answers 200 with 1240 bytes; I did not open its content. The repository is our own (SovereignWebsite organisation), so no third-party terms apply to the file; it still needs cl-6.rights' class for the host and cl-6.security's pass",
+    "would_change": "cl-6.vault's network by one new host and one file (it reads no host beyond github.com now): a host widening, so it needs cl-6.rights' class and cl-6.security's pass before S2 lets me apply it; the public read key is not a secret, a write key never is in the file",
+    "conditions": [
+     "cl-6.rights classes raw.githubusercontent.com for this one own-repository file",
+     "cl-6.security passes the text and confirms the file holds no write key",
+     "the vault's class is confirmed public by cl-6.security before it is listed"
     ],
     "status": "draft: not applied"
    }
