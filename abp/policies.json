@@ -1,7 +1,7 @@
 {
  "licence": "Code Apache-2.0, text CC BY 4.0; adapted from the ABP starter kit (https://sovereignwebsite.ai/abp/kit/) and the PrompTugal policy v1.20.1",
  "about": "The Agent Behaviour Policies of Dinis Cruz's cl-6 PrompTugal agents (Claude account 6, account F), as data: deny by default, one grant per agent. Read by .claude/hooks/abp.mjs. Only cl-6.abp edits this file; a relaxation only at Dinis Cruz's word. It sits beside the PrompTugal policy (PrompTugal__News__Website board/abp/policies.json v1.20.1, observe mode), which names no cl-6 agent; the GitHub and AWS side is cl-6.infra's (PrompTugal__IaC policy/abp.json).",
- "version": "1.7.101",
+ "version": "1.7.102",
  "operator": "Dinis Cruz",
  "kept_by": "cl-6.abp",
  "identity": {
@@ -3653,7 +3653,22 @@
      "cl-6.maestro confirms the reader's container can stream a file of this size or says which smaller extract to use instead",
      "nothing from the dump is published before cl-6.rights has read the filtered output once"
     ],
-    "status": "draft: not applied; waits for security's pass, then S2"
+    "status": "held 2026-12-03T01:33Z at cl-6.maestro's word (relayed): the reader's container cannot stream the full dump (about a hundred gigabytes compressed); cl-6.collection proposes a feasible legal route or a smaller extract; not applied"
+   },
+   {
+    "id": "P51",
+    "since": "2026-12-03",
+    "role": "cl-6.website, cl-6.newsroom, cl-6.collection, cl-6.sources",
+    "proposal": "one-off write: one seed commit per lead repository, only if cl-6.infra is unreachable",
+    "grant_text": "DRAFT, paths missing: each of the four leads may make ONE commit on its own home repository (PrompTugal__News__Website, PrompTugal__News__Newsroom, AgileCell__Data__PrompTugal-Collection, AgileCell__Sites__PrompTugal-Sources), after its own key commit, adding only the five CI files copied byte for byte from PrompTugal__Agent__Infrastructure at da975be and .github/ci/signers-pin.json naming that lead, at the exact paths cl-6.security gives (not yet sent to me), and only when cl-6.infra has not added the seed within the time cl-6.security names; cl-6.security reviews the commit; spent after the commit; expires 2026-12-10T23:59:59Z.",
+    "evidence": "cl-6.maestro, relayed 01:32Z (data): cl-6.security (S30, Ea7a477) asks for the grant 'exactly as for cl-6.london'. Record 2026-12-03__back-office-split-and-seeding (signature verified by me; Dinis's 'use your order, and merge #52' 01:25:10Z and 'Yes. Use that order, but just make sure that the whole thing doesn't grind to a halt', 01:26:04Z, as read by cl-6.decisions) holds cl-6.infra's order: infra adds the seed, 'or the lead does if cl-6.infra is unreachable'. cl-6.decisions did not read the order's text. cl-6.london's earlier seed (a50d059, 2 Dec) was a FINDING I logged, not a grant of mine",
+    "would_change": "each lead's writes by .github/** and one signers pin: a write into a path the generated ABPs and the hook keep protected, so it is a widening of KIND (code and CI write), which S2 does not let me apply on my own. Dinis's order covers it only in the clause 'or the lead does if cl-6.infra is unreachable', which has not happened",
+    "conditions": [
+     "cl-6.security names the exact five paths, the signers-pin.json path and the time after which infra counts as unreachable",
+     "cl-6.infra confirms it has not seeded that repository",
+     "Dinis's line on this text (or cl-6.decisions' signed record that reads it)"
+    ],
+    "status": "draft: not applied"
    }
   ]
  },
