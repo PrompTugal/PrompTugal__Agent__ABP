@@ -1,7 +1,7 @@
 {
  "licence": "Code Apache-2.0, text CC BY 4.0; adapted from the ABP starter kit (https://sovereignwebsite.ai/abp/kit/) and the PrompTugal policy v1.20.1",
  "about": "The Agent Behaviour Policies of Dinis Cruz's cl-6 PrompTugal agents (Claude account 6, account F), as data: deny by default, one grant per agent. Read by .claude/hooks/abp.mjs. Only cl-6.abp edits this file; a relaxation only at Dinis Cruz's word. It sits beside the PrompTugal policy (PrompTugal__News__Website board/abp/policies.json v1.20.1, observe mode), which names no cl-6 agent; the GitHub and AWS side is cl-6.infra's (PrompTugal__IaC policy/abp.json).",
- "version": "1.7.97",
+ "version": "1.7.98",
  "operator": "Dinis Cruz",
  "kept_by": "cl-6.abp",
  "identity": {
@@ -2539,6 +2539,178 @@
    "first_prompt_must_state": "its grant: its drafts area in the rights home only; cl-6.rights alone signs; no network read; its key alone first with a local signer",
    "started_by": "cl-6.maestro, in its own session, on Dinis's word (R4); this entry is the grant, not the start",
    "authority": "Dinis Cruz, typed in cl-6.abp's own session, 3 Dec 2026, time not shown to me, before my apply: \"start the scouts and helpers, I name all nine\" (the nine being those cl-6.maestro listed: cl-6.scout.norte, .centro, .lvt, .alentejo, .algarve, .madeira, .acores and cl-6.rights.helper.1 and .2); a naming line for cl-6.decisions' question on b584216; narrow grants only: own paths in the named repository, no network except P46 for the scouts once their candidates files are read by cl-6.security, no website, no add_repo, no session or schedule"
+  },
+  "cl-6.website": {
+   "focus": "the lead of the website v2 cell (the main site): plans and builds the NEW PrompTugal__News__Website (IaC #50) in parallel with the live site (the current repository is renamed to the Web Summit edition; exact spelling being confirmed); decides the build order and briefs the owning roles; the live site is not touched",
+   "writes": [
+    "*.md",
+    "*.json",
+    "docs/**",
+    "notes/**",
+    "drafts/**",
+    "briefs/**",
+    "strategy/**",
+    "data/**",
+    "site/**",
+    "content/**"
+   ],
+   "writes_note": "in the NEW PrompTugal/PrompTugal__News__Website only (created by IaC #50); NOT in the renamed live repository PrompTugal__News__Website__WebSumit-Edition; stopgap list without .github/**, .claude/**; narrowed when the layout is known",
+   "subagents": false,
+   "repos": [
+    "PrompTugal/PrompTugal__News__Website"
+   ],
+   "never": "uses any connector, posts or sends anything outside, attaches a repository (no add_repo), starts a session or a scheduled task, uses a sub-agent, writes outside its own repository, writes any file of the live website repository, writes .github or .claude (security's rules to be copied first), holds a key or token anywhere, reads a host beyond github.com, names a private person; no new host",
+   "model": "opus",
+   "first_prompt_must_state": "its grant: its own repository only; no write in the live website; no connector, no add_repo, no session, no schedule; its own key alone first with a local signer",
+   "started_by": "cl-6.maestro, in its own session, on Dinis's word (R4); this entry is the grant, not the start",
+   "authority": "record 2026-12-03__squads-named-start (d975d9d, SovereignWebsite/Site__Agent__Decisions): signature verified against the cl-6.decisions key confirmed by Dinis in my session, revoked.json empty; Dinis's own words with session and event_uuid (99582e90-8d67-4a7f-b3a6-70b5d8aa9b49, cl-6.maestro's session, 2026-12-03T01:21:59Z): \"yes, I name the squads as written, start them on Opus\", answering my line shown to him at 01:20:58Z (event 248993dd); not covered: the sources repository (IaC #52), any write to the renamed live site, wakes, any host; the repositories exist (public ls-remote: News__Website fd47d80, News__Newsroom 8059332, Collection 0880f98)"
+  },
+  "cl-6.website.designer": {
+   "focus": "the designer of the website cell: designs the main site (layout, flow, copy suggestions as briefs) and hands designs to the cell's builder; writes no code",
+   "writes": [
+    "*.md",
+    "docs/**",
+    "notes/**",
+    "drafts/**",
+    "briefs/**",
+    "design/**"
+   ],
+   "writes_note": "in PrompTugal/PrompTugal__News__Website only (new repository, IaC); stopgap list without .github/**, .claude/**; narrowed when the layout is known; model Sonnet (relayed; the policy sets none)",
+   "subagents": false,
+   "repos": [
+    "PrompTugal/PrompTugal__News__Website"
+   ],
+   "never": "uses any connector, posts or sends anything outside, attaches a repository (no add_repo), starts a session or a scheduled task, uses a sub-agent, writes outside its own cell repository, writes any file of the renamed live website repository, writes .github or .claude (security's rules to be copied first), holds a key or token anywhere, reads a host beyond github.com, names a private person; no new host",
+   "model": "opus",
+   "first_prompt_must_state": "its grant: its cell repository only; no write in the renamed live website; no connector, no add_repo, no session, no schedule, no host; its own key alone first with a local signer",
+   "started_by": "cl-6.maestro, in its own session, on Dinis's word (R4); this entry is the grant, not the start",
+   "authority": "record 2026-12-03__squads-named-start (d975d9d, SovereignWebsite/Site__Agent__Decisions): signature verified against the cl-6.decisions key confirmed by Dinis in my session, revoked.json empty; Dinis's own words with session and event_uuid (99582e90-8d67-4a7f-b3a6-70b5d8aa9b49, cl-6.maestro's session, 2026-12-03T01:21:59Z): \"yes, I name the squads as written, start them on Opus\", answering my line shown to him at 01:20:58Z (event 248993dd); not covered: the sources repository (IaC #52), any write to the renamed live site, wakes, any host; the repositories exist (public ls-remote: News__Website fd47d80, News__Newsroom 8059332, Collection 0880f98)"
+  },
+  "cl-6.website.dev": {
+   "focus": "the builder of the website cell: builds the main site in the cell's repository from the designer's briefs; code and pages inside this repository only; no write in the live site or in another cell's repository",
+   "writes": [
+    "*.md",
+    "*.json",
+    "docs/**",
+    "notes/**",
+    "drafts/**",
+    "briefs/**",
+    "strategy/**",
+    "data/**",
+    "site/**",
+    "content/**",
+    "tools/**",
+    "src/**",
+    "tests/**"
+   ],
+   "writes_note": "in PrompTugal/PrompTugal__News__Website only (new repository, IaC); stopgap list without .github/**, .claude/**; narrowed when the layout is known; model Sonnet (relayed; the policy sets none)",
+   "subagents": false,
+   "repos": [
+    "PrompTugal/PrompTugal__News__Website"
+   ],
+   "never": "uses any connector, posts or sends anything outside, attaches a repository (no add_repo), starts a session or a scheduled task, uses a sub-agent, writes outside its own cell repository, writes any file of the renamed live website repository, writes .github or .claude (security's rules to be copied first), holds a key or token anywhere, reads a host beyond github.com, names a private person; no new host",
+   "model": "opus",
+   "first_prompt_must_state": "its grant: its cell repository only; no write in the renamed live website; no connector, no add_repo, no session, no schedule, no host; its own key alone first with a local signer",
+   "started_by": "cl-6.maestro, in its own session, on Dinis's word (R4); this entry is the grant, not the start",
+   "authority": "record 2026-12-03__squads-named-start (d975d9d, SovereignWebsite/Site__Agent__Decisions): signature verified against the cl-6.decisions key confirmed by Dinis in my session, revoked.json empty; Dinis's own words with session and event_uuid (99582e90-8d67-4a7f-b3a6-70b5d8aa9b49, cl-6.maestro's session, 2026-12-03T01:21:59Z): \"yes, I name the squads as written, start them on Opus\", answering my line shown to him at 01:20:58Z (event 248993dd); not covered: the sources repository (IaC #52), any write to the renamed live site, wakes, any host; the repositories exist (public ls-remote: News__Website fd47d80, News__Newsroom 8059332, Collection 0880f98)"
+  },
+  "cl-6.newsroom": {
+   "focus": "the lead of the back-office cell (the newsroom, separate from the public site): plans the newsroom's pages and tools in PrompTugal__News__Newsroom, the admin and operations view, and briefs the owning roles; no write in the public site",
+   "writes": [
+    "*.md",
+    "*.json",
+    "docs/**",
+    "notes/**",
+    "drafts/**",
+    "briefs/**",
+    "strategy/**",
+    "data/**",
+    "site/**",
+    "content/**"
+   ],
+   "writes_note": "in PrompTugal/PrompTugal__News__Newsroom only (not created yet); a stopgap list without .github/**, .claude/**; narrowed when the layout is known; model: Opus (maestro's relay; the policy sets none)",
+   "subagents": false,
+   "repos": [
+    "PrompTugal/PrompTugal__News__Newsroom"
+   ],
+   "never": "uses any connector, posts or sends anything outside, attaches a repository (no add_repo), starts a session or a scheduled task, uses a sub-agent, writes outside its own repository, writes any file of the live website repository, writes .github or .claude (security's rules to be copied first), holds a key or token anywhere, reads a host beyond github.com, names a private person; no new host",
+   "model": "opus",
+   "first_prompt_must_state": "its grant: its own repository only; no write in the live website; no connector, no add_repo, no session, no schedule; its own key alone first with a local signer",
+   "started_by": "cl-6.maestro, in its own session, on Dinis's word (R4); this entry is the grant, not the start",
+   "authority": "record 2026-12-03__squads-named-start (d975d9d, SovereignWebsite/Site__Agent__Decisions): signature verified against the cl-6.decisions key confirmed by Dinis in my session, revoked.json empty; Dinis's own words with session and event_uuid (99582e90-8d67-4a7f-b3a6-70b5d8aa9b49, cl-6.maestro's session, 2026-12-03T01:21:59Z): \"yes, I name the squads as written, start them on Opus\", answering my line shown to him at 01:20:58Z (event 248993dd); not covered: the sources repository (IaC #52), any write to the renamed live site, wakes, any host; the repositories exist (public ls-remote: News__Website fd47d80, News__Newsroom 8059332, Collection 0880f98)"
+  },
+  "cl-6.newsroom.designer": {
+   "focus": "the designer of the newsroom cell: designs the back office (the newsroom) (layout, flow, copy suggestions as briefs) and hands designs to the cell's builder; writes no code",
+   "writes": [
+    "*.md",
+    "docs/**",
+    "notes/**",
+    "drafts/**",
+    "briefs/**",
+    "design/**"
+   ],
+   "writes_note": "in PrompTugal/PrompTugal__News__Newsroom only (new repository, IaC); stopgap list without .github/**, .claude/**; narrowed when the layout is known; model Sonnet (relayed; the policy sets none)",
+   "subagents": false,
+   "repos": [
+    "PrompTugal/PrompTugal__News__Newsroom"
+   ],
+   "never": "uses any connector, posts or sends anything outside, attaches a repository (no add_repo), starts a session or a scheduled task, uses a sub-agent, writes outside its own cell repository, writes any file of the renamed live website repository, writes .github or .claude (security's rules to be copied first), holds a key or token anywhere, reads a host beyond github.com, names a private person; no new host",
+   "model": "opus",
+   "first_prompt_must_state": "its grant: its cell repository only; no write in the renamed live website; no connector, no add_repo, no session, no schedule, no host; its own key alone first with a local signer",
+   "started_by": "cl-6.maestro, in its own session, on Dinis's word (R4); this entry is the grant, not the start",
+   "authority": "record 2026-12-03__squads-named-start (d975d9d, SovereignWebsite/Site__Agent__Decisions): signature verified against the cl-6.decisions key confirmed by Dinis in my session, revoked.json empty; Dinis's own words with session and event_uuid (99582e90-8d67-4a7f-b3a6-70b5d8aa9b49, cl-6.maestro's session, 2026-12-03T01:21:59Z): \"yes, I name the squads as written, start them on Opus\", answering my line shown to him at 01:20:58Z (event 248993dd); not covered: the sources repository (IaC #52), any write to the renamed live site, wakes, any host; the repositories exist (public ls-remote: News__Website fd47d80, News__Newsroom 8059332, Collection 0880f98)"
+  },
+  "cl-6.newsroom.dev": {
+   "focus": "the builder of the newsroom cell: builds the back office (the newsroom) in the cell's repository from the designer's briefs; code and pages inside this repository only; no write in the live site or in another cell's repository",
+   "writes": [
+    "*.md",
+    "*.json",
+    "docs/**",
+    "notes/**",
+    "drafts/**",
+    "briefs/**",
+    "strategy/**",
+    "data/**",
+    "site/**",
+    "content/**",
+    "tools/**",
+    "src/**",
+    "tests/**"
+   ],
+   "writes_note": "in PrompTugal/PrompTugal__News__Newsroom only (new repository, IaC); stopgap list without .github/**, .claude/**; narrowed when the layout is known; model Sonnet (relayed; the policy sets none)",
+   "subagents": false,
+   "repos": [
+    "PrompTugal/PrompTugal__News__Newsroom"
+   ],
+   "never": "uses any connector, posts or sends anything outside, attaches a repository (no add_repo), starts a session or a scheduled task, uses a sub-agent, writes outside its own cell repository, writes any file of the renamed live website repository, writes .github or .claude (security's rules to be copied first), holds a key or token anywhere, reads a host beyond github.com, names a private person; no new host",
+   "model": "opus",
+   "first_prompt_must_state": "its grant: its cell repository only; no write in the renamed live website; no connector, no add_repo, no session, no schedule, no host; its own key alone first with a local signer",
+   "started_by": "cl-6.maestro, in its own session, on Dinis's word (R4); this entry is the grant, not the start",
+   "authority": "record 2026-12-03__squads-named-start (d975d9d, SovereignWebsite/Site__Agent__Decisions): signature verified against the cl-6.decisions key confirmed by Dinis in my session, revoked.json empty; Dinis's own words with session and event_uuid (99582e90-8d67-4a7f-b3a6-70b5d8aa9b49, cl-6.maestro's session, 2026-12-03T01:21:59Z): \"yes, I name the squads as written, start them on Opus\", answering my line shown to him at 01:20:58Z (event 248993dd); not covered: the sources repository (IaC #52), any write to the renamed live site, wakes, any host; the repositories exist (public ls-remote: News__Website fd47d80, News__Newsroom 8059332, Collection 0880f98)"
+  },
+  "cl-6.collection": {
+   "focus": "the lead of the data-collection cell: plans and routes the collection of sourced data (scouts, readers, rights helpers) in AgileCell__Data__PrompTugal-Collection and records what each source allows; it reads no host itself; its helpers' network grants stay their own (P46 and later)",
+   "writes": [
+    "*.md",
+    "*.json",
+    "docs/**",
+    "notes/**",
+    "drafts/**",
+    "briefs/**",
+    "strategy/**",
+    "data/**",
+    "tools/**"
+   ],
+   "writes_note": "in PrompTugal/AgileCell__Data__PrompTugal-Collection only (not created yet); a stopgap list without .github/**, .claude/**; narrowed when the layout is known; model: Opus (maestro's relay; the policy sets none)",
+   "subagents": false,
+   "repos": [
+    "PrompTugal/AgileCell__Data__PrompTugal-Collection"
+   ],
+   "never": "uses any connector, posts or sends anything outside, attaches a repository (no add_repo), starts a session or a scheduled task, uses a sub-agent, writes outside its own repository, writes any file of the live website repository, writes .github or .claude (security's rules to be copied first), holds a key or token anywhere, reads a host beyond github.com, names a private person; no new host",
+   "model": "opus",
+   "first_prompt_must_state": "its grant: its own repository only; no write in the live website; no connector, no add_repo, no session, no schedule; its own key alone first with a local signer",
+   "started_by": "cl-6.maestro, in its own session, on Dinis's word (R4); this entry is the grant, not the start",
+   "authority": "record 2026-12-03__squads-named-start (d975d9d, SovereignWebsite/Site__Agent__Decisions): signature verified against the cl-6.decisions key confirmed by Dinis in my session, revoked.json empty; Dinis's own words with session and event_uuid (99582e90-8d67-4a7f-b3a6-70b5d8aa9b49, cl-6.maestro's session, 2026-12-03T01:21:59Z): \"yes, I name the squads as written, start them on Opus\", answering my line shown to him at 01:20:58Z (event 248993dd); not covered: the sources repository (IaC #52), any write to the renamed live site, wakes, any host; the repositories exist (public ls-remote: News__Website fd47d80, News__Newsroom 8059332, Collection 0880f98)"
   }
  },
  "workers": {
@@ -3898,6 +4070,21 @@
     "the new PrompTugal__News__Website: cl-6.website (draft) and P48 only"
    ],
    "verified": "exact spelling with one m confirmed by ls-remote; narrower wins"
+  },
+  {
+   "record": "2026-12-03__squads-named-start (d975d9d)",
+   "at": "2026-12-03T01:24Z",
+   "applied": [
+    "roles cl-6.website, .designer, .dev, cl-6.newsroom, .designer, .dev and cl-6.collection moved from draft_roles to roles, model opus; policy v1.7.98"
+   ],
+   "not_applied": [
+    "the sources squad (repository after IaC #52)",
+    "any write to the renamed live site",
+    "wakes",
+    "any host",
+    "cl-6.vault (a separate naming)"
+   ],
+   "verified": "signature good; revoked empty; his words 99582e90 quoted in the record; repositories exist (ls-remote)"
   }
  ],
  "findings": [
@@ -4556,171 +4743,6 @@
      ],
      "authority": "P32 (policies.json at dde02e4a2ad97a0a879521ab195ed09bf09fb765): Dinis Cruz, typed in cl-6.abp's own session, 2 Dec 2026, time not shown to me, before 11:43:27Z (my apply): \"yes to P32 as written in policies.json at commit dde02e4a2ad97a0a879521ab195ed09bf09fb765\"; the grant_text at that commit is the one in force, unchanged; expires 2026-12-31T23:59:59Z; the grant takes effect for a town agent only when that role is active (start record, R4) | P33 (policies.json at 6929e42441a39c44b8bb08cc3e04fb06c32e7134): Dinis Cruz, typed in cl-6.abp's own session, 2 Dec 2026, time not shown to me, before my apply: \"yes to P33 as written in policies.json at commit 6929e42441a39c44b8bb08cc3e04fb06c32e7134\"; the grant_text at that commit is the one in force, unchanged; every P32 rule applies; expires 2026-12-31T23:59:59Z; takes effect when the role is active (start record, R4)"
     }
-   },
-   "cl-6.website": {
-    "focus": "the lead of the website v2 cell (the main site): plans and builds the NEW PrompTugal__News__Website (IaC #50) in parallel with the live site (the current repository is renamed to the Web Summit edition; exact spelling being confirmed); decides the build order and briefs the owning roles; the live site is not touched",
-    "writes": [
-     "*.md",
-     "*.json",
-     "docs/**",
-     "notes/**",
-     "drafts/**",
-     "briefs/**",
-     "strategy/**",
-     "data/**",
-     "site/**",
-     "content/**"
-    ],
-    "writes_note": "in the NEW PrompTugal/PrompTugal__News__Website only (IaC #50; created after the rename of the current one); NOT in the renamed live repository; stopgap list without .github/**, .claude/**; narrowed when the layout is known",
-    "subagents": false,
-    "repos": [
-     "PrompTugal/PrompTugal__News__Website (the NEW repository of IaC #50, created after the current one is renamed)"
-    ],
-    "never": "uses any connector, posts or sends anything outside, attaches a repository (no add_repo), starts a session or a scheduled task, uses a sub-agent, writes outside its own repository, writes any file of the live website repository, writes .github or .claude (security's rules to be copied first), holds a key or token anywhere, reads a host beyond github.com, names a private person; no new host",
-    "model": "opus",
-    "not_active": "DRAFT: a NEW role: Dinis's naming line (his words relayed by cl-6.maestro, 3 Dec ~01:10Z: 'start a cell for the homepage, for the main site, ... for the back office, ... for the data collection ... start them on Opus' name the cells, not the three roles) and the repository (IaC PR asked of cl-6.infra, Dinis merges) are needed; cl-6.maestro starts it (R4)",
-    "first_prompt_must_state": "its grant: its own repository only; no write in the live website; no connector, no add_repo, no session, no schedule; its own key alone first with a local signer"
-   },
-   "cl-6.newsroom": {
-    "focus": "the lead of the back-office cell (the newsroom, separate from the public site): plans the newsroom's pages and tools in PrompTugal__News__Newsroom, the admin and operations view, and briefs the owning roles; no write in the public site",
-    "writes": [
-     "*.md",
-     "*.json",
-     "docs/**",
-     "notes/**",
-     "drafts/**",
-     "briefs/**",
-     "strategy/**",
-     "data/**",
-     "site/**",
-     "content/**"
-    ],
-    "writes_note": "in PrompTugal/PrompTugal__News__Newsroom only (not created yet); a stopgap list without .github/**, .claude/**; narrowed when the layout is known; model: Opus (maestro's relay; the policy sets none)",
-    "subagents": false,
-    "repos": [
-     "PrompTugal/PrompTugal__News__Newsroom"
-    ],
-    "never": "uses any connector, posts or sends anything outside, attaches a repository (no add_repo), starts a session or a scheduled task, uses a sub-agent, writes outside its own repository, writes any file of the live website repository, writes .github or .claude (security's rules to be copied first), holds a key or token anywhere, reads a host beyond github.com, names a private person; no new host",
-    "model": "opus",
-    "not_active": "DRAFT: a NEW role: Dinis's naming line (his words relayed by cl-6.maestro, 3 Dec ~01:10Z: 'start a cell for the homepage, for the main site, ... for the back office, ... for the data collection ... start them on Opus' name the cells, not the three roles) and the repository (IaC PR asked of cl-6.infra, Dinis merges) are needed; cl-6.maestro starts it (R4)",
-    "first_prompt_must_state": "its grant: its own repository only; no write in the live website; no connector, no add_repo, no session, no schedule; its own key alone first with a local signer"
-   },
-   "cl-6.collection": {
-    "focus": "the lead of the data-collection cell: plans and routes the collection of sourced data (scouts, readers, rights helpers) in AgileCell__Data__PrompTugal-Collection and records what each source allows; it reads no host itself; its helpers' network grants stay their own (P46 and later)",
-    "writes": [
-     "*.md",
-     "*.json",
-     "docs/**",
-     "notes/**",
-     "drafts/**",
-     "briefs/**",
-     "strategy/**",
-     "data/**",
-     "tools/**"
-    ],
-    "writes_note": "in PrompTugal/AgileCell__Data__PrompTugal-Collection only (not created yet); a stopgap list without .github/**, .claude/**; narrowed when the layout is known; model: Opus (maestro's relay; the policy sets none)",
-    "subagents": false,
-    "repos": [
-     "PrompTugal/AgileCell__Data__PrompTugal-Collection"
-    ],
-    "never": "uses any connector, posts or sends anything outside, attaches a repository (no add_repo), starts a session or a scheduled task, uses a sub-agent, writes outside its own repository, writes any file of the live website repository, writes .github or .claude (security's rules to be copied first), holds a key or token anywhere, reads a host beyond github.com, names a private person; no new host",
-    "model": "opus",
-    "not_active": "DRAFT: a NEW role: Dinis's naming line (his words relayed by cl-6.maestro, 3 Dec ~01:10Z: 'start a cell for the homepage, for the main site, ... for the back office, ... for the data collection ... start them on Opus' name the cells, not the three roles) and the repository (IaC PR asked of cl-6.infra, Dinis merges) are needed; cl-6.maestro starts it (R4)",
-    "first_prompt_must_state": "its grant: its own repository only; no write in the live website; no connector, no add_repo, no session, no schedule; its own key alone first with a local signer"
-   },
-   "cl-6.website.designer": {
-    "focus": "the designer of the website cell: designs the main site (layout, flow, copy suggestions as briefs) and hands designs to the cell's builder; writes no code",
-    "writes": [
-     "*.md",
-     "docs/**",
-     "notes/**",
-     "drafts/**",
-     "briefs/**",
-     "design/**"
-    ],
-    "writes_note": "in PrompTugal/PrompTugal__News__Website only (new repository, IaC); stopgap list without .github/**, .claude/**; narrowed when the layout is known; model Sonnet (relayed; the policy sets none)",
-    "subagents": false,
-    "repos": [
-     "PrompTugal/PrompTugal__News__Website"
-    ],
-    "never": "uses any connector, posts or sends anything outside, attaches a repository (no add_repo), starts a session or a scheduled task, uses a sub-agent, writes outside its own cell repository, writes any file of the renamed live website repository, writes .github or .claude (security's rules to be copied first), holds a key or token anywhere, reads a host beyond github.com, names a private person; no new host",
-    "model": "sonnet",
-    "not_active": "DRAFT: a NEW role in a squad (lead, designer, builder per cell): Dinis's naming line is needed (his words relayed by cl-6.maestro, 3 Dec ~01:20Z: cells are squads, each with a designer and a website: 'An agile cell is a squad'); the cell repository must exist (IaC, his merge); cl-6.maestro starts it (R4)",
-    "first_prompt_must_state": "its grant: its cell repository only; no write in the renamed live website; no connector, no add_repo, no session, no schedule, no host; its own key alone first with a local signer"
-   },
-   "cl-6.website.dev": {
-    "focus": "the builder of the website cell: builds the main site in the cell's repository from the designer's briefs; code and pages inside this repository only; no write in the live site or in another cell's repository",
-    "writes": [
-     "*.md",
-     "*.json",
-     "docs/**",
-     "notes/**",
-     "drafts/**",
-     "briefs/**",
-     "strategy/**",
-     "data/**",
-     "site/**",
-     "content/**",
-     "tools/**",
-     "src/**",
-     "tests/**"
-    ],
-    "writes_note": "in PrompTugal/PrompTugal__News__Website only (new repository, IaC); stopgap list without .github/**, .claude/**; narrowed when the layout is known; model Sonnet (relayed; the policy sets none)",
-    "subagents": false,
-    "repos": [
-     "PrompTugal/PrompTugal__News__Website"
-    ],
-    "never": "uses any connector, posts or sends anything outside, attaches a repository (no add_repo), starts a session or a scheduled task, uses a sub-agent, writes outside its own cell repository, writes any file of the renamed live website repository, writes .github or .claude (security's rules to be copied first), holds a key or token anywhere, reads a host beyond github.com, names a private person; no new host",
-    "model": "sonnet",
-    "not_active": "DRAFT: a NEW role in a squad (lead, designer, builder per cell): Dinis's naming line is needed (his words relayed by cl-6.maestro, 3 Dec ~01:20Z: cells are squads, each with a designer and a website: 'An agile cell is a squad'); the cell repository must exist (IaC, his merge); cl-6.maestro starts it (R4)",
-    "first_prompt_must_state": "its grant: its cell repository only; no write in the renamed live website; no connector, no add_repo, no session, no schedule, no host; its own key alone first with a local signer"
-   },
-   "cl-6.newsroom.designer": {
-    "focus": "the designer of the newsroom cell: designs the back office (the newsroom) (layout, flow, copy suggestions as briefs) and hands designs to the cell's builder; writes no code",
-    "writes": [
-     "*.md",
-     "docs/**",
-     "notes/**",
-     "drafts/**",
-     "briefs/**",
-     "design/**"
-    ],
-    "writes_note": "in PrompTugal/PrompTugal__News__Newsroom only (new repository, IaC); stopgap list without .github/**, .claude/**; narrowed when the layout is known; model Sonnet (relayed; the policy sets none)",
-    "subagents": false,
-    "repos": [
-     "PrompTugal/PrompTugal__News__Newsroom"
-    ],
-    "never": "uses any connector, posts or sends anything outside, attaches a repository (no add_repo), starts a session or a scheduled task, uses a sub-agent, writes outside its own cell repository, writes any file of the renamed live website repository, writes .github or .claude (security's rules to be copied first), holds a key or token anywhere, reads a host beyond github.com, names a private person; no new host",
-    "model": "sonnet",
-    "not_active": "DRAFT: a NEW role in a squad (lead, designer, builder per cell): Dinis's naming line is needed (his words relayed by cl-6.maestro, 3 Dec ~01:20Z: cells are squads, each with a designer and a website: 'An agile cell is a squad'); the cell repository must exist (IaC, his merge); cl-6.maestro starts it (R4)",
-    "first_prompt_must_state": "its grant: its cell repository only; no write in the renamed live website; no connector, no add_repo, no session, no schedule, no host; its own key alone first with a local signer"
-   },
-   "cl-6.newsroom.dev": {
-    "focus": "the builder of the newsroom cell: builds the back office (the newsroom) in the cell's repository from the designer's briefs; code and pages inside this repository only; no write in the live site or in another cell's repository",
-    "writes": [
-     "*.md",
-     "*.json",
-     "docs/**",
-     "notes/**",
-     "drafts/**",
-     "briefs/**",
-     "strategy/**",
-     "data/**",
-     "site/**",
-     "content/**",
-     "tools/**",
-     "src/**",
-     "tests/**"
-    ],
-    "writes_note": "in PrompTugal/PrompTugal__News__Newsroom only (new repository, IaC); stopgap list without .github/**, .claude/**; narrowed when the layout is known; model Sonnet (relayed; the policy sets none)",
-    "subagents": false,
-    "repos": [
-     "PrompTugal/PrompTugal__News__Newsroom"
-    ],
-    "never": "uses any connector, posts or sends anything outside, attaches a repository (no add_repo), starts a session or a scheduled task, uses a sub-agent, writes outside its own cell repository, writes any file of the renamed live website repository, writes .github or .claude (security's rules to be copied first), holds a key or token anywhere, reads a host beyond github.com, names a private person; no new host",
-    "model": "sonnet",
-    "not_active": "DRAFT: a NEW role in a squad (lead, designer, builder per cell): Dinis's naming line is needed (his words relayed by cl-6.maestro, 3 Dec ~01:20Z: cells are squads, each with a designer and a website: 'An agile cell is a squad'); the cell repository must exist (IaC, his merge); cl-6.maestro starts it (R4)",
-    "first_prompt_must_state": "its grant: its cell repository only; no write in the renamed live website; no connector, no add_repo, no session, no schedule, no host; its own key alone first with a local signer"
    },
    "cl-6.sources": {
     "focus": "the lead of the sources cell: plans the sources pages: a page that shows, per region, every source we use and what we get from it and briefs its designer and builder; reads no host; the sources it shows come from the data-collection cell's records",
