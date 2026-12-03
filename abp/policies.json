@@ -1,7 +1,7 @@
 {
  "licence": "Code Apache-2.0, text CC BY 4.0; adapted from the ABP starter kit (https://sovereignwebsite.ai/abp/kit/) and the PrompTugal policy v1.20.1",
  "about": "The Agent Behaviour Policies of Dinis Cruz's cl-6 PrompTugal agents (Claude account 6, account F), as data: deny by default, one grant per agent. Read by .claude/hooks/abp.mjs. Only cl-6.abp edits this file; a relaxation only at Dinis Cruz's word. It sits beside the PrompTugal policy (PrompTugal__News__Website board/abp/policies.json v1.20.1, observe mode), which names no cl-6 agent; the GitHub and AWS side is cl-6.infra's (PrompTugal__IaC policy/abp.json).",
- "version": "1.7.84",
+ "version": "1.7.85",
  "operator": "Dinis Cruz",
  "kept_by": "cl-6.abp",
  "identity": {
@@ -4428,9 +4428,9 @@
    "cl-6.rights.helper.1": {
     "focus": "rights helper 1: drafts rulings and register entries for cl-6.rights from public terms already read; cl-6.rights alone signs and decides; the helper's drafts are proposals; Sonnet; it reads no host",
     "writes": [
-     "site/factory/dinis-cruz/account-f/register/drafts/helper-1/**"
+     "site/factory/dinis-cruz/account-f/register/drafts/cl-6.rights.helper.1/**"
     ],
-    "writes_note": "in PrompTugal/PrompTugal__Agent__Rights (its one source), its own drafts area only; it never writes a register file that cl-6.rights signs",
+    "writes_note": "in PrompTugal/PrompTugal__Agent__Rights (its one source), its own drafts folder only, named as cl-6.rights names it (register/drafts/cl-6.rights.helper.<n>/, under the account-f area); changed from my first draft helper-<n> on 3 Dec to agree one path; it never writes a register file that cl-6.rights signs",
     "subagents": false,
     "repos": [
      "PrompTugal/PrompTugal__Agent__Rights"
@@ -4443,9 +4443,9 @@
    "cl-6.rights.helper.2": {
     "focus": "rights helper 2: drafts rulings and register entries for cl-6.rights from public terms already read; cl-6.rights alone signs and decides; the helper's drafts are proposals; Sonnet; it reads no host",
     "writes": [
-     "site/factory/dinis-cruz/account-f/register/drafts/helper-2/**"
+     "site/factory/dinis-cruz/account-f/register/drafts/cl-6.rights.helper.2/**"
     ],
-    "writes_note": "in PrompTugal/PrompTugal__Agent__Rights (its one source), its own drafts area only; it never writes a register file that cl-6.rights signs",
+    "writes_note": "in PrompTugal/PrompTugal__Agent__Rights (its one source), its own drafts folder only, named as cl-6.rights names it (register/drafts/cl-6.rights.helper.<n>/, under the account-f area); changed from my first draft helper-<n> on 3 Dec to agree one path; it never writes a register file that cl-6.rights signs",
     "subagents": false,
     "repos": [
      "PrompTugal/PrompTugal__Agent__Rights"
