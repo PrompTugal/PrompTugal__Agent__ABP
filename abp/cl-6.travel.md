@@ -1,6 +1,6 @@
 ---
 title: "ABP: cl-6.travel@PrompTugal.dinis"
-policy: abp/policies.json v1.7.95 (sha256:379208fa306504c0)
+policy: abp/policies.json v1.7.96 (sha256:beb794ffb8dccfda)
 generated: by node abp/tools.mjs build; never edited by hand
 ---
 # ABP: cl-6.travel@PrompTugal.dinis
