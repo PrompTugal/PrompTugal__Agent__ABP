@@ -1,6 +1,6 @@
 ---
 title: "ABP: cl-6.translator@PrompTugal.dinis"
-policy: abp/policies.json v1.7.116 (sha256:6dd0061ddcbaa00d)
+policy: abp/policies.json v1.7.117 (sha256:f8556bfa1fede2d8)
 generated: by node abp/tools.mjs build; never edited by hand
 ---
 # ABP: cl-6.translator@PrompTugal.dinis
