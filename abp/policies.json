@@ -1,7 +1,7 @@
 {
  "licence": "Code Apache-2.0, text CC BY 4.0; adapted from the ABP starter kit (https://sovereignwebsite.ai/abp/kit/) and the PrompTugal policy v1.20.1",
  "about": "The Agent Behaviour Policies of Dinis Cruz's cl-6 PrompTugal agents (Claude account 6, account F), as data: deny by default, one grant per agent. Read by .claude/hooks/abp.mjs. Only cl-6.abp edits this file; a relaxation only at Dinis Cruz's word. It sits beside the PrompTugal policy (PrompTugal__News__Website board/abp/policies.json v1.20.1, observe mode), which names no cl-6 agent; the GitHub and AWS side is cl-6.infra's (PrompTugal__IaC policy/abp.json).",
- "version": "1.7.100",
+ "version": "1.7.101",
  "operator": "Dinis Cruz",
  "kept_by": "cl-6.abp",
  "identity": {
@@ -3639,6 +3639,21 @@
     ],
     "needs": "cl-6.rights' ruling and cl-6.security's pass; Dinis's words as a signed record (cl-6.decisions is recording them); then I apply under S2 as a decision he has made; if rights says no, one line from him by reference to this text",
     "status": "proposed, nothing applied"
+   },
+   {
+    "id": "P50",
+    "since": "2026-12-03",
+    "role": "cl-6.reader",
+    "proposal": "network: Wikidata by bulk dump, one file, read by streaming; the SPARQL endpoint stays out",
+    "grant_text": "cl-6.reader may make GET requests, and only GET, to https://dumps.wikimedia.org/robots.txt (read once at the start of every run), https://dumps.wikimedia.org/wikidatawiki/entities/ (the directory listing, to read the dump date) and https://dumps.wikimedia.org/wikidatawiki/entities/latest-all.json.bz2 (one download per run, at most one run a week), with at most two connections, the client name 'PrompTugalReader/0.1 (+https://promptugal.news)' and nothing else in the user agent. The file is read as a stream and filtered to Portugal as it arrives; the whole dump is never stored on disk. It keeps only the filtered JSON in data/** (organisations, places and events in Portugal; entities that are people only for public figures in their public, professional role, with private-life properties dropped, and no living person with no public role), credited 'Wikidata (CC0)' with the dump date; any item carrying a licence note or non-CC0 external text is not used for that text; image names are kept without any claim on the image. It follows no redirect to another host and stops at the first 403, 429 or challenge, never working round it; if robots.txt ever contains a rule covering /wikidatawiki/ or naming Claude or anthropic it stops and tells cl-6.abp and cl-6.rights. query.wikidata.org and every other Wikidata or Wikimedia host stay out of the grant. This grant does not cover the raw copy in the vault: writing to dev.send.sgraph.ai is a vault host grant of its own. Expires 2026-12-10T23:59:59Z.",
+    "evidence": "cl-6.maestro, relayed 01:29:45Z (data): record c2e5826 (Wikidata by bulk dumps into a vault) and cl-6.rights' signed ruling W1 (bc02a3c, register/rulings-collection-1.md): YES with conditions: honest client name, at most two connections, dump files only, never query.wikidata.org/sparql; conditions 2 to 6 on credit, personal data, raw copy as a record, licence notes and images are carried into the grant. I read https://dumps.wikimedia.org/robots.txt myself at the time of this draft: HTTP 404 (no rules, as rights found), and the directory listing shows latest-all.json.bz2 and dated folders (newest 20261202). query.wikidata.org is not in cl-6.reader's rules in v1.7.100 (grep of its ABP: 0), removed in v1.7.91, so cl-6.collection's flag is closed.",
+    "would_change": "cl-6.reader's network by three exact dumps.wikimedia.org URLs: a host widening on a rights ruling, so it needs cl-6.security's pass before S2 lets me apply it; nothing else changes. The raw vault copy needs a separate vault host grant",
+    "conditions": [
+     "cl-6.security passes the text (streaming, disk limit of the reader's container, the person filter)",
+     "cl-6.maestro confirms the reader's container can stream a file of this size or says which smaller extract to use instead",
+     "nothing from the dump is published before cl-6.rights has read the filtered output once"
+    ],
+    "status": "draft: not applied; waits for security's pass, then S2"
    }
   ]
  },
