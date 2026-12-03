@@ -1,7 +1,7 @@
 {
  "licence": "Code Apache-2.0, text CC BY 4.0; adapted from the ABP starter kit (https://sovereignwebsite.ai/abp/kit/) and the PrompTugal policy v1.20.1",
  "about": "The Agent Behaviour Policies of Dinis Cruz's cl-6 PrompTugal agents (Claude account 6, account F), as data: deny by default, one grant per agent. Read by .claude/hooks/abp.mjs. Only cl-6.abp edits this file; a relaxation only at Dinis Cruz's word. It sits beside the PrompTugal policy (PrompTugal__News__Website board/abp/policies.json v1.20.1, observe mode), which names no cl-6 agent; the GitHub and AWS side is cl-6.infra's (PrompTugal__IaC policy/abp.json).",
- "version": "1.7.159",
+ "version": "1.7.160",
  "operator": "Dinis Cruz",
  "kept_by": "cl-6.abp",
  "identity": {
@@ -4139,14 +4139,14 @@
     "since": "2026-12-03",
     "role": "cl-6.sources",
     "proposal": "network: one metadata PDF of CAOP 2024.1, to read its licence line",
-    "grant_text": "DRAFT. cl-6.sources may make GET requests, and only GET, to exactly these two URLs: https://www.dgterritorio.gov.pt/robots.txt and https://www.dgterritorio.gov.pt/sites/default/files/ficheiros-cartografia/Metadados_CAOP2024.1.pdf, once each and the file re-checked at most monthly (as the website's #sources section states, 42e5e3b), the client name 'PrompTugalSources/0.1 (+https://promptugal.github.io/PrompTugal__News__Website/about/reader/#sources)' and nothing else in the user agent, no redirect to another host, no other path on the host. It reads only the licence line of the PDF (the sections on access and use conditions, licence and restrictions), keeps that line with the link and the read date in its own repository and quotes no more; it keeps no copy of the PDF. It stops at the first 403, 429 or challenge. If the PDF states no licence, the fallback (one SNIG record on snig.dgterritorio.gov.pt) is a separate proposal by exact URL. Expires 2026-12-10T23:59:59Z.",
+    "grant_text": "DRAFT. cl-6.sources may make GET requests, and only GET, to exactly these two URLs: https://www.dgterritorio.gov.pt/robots.txt and https://www.dgterritorio.gov.pt/sites/default/files/ficheiros-cartografia/Metadados_CAOP2024.1.pdf, once each; a re-check of the PDF at most once a month is added at the maestro's request (relayed through cl-6.website.dev, about 03:50 UTC as security records it; NOT in the page text security passed at 30c0283, which says 'once each'), and each re-check first re-reads robots.txt and stops at any Disallow covering the PDF; the monthly re-check does not start until #sources says so (a website follow-up for security's pass), the client name 'PrompTugalSources/0.1 (+https://promptugal.github.io/PrompTugal__News__Website/about/reader/#sources)' and nothing else in the user agent, no redirect to another host, no other path on the host. It reads only the licence line of the PDF (the sections on access and use conditions, licence and restrictions), keeps that line with the link and the read date in its own repository and quotes no more; it keeps no copy of the PDF. It stops at the first 403, 429 or challenge. If the PDF states no licence, the fallback (one SNIG record on snig.dgterritorio.gov.pt) is a separate proposal by exact URL. Expires 2026-12-10T23:59:59Z.",
     "evidence": "cl-6.sources, relayed 02:56Z (data): the URL as cl-6.rights sent it ('Metadados da CAOP 2024.1'); rights reports the host's robots.txt answers 200 with the * group only. I read robots.txt myself at 02:43Z: HTTP 200, one group (User-agent: *), no group names Claude or anthropic, the disallowed paths are Drupal system paths (/core/, /profiles/, /admin/, /search/ and the like, /sites/README.txt only under /sites/); the PDF's path /sites/default/files/ficheiros-cartografia/... is not disallowed. A HEAD of that PDF answers 200 (I did not read its content)",
     "would_change": "cl-6.sources' network by one new host and two URLs (it reads no host beyond github.com now): a host widening, so it needs cl-6.rights' class for this host and cl-6.security's pass before S2 lets me apply it",
     "conditions": [
      "cl-6.rights classes www.dgterritorio.gov.pt (public mapping agency, CAOP metadata) for this one file",
      "cl-6.security passes the text"
     ],
-    "status": "cl-6.security PASSED (17685f5, 02:44:24Z robots re-read, relayed); waits for cl-6.rights' class; not applied; client name needs its own live section (/about/reader/#sources): a website commit for security's pass (Security 4aa1db4)"
+    "status": "cl-6.security's pass (17685f5 and 3849665/2b80004) covers the 'once each' text ONLY; the monthly re-check needs security's pass of this line and #sources saying it; waits for cl-6.rights' class; not applied"
    },
    {
     "id": "P61",
