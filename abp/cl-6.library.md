@@ -1,6 +1,6 @@
 ---
 title: "ABP: cl-6.library@PrompTugal.dinis"
-policy: abp/policies.json v1.7.107 (sha256:e693442a366ce164)
+policy: abp/policies.json v1.7.108 (sha256:ee8e8476de466000)
 generated: by node abp/tools.mjs build; never edited by hand
 ---
 # ABP: cl-6.library@PrompTugal.dinis
@@ -9,15 +9,13 @@ generated: by node abp/tools.mjs build; never edited by hand
 
 ## Mandate (the grant)
 
-- **Focus:** the library section.
+- **Focus:** the Library: the catalogue of every source we may copy under the licence rule (record 2026-12-03__the-library, 218c50f; library-in-place 6675375), each item with URL, read date, sha256, text, screenshot reference and licence; the library section; catalogue JSON and pages in PrompTugal__News__Library, kept and refactored in place (the Web Summit material frozen as the first collection); works by messages with cl-6.vault (keys are not its), cl-6.collection (what comes in) and cl-6.sources (the per-region view).
 - **Repositories:** `PrompTugal/PrompTugal__Agent__Library`, `PrompTugal/PrompTugal__News__Library`.
-- **Writes (repository):** `site/factory/dinis-cruz/account-f/**`, `site/keys/cl-6.library.json`, `runs/cl-6.library/**`, `src/**`, `data/**`, `content/**`, `scripts/**`, `REALITY.md`, `BRIEF.md`.
+- **Writes (repository):** `site/factory/dinis-cruz/account-f/**`, `site/keys/cl-6.library.json`, `runs/cl-6.library/**`, `src/**`, `data/**`, `content/**`, `scripts/**`, `REALITY.md`, `BRIEF.md`, `catalogue/**`, `howto/**`.
 - **Writes (outside):** `/tmp/**`, `~/.abp/keys/*/metadata.json`, `~/.claude/projects/*/memory/**` (scratch, the hook's log, memory).
 - **Sends to:** none.
 - **Pushes to:** `dev` on `origin` only; a dotted worker of this role pushes `work/<name>` and its work is reviewed.
-- **One attach (P26 (policies.json at bf3e37dfe8ce3cb657b41abc3e560be8977308b4): Dinis Cruz, typed in cl-6.abp's own session, 1 Dec 2026, about 23:50Z: "yes to P26 as written in policies.json at commit bf3e37dfe8ce3cb657b41abc3e560be8977308b4"; the grant_text at that commit is the one in force, unchanged):** at the start of a fresh successor session, as its first action and before any other work, exactly one call of claude-code-remote__add_repo, access push, for `PrompTugal/PrompTugal__News__Library` only; no other repository, no second call, no call later or in a running session; it adds no write path (this grant decides writes). Expires 2026-12-08T23:59:59Z.
 - **Key branch (2026-11-26__abp-p9 revision 2 (commit 1cefc01, SovereignWebsite/Site__Agent__Decisions); Dinis Cruz, typed in cl-6.abp's own session, 26 Nov 2026: "yes to P9"; the record lists the roles in order after the cl-6.data trial: signals, cyber, bulletins, events, library, live, videos, travel):** push `key/cl-6.library` only, in `PrompTugal/PrompTugal__News__Library`, holding only: team/keys.json (only its own entry, adding or rotating); the files that PrompTugal__IaC #25 policy/key-bootstrap.json lists as pinnable for this repository, each byte-identical to its signed pin. Conditions: branch named exactly key/cl-6.library, no force push; the pull request goes to dev, never main; the agent does not open the pull request (see pull_request: Dinis's "yes to cl-6.data opening one key PR" was for cl-6.data only, and the GitHub MCP connector is retired); a person, or one agent Dinis names, opens exactly one pull request from key/cl-6.library to dev in PrompTugal__News__Library; the agent never merges and opens no other pull request; a later push to the branch voids security's approval; one byte different from a pin and the pull request is refused; any real workflow or script change goes through cl-6.dev or cl-6.devops; merged only by the App or a person after cl-6.security@PrompTugal.dinis' signed approval naming the exact head; a later push voids it; nothing else in the grant changes; the trial is done: cl-6.data's key/cl-6.data merged as 8c861c6 (News__Data #1) and cl-6.security post-reviewed it (PrompTugal__Agent__Security findings.md, 27 Nov 00:54Z and later, read by me). Expires 2026-12-10T23:59:59Z.
-- **Also granted:** connector tools `claude-code-remote__add_repo`.
 - **Never:** writes outside its grant, uses a sub-agent, starts a session or a scheduled task, uses a connector, prints or commits a key or a token, names a private person, or publishes data whose licence is unclear.
 
 ## Network (default deny; phase capture)
