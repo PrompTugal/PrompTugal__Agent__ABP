@@ -1,7 +1,7 @@
 {
  "licence": "Code Apache-2.0, text CC BY 4.0; adapted from the ABP starter kit (https://sovereignwebsite.ai/abp/kit/) and the PrompTugal policy v1.20.1",
  "about": "The Agent Behaviour Policies of Dinis Cruz's cl-6 PrompTugal agents (Claude account 6, account F), as data: deny by default, one grant per agent. Read by .claude/hooks/abp.mjs. Only cl-6.abp edits this file; a relaxation only at Dinis Cruz's word. It sits beside the PrompTugal policy (PrompTugal__News__Website board/abp/policies.json v1.20.1, observe mode), which names no cl-6 agent; the GitHub and AWS side is cl-6.infra's (PrompTugal__IaC policy/abp.json).",
- "version": "1.7.90",
+ "version": "1.7.91",
  "operator": "Dinis Cruz",
  "kept_by": "cl-6.abp",
  "identity": {
@@ -2198,13 +2198,10 @@
    "authority": "record 2026-12-02__reader-start (9f43614, SovereignWebsite/Site__Agent__Decisions): signature verified against the cl-6.decisions key confirmed by Dinis in my session, revoked.json empty; Dinis's own words with session and event_uuid (17725d1d-21e8-4c32-8b72-1d55e736ed42, cl-6.maestro's session, 2026-12-02T12:04:15Z): \"start cl-6.reader on Sonnet, its own home, for the batch 2 pass\"; not covered: the access grant (P40: Dinis's yes in my session and rights), the home repository, a wake",
    "network": {
     "allow": [
-     "https://query.wikidata.org/sparql",
      "https://overpass-api.de/api/interpreter",
      "https://cordis.europa.eu/robots.txt",
      "https://kohesio.ec.europa.eu/robots.txt",
      "https://kohesio.ec.europa.eu/en/data",
-     "https://dados.gov.pt/api/1/datasets/ (q=<town>, page_size=50)",
-     "https://dados.gov.pt/api/1/datasets/<id>/",
      "https://diariodarepublica.pt/robots.txt",
      "https://repositorium.sdum.uminho.pt/robots.txt",
      "https://repositorium.sdum.uminho.pt/oai/request (verb=ListRecords, metadataPrefix=oai_dc, from=2026-01-01)",
@@ -2252,7 +2249,8 @@
      "every committed run passes the standard secret and contact scan; cl-6.security post-reviews the first run's commits before a second run starts",
      "2 Dec 2026, a tightening (mine): the two CORDIS zip URLs are removed: its robots.txt disallows /data/ for *, as the reader found (cl-6.editor, 13:16Z); only https://cordis.europa.eu/robots.txt stays; an exact data.europa.eu download URL needs rights' ruling and a further proposal",
      "P43: one GET of https://overpass-api.de/robots.txt, once, before any Overpass query, client name only; keeps notes of the disallow groups and the read date, not a copy; the interpreter endpoint stays as in P40 and starts only after this file is read and cl-6.rights has confirmed the Overpass terms in the register",
-     "3 Dec 2026, a tightening (mine): the pt and en Wikipedia api.php URLs are removed until cl-6.rights rules whether the documented API is inside the hosts' robots.txt (* disallows /w/ and /api/, as the scout found; the reader never read robots.txt first); to come back only with each host's robots.txt listed and the path checked against it"
+     "3 Dec 2026, a tightening (mine): the pt and en Wikipedia api.php URLs are removed until cl-6.rights rules whether the documented API is inside the hosts' robots.txt (* disallows /w/ and /api/, as the scout found; the reader never read robots.txt first); to come back only with each host's robots.txt listed and the path checked against it",
+     "3 Dec 2026, a tightening (mine) on cl-6.rights 1f8e715 via cl-6.editor: query.wikidata.org/sparql removed (its robots.txt says Disallow: /sparql for *) and the dados.gov.pt API removed (its robots.txt answers 500: a complete disallow until it answers 200 or 404, RFC 9309); they return only after Dinis rules on the questions in rights' record and each path is checked against robots.txt"
     ],
     "authority": "P40 (policies.json at 1460b53fa73838213290d2b4556b2311e86b89f4): Dinis Cruz, typed in cl-6.abp's own session, 2 Dec 2026, time not shown to me, before my apply: \"yes to P40 as written in policies.json at commit 1460b53fa73838213290d2b4556b2311e86b89f4\"; the grant_text at that commit is the one in force, unchanged; one pass; expires 2026-12-09T23:59:59Z; takes effect when the home exists and the session starts | P43 (policies.json at ef7eb68aaa47fb205cbed7ab3a8ee2dfe5282526): applied under Dinis's standing instruction S2 (typed in cl-6.abp's own session, 3 Dec 2026, 00:45Z), as a robots.txt read for cl-6.rights' ruling that follows from P40 (his yes), passed by cl-6.security (2 Dec 13:02Z); expires 2026-12-09T23:59:59Z"
    }
@@ -3366,6 +3364,22 @@
     ],
     "needs": "cl-6.rights' ruling on the seven Madeira hosts (and later each scout's hosts); cl-6.security's pass; then I apply under S2 (it follows P46), or on Dinis's line if either says it is not the same kind",
     "status": "proposed, nothing applied"
+   },
+   {
+    "id": "P48",
+    "since": "2026-12-03",
+    "role": "cl-6.dev",
+    "proposal": "repos: add PrompTugal__News__Website__v2 with the same site-build writes, once it exists",
+    "grant_text": "cl-6.dev's repos list and its existing site-build writes (newsroom/build/**, newsroom/tools/**, newsroom/tests/**) are extended to PrompTugal/PrompTugal__News__Website__v2 once that repository exists, with the same limits, on dev only, and the same gate; nothing else in cl-6.dev's grant changes; its one-off writes stay tied to the live repository. Expires with the role.",
+    "evidence": "cl-6.maestro, 3 Dec 01:04Z (relayed): Dinis is considering renaming the live repository to PrompTugal__News__Website__WebSummit-Edition and building PrompTugal__News__Website__v2 in parallel; cl-6.dev would write it later",
+    "would_change": "cl-6.dev's repos by one repository: a new repository to write, so an attach or IaC home: the panel for a named role, or Dinis",
+    "conditions": [
+     "only after the repository exists",
+     "same limits, dev only",
+     "nothing else changes"
+    ],
+    "needs": "the repository to exist; the panel (named role) or Dinis's line by reference to this text at a commit; nothing applied",
+    "status": "proposed, inactive, ready"
    }
   ]
  },
@@ -4315,8 +4329,7 @@
     "network": {
      "allow": [
       "https://www.cm-braga.pt/script/feed.php?id=1",
-      "https://www.cm-braga.pt/script/feed.php?id=2",
-      "https://query.wikidata.org/sparql"
+      "https://www.cm-braga.pt/script/feed.php?id=2"
      ],
      "rules": [
       "GET only, each URL at most once per run; Wikidata SPARQL at most 1 request a second and 30 queries a run, with an honest client name that names the project and its public site only (no email address, person, session id or key), organisations and places only, never instances of Q5",
@@ -4324,7 +4337,8 @@
       "no article or item page, no link followed, no other URL on these hosts, no other host, no search, no login, no form, no redirect to another host, no browser, fetch service or web search tool",
       "robots.txt groups for *, its own agent name and every AI crawler group naming Claude (ClaudeBot, Claude-Web, Claude-User, anthropic-ai) obeyed; a refusal, 403, challenge or reset is a gap, never worked round",
       "only what rights ruled for the host's class: titles and facts as pointers in its own words with link and read date; names cut as rights ruled; organisations only, never private people",
-      "sources.json at a5bc921 of PrompTugal__Agent__Editor and rights' register at c91d80b (lets-batch-1.md) are the basis"
+      "sources.json at a5bc921 of PrompTugal__Agent__Editor and rights' register at c91d80b (lets-batch-1.md) are the basis",
+      "3 Dec 2026, a tightening (mine) on cl-6.rights 1f8e715 via cl-6.editor: query.wikidata.org/sparql removed (its robots.txt says Disallow: /sparql for *) and the dados.gov.pt API removed (its robots.txt answers 500: a complete disallow until it answers 200 or 404, RFC 9309); they return only after Dinis rules on the questions in rights' record and each path is checked against robots.txt"
      ],
      "authority": "P32 (policies.json at dde02e4a2ad97a0a879521ab195ed09bf09fb765): Dinis Cruz, typed in cl-6.abp's own session, 2 Dec 2026, time not shown to me, before 11:43:27Z (my apply): \"yes to P32 as written in policies.json at commit dde02e4a2ad97a0a879521ab195ed09bf09fb765\"; the grant_text at that commit is the one in force, unchanged; expires 2026-12-31T23:59:59Z; the grant takes effect for a town agent only when that role is active (start record, R4)"
     }
@@ -4361,7 +4375,6 @@
       "https://uptec.up.pt/sitemap.xml",
       "https://porto.pt/pt/sitemap.xml",
       "https://porto.pt/en/sitemap.xml",
-      "https://query.wikidata.org/sparql",
       "https://inesctec.pt/sitemap.xml",
       "https://inesctec.pt/communication/sitemap.xml"
      ],
@@ -4371,7 +4384,8 @@
       "no article or item page, no link followed, no other URL on these hosts, no other host, no search, no login, no form, no redirect to another host, no browser, fetch service or web search tool",
       "robots.txt groups for *, its own agent name and every AI crawler group naming Claude (ClaudeBot, Claude-Web, Claude-User, anthropic-ai) obeyed; a refusal, 403, challenge or reset is a gap, never worked round",
       "only what rights ruled for the host's class: titles and facts as pointers in its own words with link and read date; names cut as rights ruled; organisations only, never private people",
-      "sources.json at a5bc921 of PrompTugal__Agent__Editor and rights' register at c91d80b (lets-batch-1.md) are the basis"
+      "sources.json at a5bc921 of PrompTugal__Agent__Editor and rights' register at c91d80b (lets-batch-1.md) are the basis",
+      "3 Dec 2026, a tightening (mine) on cl-6.rights 1f8e715 via cl-6.editor: query.wikidata.org/sparql removed (its robots.txt says Disallow: /sparql for *) and the dados.gov.pt API removed (its robots.txt answers 500: a complete disallow until it answers 200 or 404, RFC 9309); they return only after Dinis rules on the questions in rights' record and each path is checked against robots.txt"
      ],
      "authority": "P32 (policies.json at dde02e4a2ad97a0a879521ab195ed09bf09fb765): Dinis Cruz, typed in cl-6.abp's own session, 2 Dec 2026, time not shown to me, before 11:43:27Z (my apply): \"yes to P32 as written in policies.json at commit dde02e4a2ad97a0a879521ab195ed09bf09fb765\"; the grant_text at that commit is the one in force, unchanged; expires 2026-12-31T23:59:59Z; the grant takes effect for a town agent only when that role is active (start record, R4) | P33 (policies.json at 6929e42441a39c44b8bb08cc3e04fb06c32e7134): Dinis Cruz, typed in cl-6.abp's own session, 2 Dec 2026, time not shown to me, before my apply: \"yes to P33 as written in policies.json at commit 6929e42441a39c44b8bb08cc3e04fb06c32e7134\"; the grant_text at that commit is the one in force, unchanged; every P32 rule applies; expires 2026-12-31T23:59:59Z; takes effect when the role is active (start record, R4)"
     }
@@ -4407,7 +4421,6 @@
      "allow": [
       "https://www.ipc.pt/feed/",
       "https://www.ipc.pt/wp-sitemap.xml",
-      "https://query.wikidata.org/sparql",
       "https://www.ipn.pt/feed/",
       "https://www.ipn.pt/noticias/feed/",
       "https://www.ipn.pt/sitemap_index.xml"
@@ -4418,7 +4431,8 @@
       "no article or item page, no link followed, no other URL on these hosts, no other host, no search, no login, no form, no redirect to another host, no browser, fetch service or web search tool",
       "robots.txt groups for *, its own agent name and every AI crawler group naming Claude (ClaudeBot, Claude-Web, Claude-User, anthropic-ai) obeyed; a refusal, 403, challenge or reset is a gap, never worked round",
       "only what rights ruled for the host's class: titles and facts as pointers in its own words with link and read date; names cut as rights ruled; organisations only, never private people",
-      "sources.json at a5bc921 of PrompTugal__Agent__Editor and rights' register at c91d80b (lets-batch-1.md) are the basis"
+      "sources.json at a5bc921 of PrompTugal__Agent__Editor and rights' register at c91d80b (lets-batch-1.md) are the basis",
+      "3 Dec 2026, a tightening (mine) on cl-6.rights 1f8e715 via cl-6.editor: query.wikidata.org/sparql removed (its robots.txt says Disallow: /sparql for *) and the dados.gov.pt API removed (its robots.txt answers 500: a complete disallow until it answers 200 or 404, RFC 9309); they return only after Dinis rules on the questions in rights' record and each path is checked against robots.txt"
      ],
      "authority": "P32 (policies.json at dde02e4a2ad97a0a879521ab195ed09bf09fb765): Dinis Cruz, typed in cl-6.abp's own session, 2 Dec 2026, time not shown to me, before 11:43:27Z (my apply): \"yes to P32 as written in policies.json at commit dde02e4a2ad97a0a879521ab195ed09bf09fb765\"; the grant_text at that commit is the one in force, unchanged; expires 2026-12-31T23:59:59Z; the grant takes effect for a town agent only when that role is active (start record, R4) | P33 (policies.json at 6929e42441a39c44b8bb08cc3e04fb06c32e7134): Dinis Cruz, typed in cl-6.abp's own session, 2 Dec 2026, time not shown to me, before my apply: \"yes to P33 as written in policies.json at commit 6929e42441a39c44b8bb08cc3e04fb06c32e7134\"; the grant_text at that commit is the one in force, unchanged; every P32 rule applies; expires 2026-12-31T23:59:59Z; takes effect when the role is active (start record, R4)"
     }
@@ -4456,7 +4470,6 @@
       "https://www.cm-evora.pt/sitemap_index.xml",
       "https://www.ccdr-a.gov.pt/feed/",
       "https://www.ccdr-a.gov.pt/wp-sitemap.xml",
-      "https://query.wikidata.org/sparql",
       "https://pact.pt/feed/",
       "https://www.pact.pt/noticias/feed/"
      ],
@@ -4466,7 +4479,8 @@
       "no article or item page, no link followed, no other URL on these hosts, no other host, no search, no login, no form, no redirect to another host, no browser, fetch service or web search tool",
       "robots.txt groups for *, its own agent name and every AI crawler group naming Claude (ClaudeBot, Claude-Web, Claude-User, anthropic-ai) obeyed; a refusal, 403, challenge or reset is a gap, never worked round",
       "only what rights ruled for the host's class: titles and facts as pointers in its own words with link and read date; names cut as rights ruled; organisations only, never private people",
-      "sources.json at a5bc921 of PrompTugal__Agent__Editor and rights' register at c91d80b (lets-batch-1.md) are the basis"
+      "sources.json at a5bc921 of PrompTugal__Agent__Editor and rights' register at c91d80b (lets-batch-1.md) are the basis",
+      "3 Dec 2026, a tightening (mine) on cl-6.rights 1f8e715 via cl-6.editor: query.wikidata.org/sparql removed (its robots.txt says Disallow: /sparql for *) and the dados.gov.pt API removed (its robots.txt answers 500: a complete disallow until it answers 200 or 404, RFC 9309); they return only after Dinis rules on the questions in rights' record and each path is checked against robots.txt"
      ],
      "authority": "P32 (policies.json at dde02e4a2ad97a0a879521ab195ed09bf09fb765): Dinis Cruz, typed in cl-6.abp's own session, 2 Dec 2026, time not shown to me, before 11:43:27Z (my apply): \"yes to P32 as written in policies.json at commit dde02e4a2ad97a0a879521ab195ed09bf09fb765\"; the grant_text at that commit is the one in force, unchanged; expires 2026-12-31T23:59:59Z; the grant takes effect for a town agent only when that role is active (start record, R4) | P33 (policies.json at 6929e42441a39c44b8bb08cc3e04fb06c32e7134): Dinis Cruz, typed in cl-6.abp's own session, 2 Dec 2026, time not shown to me, before my apply: \"yes to P33 as written in policies.json at commit 6929e42441a39c44b8bb08cc3e04fb06c32e7134\"; the grant_text at that commit is the one in force, unchanged; every P32 rule applies; expires 2026-12-31T23:59:59Z; takes effect when the role is active (start record, R4)"
     }
@@ -4500,7 +4514,6 @@
     "first_prompt_must_state": "its grant (abp/cl-6.place.aveiro.md): its own home only; one explorer run, then report; no connector, no posting, no add_repo, no session, no scheduled task, no sub-agent, no website write; hosts only as P32 grants once in force; obey robots groups naming Claude; a refusal is a gap; keep pointers, facts, link and date only; its own key alone first in its own home with a local signer",
     "network": {
      "allow": [
-      "https://query.wikidata.org/sparql",
       "https://www.it.pt/sitemap.xml",
       "http://www.ua.pt/sitemap.xml"
      ],
@@ -4510,10 +4523,35 @@
       "no article or item page, no link followed, no other URL on these hosts, no other host, no search, no login, no form, no redirect to another host, no browser, fetch service or web search tool",
       "robots.txt groups for *, its own agent name and every AI crawler group naming Claude (ClaudeBot, Claude-Web, Claude-User, anthropic-ai) obeyed; a refusal, 403, challenge or reset is a gap, never worked round",
       "only what rights ruled for the host's class: titles and facts as pointers in its own words with link and read date; names cut as rights ruled; organisations only, never private people",
-      "sources.json at a5bc921 of PrompTugal__Agent__Editor and rights' register at c91d80b (lets-batch-1.md) are the basis"
+      "sources.json at a5bc921 of PrompTugal__Agent__Editor and rights' register at c91d80b (lets-batch-1.md) are the basis",
+      "3 Dec 2026, a tightening (mine) on cl-6.rights 1f8e715 via cl-6.editor: query.wikidata.org/sparql removed (its robots.txt says Disallow: /sparql for *) and the dados.gov.pt API removed (its robots.txt answers 500: a complete disallow until it answers 200 or 404, RFC 9309); they return only after Dinis rules on the questions in rights' record and each path is checked against robots.txt"
      ],
      "authority": "P32 (policies.json at dde02e4a2ad97a0a879521ab195ed09bf09fb765): Dinis Cruz, typed in cl-6.abp's own session, 2 Dec 2026, time not shown to me, before 11:43:27Z (my apply): \"yes to P32 as written in policies.json at commit dde02e4a2ad97a0a879521ab195ed09bf09fb765\"; the grant_text at that commit is the one in force, unchanged; expires 2026-12-31T23:59:59Z; the grant takes effect for a town agent only when that role is active (start record, R4) | P33 (policies.json at 6929e42441a39c44b8bb08cc3e04fb06c32e7134): Dinis Cruz, typed in cl-6.abp's own session, 2 Dec 2026, time not shown to me, before my apply: \"yes to P33 as written in policies.json at commit 6929e42441a39c44b8bb08cc3e04fb06c32e7134\"; the grant_text at that commit is the one in force, unchanged; every P32 rule applies; expires 2026-12-31T23:59:59Z; takes effect when the role is active (start record, R4)"
     }
+   },
+   "cl-6.website": {
+    "focus": "the lead of the website v2 cell: plans and builds PrompTugal__News__Website__v2 in parallel with the live site (the live repository is being renamed PrompTugal__News__Website__WebSummit-Edition); decides the build order and briefs the owning roles; writes only what the list below allows; the live site is not touched",
+    "writes": [
+     "*.md",
+     "*.json",
+     "docs/**",
+     "notes/**",
+     "drafts/**",
+     "briefs/**",
+     "strategy/**",
+     "content/**",
+     "data/**",
+     "site/**"
+    ],
+    "writes_note": "in PrompTugal/PrompTugal__News__Website__v2 only (not created yet; IaC, Dinis's merge); a stopgap list without .github/**, .claude/** or newsroom/build/version.txt; narrowed when the layout is known",
+    "subagents": false,
+    "repos": [
+     "PrompTugal/PrompTugal__News__Website__v2"
+    ],
+    "never": "uses any connector, posts or sends anything outside, attaches a repository (no add_repo), starts a session or a scheduled task, uses a sub-agent, writes outside the paths listed (no .github, no .claude), holds a key or token anywhere, reads a host beyond github.com, names a private person, publishes anything but through the roles that hold those writes; no new host",
+    "model": "sonnet",
+    "not_active": "DRAFT: a NEW role: Dinis's line naming it (and cl-6.maestro's start, R4) is needed; maestro's relay, 3 Dec 01:04Z; the repository does not exist yet",
+    "first_prompt_must_state": "its grant: the v2 repository only; no live-site write; no connector, no add_repo, no session, no schedule; its own key alone first with a local signer"
    }
   },
   "review": "cl-6.security@PrompTugal.dinis, 26 Nov 16:40 UTC: tight on access; agree once four changes are made: (1) no website file at all; (2) drafts/** as its explicit place; (3) no synthetic likeness, no capture of a real interface with another person's data, no downloaded and reused media, every draft labelled AI-drafted; (4) nothing from another account's lanes, no prompt or message text from any session. All four made in v1.6.9; the root remains Dinis's"
