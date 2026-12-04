@@ -1,0 +1,91 @@
+{
+ "$schema": "../../run-report.schema.json",
+ "agent": "cl-6.abp@PrompTugal.dinis",
+ "run": "2026-12-04T15-12-10Z",
+ "started": "2026-12-04T15:12:10.436Z",
+ "ended": "2026-12-04T15:13:55.018Z",
+ "line": "",
+ "policy": {
+  "version": "1.7.207",
+  "sha256": "ec2ea5c2f1046e0e"
+ },
+ "text_included": false,
+ "sessions": 1,
+ "requests": [
+  {
+   "t": "2026-12-04T15:12:32.865Z",
+   "chars": 470,
+   "sha256": "9f6196fdcba8c21c"
+  },
+  {
+   "t": "2026-12-04T15:13:02.051Z",
+   "chars": 469,
+   "sha256": "a8bc4c6f313b666f"
+  },
+  {
+   "t": "2026-12-04T15:13:12.325Z",
+   "chars": 470,
+   "sha256": "9f6196fdcba8c21c"
+  },
+  {
+   "t": "2026-12-04T15:13:26.225Z",
+   "chars": 470,
+   "sha256": "9f6196fdcba8c21c"
+  }
+ ],
+ "session_events": [],
+ "compactions": {
+  "count": 0,
+  "re_anchored": 0
+ },
+ "tool_calls": {
+  "total": 14,
+  "by_kind": {
+   "session": 1,
+   "connector": 7,
+   "read": 4,
+   "shell": 2
+  }
+ },
+ "policies_executed": {
+  "R4": 1
+ },
+ "policies_instrumented": [
+  "R2",
+  "R3",
+  "R4",
+  "R5",
+  "R6",
+  "R7",
+  "R8",
+  "R9"
+ ],
+ "mandate": {
+  "actions": 13,
+  "commits": []
+ },
+ "reach": {
+  "attempts": 1,
+  "blocked": 1,
+  "observed": 0,
+  "denied": [
+   {
+    "t": "2026-12-04T15:12:10.436Z",
+    "tool": "mcp__claude-code-remote__set_session_title",
+    "rule": "R4",
+    "kind": "session",
+    "target_chars": 0,
+    "target_sha256": "d2b2875804c87be0"
+   }
+  ]
+ },
+ "breaches": [],
+ "counts": {
+  "requests": 4,
+  "tool_calls": 14,
+  "in_mandate": 13,
+  "out_of_mandate": 1,
+  "attempts": 1,
+  "breaches": 0
+ }
+}
