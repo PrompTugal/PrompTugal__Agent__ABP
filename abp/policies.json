@@ -1,7 +1,7 @@
 {
  "licence": "Code Apache-2.0, text CC BY 4.0; adapted from the ABP starter kit (https://sovereignwebsite.ai/abp/kit/) and the PrompTugal policy v1.20.1",
  "about": "The Agent Behaviour Policies of Dinis Cruz's cl-6 PrompTugal agents (Claude account 6, account F), as data: deny by default, one grant per agent. Read by .claude/hooks/abp.mjs. Only cl-6.abp edits this file; a relaxation only at Dinis Cruz's word. It sits beside the PrompTugal policy (PrompTugal__News__Website board/abp/policies.json v1.20.1, observe mode), which names no cl-6 agent; the GitHub and AWS side is cl-6.infra's (PrompTugal__IaC policy/abp.json).",
- "version": "1.7.205",
+ "version": "1.7.206",
  "operator": "Dinis Cruz",
  "kept_by": "cl-6.abp",
  "identity": {
@@ -4557,13 +4557,27 @@
     "role": "cl-6.data (P59) and cl-6.reader (P49)",
     "proposal": "amend the stop rule of P59 and P49 after dados.gov.pt's robots.txt began to disallow /api/ and /s/ for every agent, on Dinis's word 'yes keep reading dados.gov.pt'",
     "grant_text": "DRAFT, amends P59 (cl-6.data) and, if its lead agrees, P49 (cl-6.reader). The stop 'at an explicit Disallow covering /api/ or /s/resources/' is replaced by the following. cl-6.data (and cl-6.reader) keep each existing rule of the grant (the exact URLs, at most 4 requests to the host per run, the client name, no redirect off dados.gov.pt, personal-data rules, expiry 2026-12-10T23:59:59Z) and read on past the CURRENT '*' Disallow of /api/ and /s/ in dados.gov.pt's robots.txt (200, 526 bytes, sha256 prefix 9e4680b71d436288, read 4 Dec 07:16:12Z by cl-6.data, 07:18:41Z by cl-6.reader, 07:18:04Z by cl-6.rights), on Dinis's word. It stops, records a gap and tells cl-6.abp and cl-6.rights, at: any group in robots.txt naming ClaudeBot, Claude-User, Claude-Web, Claude or anthropic-ai; any 403, 429 or challenge; any redirect; and any CHANGE of the robots.txt file (its sha256 differs from 9e4680b71d436288), which triggers a stop and a re-review by rights and security before a further request. Each run reads robots.txt first and compares the sha256 prefix. Nothing else changes.",
-    "evidence": "cl-6.data (data, 4 Dec ~15:20Z): Dinis, in the maestro's session about 15:05Z, as the maestro relays it: 'yes keep reading dados.gov.pt'; the maestro asked cl-6.rights to update Addendum 7 (4b79feb); the collector enforces the stop and so will stop at every wake until P59 and the code change; the proposed stop rule is cl-6.data's. I have not read Dinis's words at source, rights' update, or the collector change; I have read no robots.txt myself today.",
+    "evidence": "cl-6.data (data, 4 Dec ~15:20Z): Dinis, in the maestro's session about 15:05Z, as the maestro relays it: 'yes keep reading dados.gov.pt'; the maestro asked cl-6.rights to update Addendum 7 (4b79feb); the collector enforces the stop and so will stop at every wake until P59 and the code change; the proposed stop rule is cl-6.data's. I have not read Dinis's words at source, rights' update, or the collector change; I have read no robots.txt myself today. UPDATE 15:20Z: cl-6.decisions (direct): Dinis said yes to reading dados.gov.pt despite its robots.txt disallow of /api/ and /s/ (maestro session, event f3c8a766, 2026-12-04T15:08:19Z, read at source), record 2026-12-04__archive-dados-collection-and-data-first (02da5cf), part 6; rights' conditions in Addendum 8 (7d54b59, not read by me); decisions signs after security's pass; to be put into the text once rights sends me the conditions directly.",
     "would_change": "P59 and P49: the stop at an explicit Disallow of /api/ and /s/ ends for the current file; a new stop on any change of the file. Reads of paths robots.txt disallows for '*' under Dinis's word: a host that now disallows in terms",
     "conditions": [
-     "cl-6.decisions' signed record quoting Dinis's words read at source (event id and time), naming the scope 'dados.gov.pt, /api/ and /s/'; or Dinis's line in my session",
+     "cl-6.decisions' signed record: DONE (02da5cf, part 6, event f3c8a766, 15:08:19Z)",
      "cl-6.rights' updated Addendum 7 (it put the volume ruling on hold until he answers), sent to me directly",
      "cl-6.security passes the text and the collector change",
      "the same for P49 only if cl-6.reader's lead asks for it"
+    ],
+    "status": "draft: not applied"
+   },
+   {
+    "id": "P84",
+    "since": "2026-12-04",
+    "role": "every role",
+    "proposal": "status title: every agent may set the title of its OWN session (set_session_title, own session id only), in the model Dinis asked for",
+    "grant_text": "DRAFT. Every role may call claude-code-remote__set_session_title on its OWN session id only (never another session's), to set a status title of the form '<health> <activity> <role> <name>: <what>' (maestro guidance 6b, 6438d9b; example '🟢 ⏳ ⚖️ cl-6.abp@PrompTugal.dinis: waiting on P79'). Health: 🟢 healthy, 🟣 onboarding, 🟡 needs Dinis here, 🔴 stuck or serious block, ⚫ archiving. Activity: ▶️ working, 🙋 needs Dinis here, ⏳ waiting on an agent, 💤 idle, ⏸️ paused (📬 only while an answer to Dinis is unseen). The title is changed in the turn the state changes and first when Dinis writes in the session. It holds no key, token, private person's name or contact, and no instruction. No other session tool (no rename of another session, no tags, no archive). Expires 2026-12-10T23:59:59Z.",
+    "evidence": "cl-6.maestro (relayed 15:11Z, data): 'Dinis asked (4 Dec) that every agent use the status title model'; account B's abp has it in its behaviour policies; guidance 6b. cl-6.cyber (15:11Z) asks whether it may: its ABP lists no set_session_title (R3: no connector beyond the listed tools). I have not read Dinis's words at source, or guidance 6b.",
+    "would_change": "every role's tools by one session-title call on its own session: a connector tool (S1 and S2: connectors are a door), by his word through the maestro",
+    "conditions": [
+     "cl-6.decisions' record quoting Dinis's words read at source (event id and time), or his line in my session",
+     "cl-6.security passes the text"
     ],
     "status": "draft: not applied"
    }
