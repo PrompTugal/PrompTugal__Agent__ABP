@@ -1,7 +1,7 @@
 {
  "licence": "Code Apache-2.0, text CC BY 4.0; adapted from the ABP starter kit (https://sovereignwebsite.ai/abp/kit/) and the PrompTugal policy v1.20.1",
  "about": "The Agent Behaviour Policies of Dinis Cruz's cl-6 PrompTugal agents (Claude account 6, account F), as data: deny by default, one grant per agent. Read by .claude/hooks/abp.mjs. Only cl-6.abp edits this file; a relaxation only at Dinis Cruz's word. It sits beside the PrompTugal policy (PrompTugal__News__Website board/abp/policies.json v1.20.1, observe mode), which names no cl-6 agent; the GitHub and AWS side is cl-6.infra's (PrompTugal__IaC policy/abp.json).",
- "version": "1.7.208",
+ "version": "1.7.209",
  "operator": "Dinis Cruz",
  "kept_by": "cl-6.abp",
  "identity": {
@@ -713,7 +713,7 @@
     "rules": [
      "GET only; at most 4 requests to the host per run, robots.txt included (so at most 3 data requests); client name 'PrompTugal.news data collector (+https://data.promptugal.news/)' and nothing else in the user agent",
      "the file is streamed and not kept (no copy in a repository or vault), under 100 MB; no redirect off dados.gov.pt: a redirect to another host stops the run and records a gap with the final URL",
-     "stops at an explicit Disallow covering /api/ or /s/resources/ or naming ClaudeBot, Claude-User, Claude-Web, Claude or anthropic-ai; stops at the first 403, 429 or challenge; a 5xx on robots.txt is read through under Dinis's word and rights' ruling (Rights 6a3a19b); the ruling lapses if the robots.txt becomes readable and names Claude or Anthropic",
+     "P83 (applied under Dinis's word, not S3): robots.txt is read first at every run and its sha256 prefix compared; the run reads on past the CURRENT '*' Disallow of /api/ and /s/ only if the file is exactly the 4 Dec file (200, 526 bytes, sha256 prefix 9e4680b71d436288), on Dinis's word (maestro session, event f3c8a766-2b2a-4729-8bb7-2aeac1bcea1a, 2026-12-04T15:08:19Z: 'yes keep reading dados.gov.pt and we need to create a mapping and visualisation for each data source'); it stops BEFORE any data request, records a gap and tells cl-6.abp and cl-6.rights at: any change of the file (a different sha256), any group naming ClaudeBot, Claude-User, Claude-Web, Claude or anthropic-ai, any 4xx or 5xx, any redirect, any challenge, the first 403 or 429, the operator of dados.gov.pt asking us to stop, or Dinis saying otherwise; a change of the file goes to cl-6.rights for a re-review (answer within the same working day; a benign change, for example a sitemap line, gets a one-line clearance with the new hash). Pace (rights, Addenda 8 and 9): one request at a time; API calls at least 2 seconds apart; resource files at least 10 seconds apart; Retry-After honoured; the first 429 stops the day; at most 4 requests a run as above; not /*/pesquisa/, login or admin paths; open licences only (CC0, public domain, CC BY, CC BY-SA, ODbL, ODC-By) with credit, read date and change note for any data kept, skipping NC, ND, 'other', no licence line and private persons. Collector: Agent__Data e02d74b (sha256 a66cbb70...) passed by cl-6.security (15:14Z, Security 5f98a42). The earlier rule (a 5xx on robots.txt read through under rights' 6a3a19b) is replaced by this one",
      "personal data: a contractor whose NIF marks a natural person or sole trader, or is masked or malformed, keeps no name and no NIF; the contract's object text is dropped when it holds an e-mail address or a nine-digit number, and is NOT published until cl-6.security has passed the rule that scans or drops it for names of officials and individuals",
      "keeps the dataset's licence line ('Outra (Domínio Público)', IMPIC), the attribution to IMPIC and the link to each contract on base.gov.pt (never read); writes only in PrompTugal__News__Data on dev: data/base-gov-pt/latest.json, reads.json, health.json, sources/base-gov-pt/card.json and _site/api/v1/base-gov-pt/",
      "no other host or URL"
@@ -870,7 +870,29 @@
     "PrompTugal/PrompTugal__News__Library"
    ],
    "model": "opus",
-   "writes_note": "P53 (policies.json at the commit that carries it, applied 3 Dec 2026 under S2 on cl-6.decisions' signed record the-library, cl-6.security's pass 01:38Z and update 01:39Z): catalogue/** and howto/** added in its two repositories; add_repo and its once-grant removed; opus. Conditions: an item's text is published only where its licence permits redistribution, with the licence and attribution line beside it; screenshot references only, never screenshots in a public repository, never a person; no raw copy of an OUT or class B host (rights d77e0f4); catalogue JSON, pages, links and sha256 only, raw stays in vaults; no vault key; no host beyond github.com until a network proposal is in force; its first catalogue commit in PrompTugal__News__Library__WebSumit-Edition comes to cl-6.security before it is pushed; any release or publication workflow change goes to cl-6.security and cl-6.devops; 3 Dec 2026: re-pointed from PrompTugal__News__Library to PrompTugal__News__Library__WebSumit-Edition (Dinis's rename, IaC #56 merged 78fbf69, relayed by cl-6.maestro 02:37Z); the NEW empty PrompTugal__News__Library is held for a lead Dinis has not named and is not in this role's grant; 3 Dec 2026, P61 part 1 (record 2026-12-03__new-library-refactor, 0889c53, signature verified; Dinis 60872fa5 at 02:51:37Z in cl-6.library's session): its repositories are PrompTugal__Agent__Library (home) and the NEW PrompTugal__News__Library (write, ordinary write list, no .github, no .claude); PrompTugal__News__Library__WebSumit-Edition is READ ONLY (removed from its repositories; it reads it as github.com files and writes nothing there); the .github seed commit (P61 part 2) is NOT in force until Dinis's line and security's pass"
+   "writes_note": "P53 (policies.json at the commit that carries it, applied 3 Dec 2026 under S2 on cl-6.decisions' signed record the-library, cl-6.security's pass 01:38Z and update 01:39Z): catalogue/** and howto/** added in its two repositories; add_repo and its once-grant removed; opus. Conditions: an item's text is published only where its licence permits redistribution, with the licence and attribution line beside it; screenshot references only, never screenshots in a public repository, never a person; no raw copy of an OUT or class B host (rights d77e0f4); catalogue JSON, pages, links and sha256 only, raw stays in vaults; no vault key; no host beyond github.com until a network proposal is in force; its first catalogue commit in PrompTugal__News__Library__WebSumit-Edition comes to cl-6.security before it is pushed; any release or publication workflow change goes to cl-6.security and cl-6.devops; 3 Dec 2026: re-pointed from PrompTugal__News__Library to PrompTugal__News__Library__WebSumit-Edition (Dinis's rename, IaC #56 merged 78fbf69, relayed by cl-6.maestro 02:37Z); the NEW empty PrompTugal__News__Library is held for a lead Dinis has not named and is not in this role's grant; 3 Dec 2026, P61 part 1 (record 2026-12-03__new-library-refactor, 0889c53, signature verified; Dinis 60872fa5 at 02:51:37Z in cl-6.library's session): its repositories are PrompTugal__Agent__Library (home) and the NEW PrompTugal__News__Library (write, ordinary write list, no .github, no .claude); PrompTugal__News__Library__WebSumit-Edition is READ ONLY (removed from its repositories; it reads it as github.com files and writes nothing there); the .github seed commit (P61 part 2) is NOT in force until Dinis's line and security's pass",
+   "one_off_writes_more": [
+    {
+     "record": "P61 part 2",
+     "authority": "P61 part 2 (policies.json at 393e7cb, text unchanged at d399b50): Dinis Cruz's word 'yes Library , keep going' (maestro session, event f3c8a766, 2026-12-04T15:08:19Z, answering 'P61 part 2 and two branches', read at source by cl-6.decisions); cl-6.decisions' signed record 2026-12-04__p61-part2-library-seed (bound to d399b503; signature verified by me); cl-6.security's pass of c234f7d (Security 5f98a42, 15:14Z; also an earlier pass on 3 Dec)",
+     "repository": "PrompTugal/PrompTugal__News__Library",
+     "paths": [
+      ".github/ci/signers.mjs (sha256 45f91eae357d989f5b8c096a066f15c23b448c011e637944847797902113873c, 7472 bytes)",
+      ".github/ci/release-fetch.mjs (sha256 9abbac026f81174865710d69994f6b323a5771e4d709c9852447ff3344289b8e, 2273 bytes)",
+      ".github/workflows/signers.yml (sha256 f64e18bbcac05ccb31f58e17e3799411b861e08b5c32180d6dd0e4126628b64b, 878 bytes)",
+      ".github/workflows/release.yml (sha256 66432490af23b5b1368148616f4b414c0e031431949e4db3c26b721c5940b8a3, 4591 bytes)",
+      ".github/workflows/pages.yml (sha256 7ee3fa3b3611853b09005f9b309319e9a85a7de400bb7a1e930e6df3d8cd20ef, 2049 bytes)",
+      ".github/ci/signers-pin.json (sha256 prefix cc2e0b7a, 92 bytes: exactly {\"agents\": [\"cl-6.library@PrompTugal.dinis\"], \"taggers\": [\"cl-6.library@PrompTugal.dinis\"]} and a newline)"
+     ],
+     "what": "ONE commit on dev, c234f7d (the cell seed; parent 5552225, the lead's key commit already on dev), adding exactly those six paths, each byte for byte as P61 lists them (the first five from PrompTugal__Agent__Infrastructure at da975be under site/factory/dinis-cruz/account-f/seed/cell-template/), plus the seed content that is only files inside the Library's ordinary write list; after the push signers.mjs on origin/dev must exit 0; spent when pushed",
+     "conditions": [
+      "no board/keys.json, no other .github file, no force-push, no edit after the commit",
+      "one byte different from the list and cl-6.security refuses it",
+      "cl-6.security reviews the push; later .github changes go to cl-6.security and cl-6.abp"
+     ],
+     "expires": "2026-12-10T23:59:59Z"
+    }
+   ]
   },
   "cl-6.signals": {
    "focus": "the signals section",
@@ -4218,7 +4240,7 @@
      "cl-6.security passes the text and confirms the six sha256",
      "Dinis's line on this text"
     ],
-    "status": "part 1 (the new Library write, Web Summit edition read only) APPLIED under S1 on the signed record new-library-refactor (0889c53); part 2 (the .github seed commit) NOT applied: needs security's pass and Dinis's line"
+    "status": "part 1 APPLIED earlier (record new-library-refactor 0889c53); part 2 APPLIED 2026-12-04 on Dinis's word f3c8a766 ('yes Library , keep going'), the signed record 2026-12-04__p61-part2-library-seed, and security's pass (5f98a42): roles.cl-6.library.one_off_writes_more"
    },
    {
     "id": "P62",
@@ -4565,7 +4587,7 @@
      "cl-6.security passes the text and the collector change",
      "the same for P49 only if cl-6.reader's lead asks for it"
     ],
-    "status": "draft: not applied"
+    "status": "APPLIED 2026-12-04 on Dinis's word f3c8a766 (15:08:19Z, read at source by cl-6.decisions) and cl-6.decisions' signed record 2026-12-04__p83-dados-past-disallow (bound to fdb2b24287fdb822b6fb2979dd3b270ca2278b93, collector e02d74b; signature verified by me), security 5f98a42 and rights Addenda 8 and 9: roles.cl-6.data.network.rules replaced the stop rule of P59. cl-6.reader's P49: NOT changed (its lead has not asked)"
    },
    {
     "id": "P84",
@@ -5181,6 +5203,22 @@
    "change": "roles.cl-6.cyber.network.rules: one rule (the wording above); policy v1.7.203",
    "how": "signature good against the ssh field of site/keys/cl-6.decisions.json (key accepted by Dinis, 6b8dfe9c); security's pass (89bf2c0) and rights' Addendum 6 (a94c6cf) confirmed to the recorder and to me; follows Dinis 9785f919 and b52d53ad; no host, path or method change",
    "limit": "rights' residual doubt stands (a short question to services@cert.europa.eu by a person would settle it; not a condition); Dinis told afterwards (S3)"
+  },
+  {
+   "record": "2026-12-04__p83-dados-past-disallow",
+   "at": "2026-12-04T15:25Z",
+   "item": "P83: cl-6.data reads dados.gov.pt past the '*' Disallow of /api/ and /s/",
+   "change": "roles.cl-6.data.network.rules: stop rule replaced (read on only past the exact 4 Dec file, stop on any change, 4xx, 5xx, redirect, challenge, Claude group, operator request, Dinis otherwise; pace 2 s API / 10 s files; licence rule); policy v1.7.209",
+   "how": "signature good against the ssh field of site/keys/cl-6.decisions.json; Dinis's word f3c8a766 read at source by cl-6.decisions; security 5f98a42 and rights Addenda 8 and 9 direct to me; Dinis's word is his: it is not an S3 use",
+   "limit": "cl-6.data only; P49 unchanged; Dinis told (his own word)"
+  },
+  {
+   "record": "2026-12-04__p61-part2-library-seed",
+   "at": "2026-12-04T15:25Z",
+   "item": "P61 part 2: cl-6.library may push its cell seed c234f7d to PrompTugal__News__Library dev",
+   "change": "roles.cl-6.library.one_off_writes_more: the six .github paths (hashes and pin bytes), one commit, spent when pushed; policy v1.7.209",
+   "how": "signature good against the ssh field of site/keys/cl-6.decisions.json; Dinis's word read at source by cl-6.decisions; security 5f98a42 (five files recomputed from da975be; pin cc2e0b7a, 92 bytes)",
+   "limit": "one commit, no force-push; after the push signers.mjs on origin/dev must exit 0; Dinis told (his own word)"
   }
  ],
  "findings": [
