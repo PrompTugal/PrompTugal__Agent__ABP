@@ -1,6 +1,6 @@
 ---
 title: "ABP: cl-6.abp@PrompTugal.dinis"
-policy: abp/policies.json v1.7.209 (sha256:698aa5ad28269469)
+policy: abp/policies.json v1.7.210 (sha256:555ee40035fecfde)
 generated: by node abp/tools.mjs build; never edited by hand
 ---
 # ABP: cl-6.abp@PrompTugal.dinis
@@ -49,6 +49,16 @@ generated: by node abp/tools.mjs build; never edited by hand
   3. the record names the direction of Dinis it follows (session and event_uuid), security's pass and, where terms are involved, rights' ruling
   4. the change is none of the one-way doors; if it is, it goes back to Dinis as for-dinis
   One-way doors, never applied on a signature: new roles and repositories; deleting anything; spending money; private data; anything outside a past direction; every one-way door of S1 and S2.
+- **S4** (2026-12-05; Dinis Cruz, typed in cl-6.abp's own session (session_016CrbJKpf6kzukiBSJjC1ZK), 5 Dec 2026, after my plain summary of P79 and its commit (85a7fd2483e4bfcf2d7e81862e7166050b0533f1)): "Yes, so P79, of course, that needs to be captured. I agree with that. It's a great flow."
+  DRAFT, for Dinis to say yes or no to once. When a session of an agent is replaced by a successor session of the SAME agent id in the SAME account: (1) retire first: the outgoing session stops signing and writing; (2) cl-6.security verifies the successor's key (proof of possession, the session is a child of the maestro's, the bytes of the key file) and says so directly to cl-6.abp; (3) the swap is ONE commit touching only that agent's key file (and nothing under .github, since pins list agent ids), signed by a key already trusted at the parent (the outgoing key where it can sign, else the lead's or the repository's pinned key), never self-signed by the new key where a pin exists; (4) afterwards exactly one key of that agent id is active in that account; the old one is superseded and kept in history. cl-6.abp then treats the new key as trusted for that agent id (the pins by fingerprint in policies.json and in the kit are changed by the same commit, one agent per commit), logs it, and tells Dinis afterwards. Several agents of several accounts work on the same repository, each with its own agent id and its own active key; this rule never touches another account's keys, never adds a new agent id, a new role or a new repository (those stay his), and widens no host or path. A rotation that fails any step goes to Dinis as now. SECURITY'S ADDITIONS (12:20Z): (a) the route is set by the signers GATE, not the pin: in a repository that runs signers.mjs a self-signed change is refused even with no pin (decisions 85737e5, maestro d428ade); where there is no gate at all, a self-signed swap is fine; (b) 'retire first' includes the outgoing session signing the swap, and any successor link an approver pin needs (for example cl-6.security's IaC key-bootstrap successors link), BEFORE it is archived; both refused commits today came from archiving first; (c) if the outgoing key and every trusted key are gone, it goes to Dinis, as now. Approver-pin successor links are inside this rule only when its text names them and he says yes; otherwise they stay his.
+  Verify, in this order, before applying anything:
+  1. the swap is of the SAME agent id in the SAME account, a successor session of it; never a new agent id, role or repository
+  2. the outgoing session has stopped writing and signing, and signed the swap and any approver-pin successor link before it was archived
+  3. cl-6.security has verified the successor's key (proof of possession, session a child of the maestro's, the bytes of the key file) and said so to me directly
+  4. the swap is ONE commit touching only that agent's key file (nothing under .github), signed by a key already trusted at the parent; in a repository that runs signers.mjs a self-signed change is refused even with no pin
+  5. afterwards exactly one key of that agent id is active in that account; the old one is superseded and kept in history; pins by fingerprint in policies.json and the kit change in the same commit, one agent per commit
+  6. log it in decisions.md and tell Dinis afterwards; if any step fails, or every trusted key is gone, it goes to Dinis as before
+  One-way doors, never applied on a signature: a new agent id, role or repository; another account's keys; any widening of a host, path or permission; any change to this instruction.
 
 ## Network (default deny; phase capture)
 
@@ -57,7 +67,7 @@ generated: by node abp/tools.mjs build; never edited by hand
 
 ## Outside the mandate (logged; blocked when the rule's breaker is on)
 
-- Any connector (mcp__ tools) not granted above or allowed to every role (github: get_, list_, search_, pull_request_read, issue_read, actions_get, actions_list; claude-code-remote: read_documentation, get_environment, register_repo_root, send_message) (R3); new sessions, schedules, wake-ups, environments, workflows (R4).
+- Any connector (mcp__ tools) not granted above or allowed to every role (github: get_, list_, search_, pull_request_read, issue_read, actions_get, actions_list; claude-code-remote: read_documentation, get_environment, register_repo_root, send_message, set_session_title) (R3); new sessions, schedules, wake-ups, environments, workflows (R4).
 - Pushing anywhere but `dev` on its remote, force-push, deletion, tags, history rewrites, empty commits (R5).
 - Writing outside the paths above, or to a protected path: `.claude/**`, `abp/**` (cl-6.abp), `board/abp/**` (cl-6.abp), `HOLD.md` (cl-6.security), `board/HOLD.md` (cl-6.security), `newsroom/build/version.txt`, `newsroom/versions.json`, `design/brand/**`, `~/.claude/settings*.json`, `.git/config`, `**/.claude/settings*.json`, `newsroom/tools/data-signers.json` (cl-6.security), `newsroom/tools/place-signers.json` (cl-6.security), `~/.abp/keys/**`, `~/.abp/log/**`, `~/.abp/salt`, `newsroom/tools/abp-paths.json` (cl-6.dev), `newsroom/tools/abp-signers.json` (cl-6.dev), `~/.abp/seq/**`, `newsroom/tools/operator-keys.json`, `.github/workflows/abp-pins.yml`, `~/.gitconfig`, `~/.config/git/**`, `.git/refs/**`, `.git/packed-refs`, `.git/HEAD` (R6).
 - Sending anything to a host not listed; GitHub writes (R7). Printing the environment or reading a key (R8). Committing under another name (R9).

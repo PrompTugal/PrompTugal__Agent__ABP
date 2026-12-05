@@ -1,7 +1,7 @@
 {
  "licence": "Code Apache-2.0, text CC BY 4.0; adapted from the ABP starter kit (https://sovereignwebsite.ai/abp/kit/) and the PrompTugal policy v1.20.1",
  "about": "The Agent Behaviour Policies of Dinis Cruz's cl-6 PrompTugal agents (Claude account 6, account F), as data: deny by default, one grant per agent. Read by .claude/hooks/abp.mjs. Only cl-6.abp edits this file; a relaxation only at Dinis Cruz's word. It sits beside the PrompTugal policy (PrompTugal__News__Website board/abp/policies.json v1.20.1, observe mode), which names no cl-6 agent; the GitHub and AWS side is cl-6.infra's (PrompTugal__IaC policy/abp.json).",
- "version": "1.7.209",
+ "version": "1.7.210",
  "operator": "Dinis Cruz",
  "kept_by": "cl-6.abp",
  "identity": {
@@ -191,7 +191,8 @@
     "read_documentation",
     "get_environment",
     "register_repo_root",
-    "send_message"
+    "send_message",
+    "set_session_title"
    ]
   },
   "session_servers": [
@@ -437,7 +438,8 @@
    "~/.config/gh/**",
    "~/.sg-send/keys/**",
    "**/.sg_vault/local/**"
-  ]
+  ],
+  "status_title": "Every role sets the title of its OWN session (set_session_title, own session id only) in the model '<health> <activity> <role> <name>: <what>' (health: 🟢 healthy, 🟣 onboarding, 🟡 needs Dinis here, 🔴 stuck or serious block, ⚫ archiving; activity: ▶️ working, 🙋 needs Dinis here, ⏳ waiting on an agent, 💤 idle, ⏸️ paused, 📬 only while an answer to Dinis is unseen), changes it the turn its state changes and first when Dinis writes in its session; no key, token, private person's name or contact, no instruction in the title; no other session tool. Dinis, 5 Dec 2026, typed in cl-6.abp's session: 'every agent should set his own session title, because or else how they can maintain it' (maestro guidance 6b, 6438d9b)"
  },
  "roles": {
   "cl-6.abp": {
@@ -468,7 +470,8 @@
    "standing": [
     "S1",
     "S2",
-    "S3"
+    "S3",
+    "S4"
    ],
    "network": {
     "allow": [],
@@ -4478,8 +4481,8 @@
     "since": "2026-12-03",
     "role": "cl-6.vault (writer into the vault and custodian), cl-6.cyber (produces and commits the records in its own home)",
     "proposal": "a new PUBLIC vault for the London cyber output: cl-6.cyber commits records in its own home, cl-6.vault writes them into the vault; no new key holder; replaces P74 and P75",
-    "grant_text": "DRAFT v2 (option B, after cl-6.decisions' suggestion 12:09Z, cl-6.vault's preference 12:17Z; security's route of 12:44Z passed as draft for the cyber-holds-key variant: security to pass this variant). (1) VAULT: ONE new vault for the London cyber output only, on dev.send.sgraph.ai, proposed name promptugal-cyber-uk (pending Dinis), created by cl-6.vault, classed PUBLIC in the registry before anything is written; everything in it already publishable; no class B copy, no do-not-read material, no personal data; not an existing vault. (2) WHO PRODUCES: cl-6.cyber reads under P73 (and P76) and commits its records in its own home repository PrompTugal/PrompTugal__Agent__Cyber under a directory it names to cl-6.vault (records only: JSON with source link, licence or terms, read time UTC; the limits of P73 hold: no raw HTML, images, attachments, exploit detail, live indicators or personal data), in signed commits. cl-6.cyber holds NO vault key and writes nothing to PrompTugal__News__Data__London. (3) WHO WRITES THE VAULT: cl-6.vault only. cl-6.cyber commits under data/feeds/ (data/feeds/ncsc/ and data/feeds/cert-eu/) on dev only, each commit signed by its published key (SHA256:igDF0+L1, Agent__Cyber site/keys/cl-6.cyber.json), post-reviewed by cl-6.security; its home is public. cl-6.vault reads those records by a public, read-only route that needs no token: a git clone or fetch of that one public repository, or raw.githubusercontent.com for those paths only (host, repository PrompTugal/PrompTugal__Agent__Cyber, branch dev, paths data/feeds/ncsc/ and data/feeds/cert-eu/ named exactly; the exact host entry goes into cl-6.vault's network when this is applied). Before it copies anything it verifies the pinned commit's signature with ssh-keygen against cl-6.cyber's published key and copies only from commits cl-6.security has post-reviewed, byte for byte, only the files cl-6.cyber lists; it checks each against the records-only rule, a source id and a licence, records the source commit id and sha256 in index.jsonl, and refuses anything outside the rule. No repository attach to its session is involved. (4) KEYS: cl-6.vault makes the keys; the write key is sealed only to the custodians cl-6.vault (2a2e2e70687427ab) and cl-6.maestro (the eleventh maestro's encryption key a77cfc2bed289f15, in d428ade); before sealing to any encryption key its holder proves possession of that key with an RSA-PSS (SHA-256) signature over a line naming its agent id, session, encryption fingerprint and time, which cl-6.security verifies (their SSH proofs cover signing keys only). Never in a repository, message, log, command line or page; rotation when a custodian session ends, on any suspicion, and every 30 days; each hand-over logged in the public registry (vault id, fingerprints, time, never a key). (5) PATHS in the vault, the cl-6.vault layout so that all public vaults have one shape: manifest.json, index.jsonl, checks.jsonl, data/<source_id>/<YYYY-MM-DD>/<sha256>.<ext> and <sha256>.meta.json sidecars; source_id is the Editor's read-side id from PrompTugal__Agent__Editor lets/sources-we-read.json (never a host name; ncsc and certeu ids to be confirmed); weak-signal and reference sources only once each has an applied read grant, references stored as links, a referenced host read only under its own grant (rights, then security, then cl-6.abp), Wikipedia included. manifest.json, index.jsonl and checks.jsonl hold no keys, tokens or vault ids other than this public vault's own. (6) PUBLIC READ KEY on the site (the public vaults page and the vault's page, site/vaults/vaults.json) by the site's own owner in a commit cl-6.security reviews, only after (a) a test shows the read key alone cannot write and (b) the vault is public; a write key is never published; a published key that can write is rotated, not listed. (7) NETWORK for cl-6.vault: the vault server host and only the write and read API paths for that one vault id: exact URLs NOT YET KNOWN; they come from sgit.ai's guidance under P52 and go into this text before it is applied. (8) BEFORE FIRST USE: cl-6.security reviews the sealing tool, a test envelope and cl-6.vault's write step (no key in argv, env dumps or logs). Expires 2026-12-10T23:59:59Z.",
-    "evidence": "Dinis, typed in my session, read at source by cl-6.decisions and cl-6.security: 3cb00fa2, 12:08:30Z (record 2026-12-03__cyber-data-to-public-vault): the output is saved on a public vault, no private data. cl-6.security, direct 12:44Z: the route above (Security e0f166c); it passes the text only after the missing parts are in. cl-6.vault, direct 12:12Z: layout and key custody from its howto and the design Security 2026-12-03-vault-key-custody.md (not read by me). cl-6.decisions (12:09Z): S3 names downloads into public vaults, so a grant for cl-6.cyber to write records into a public vault may come to it under S3 after security's pass; but the new vault and the key holder are named by security as Dinis's. I read none of those documents. UPDATE 12:30Z: cl-6.decisions (12:09Z): option B keeps it inside S3 and the custody record; cl-6.vault (12:17Z): prefers B, needs a read of PrompTugal__Agent__Cyber at a pinned signed commit and its howto layout; cl-6.security (12:53Z): draft text of the earlier variant passes; asked two additions (RSA-PSS proof of possession; no keys or other vault ids in manifest, index, checks), made; the URLs must come from sgit.ai's guidance under P52, and it will not pass guessed ones. UPDATE 12:40Z: cl-6.security (12:57Z and 13:02Z by its clock) would pass option B on these terms and asked the signature check back into (3); a read-only git clone of a public repository needs no token, so no attach (security's reading). cl-6.vault (12:20Z): the read of cyber's repository is used only on Dinis's word in its own session or on an applied grant. UPDATE 13:00Z: cl-6.cyber (12:38Z): its write grant covers data/** only, so the source paths in its home are data/feeds/ncsc/ and data/feeds/cert-eu/ (NCSC file pushed after security's pass, 6a46480; CERT-EU file committed locally, ffefc62, waiting on security); security had asked the paths to be aligned; written in. The vault-side layout (cl-6.vault's data/<source_id>/...) is unchanged.",
+    "grant_text": "DRAFT v2 (option B, after cl-6.decisions' suggestion 12:09Z, cl-6.vault's preference 12:17Z; security's route of 12:44Z passed as draft for the cyber-holds-key variant: security to pass this variant). (1) VAULT: ONE new vault for the London cyber output only, on dev.send.sgraph.ai, proposed name promptugal-cyber-output (Dinis: 'call it something like we call, cyber output vault'), created by cl-6.vault, classed PUBLIC in the registry before anything is written; everything in it already publishable; no class B copy, no do-not-read material, no personal data; not an existing vault. (2) WHO PRODUCES: cl-6.cyber reads under P73 (and P76) and commits its records in its own home repository PrompTugal/PrompTugal__Agent__Cyber under a directory it names to cl-6.vault (records only: JSON with source link, licence or terms, read time UTC; the limits of P73 hold: no raw HTML, images, attachments, exploit detail, live indicators or personal data), in signed commits. cl-6.cyber holds NO vault key and writes nothing to PrompTugal__News__Data__London. (3) WHO WRITES THE VAULT: cl-6.vault only. cl-6.cyber commits under data/feeds/ (data/feeds/ncsc/ and data/feeds/cert-eu/) on dev only, each commit signed by its published key (SHA256:igDF0+L1, Agent__Cyber site/keys/cl-6.cyber.json), post-reviewed by cl-6.security; its home is public. cl-6.vault reads those records by a public, read-only route that needs no token: a git clone or fetch of that one public repository, or raw.githubusercontent.com for those paths only (host, repository PrompTugal/PrompTugal__Agent__Cyber, branch dev, paths data/feeds/ncsc/ and data/feeds/cert-eu/ named exactly; the exact host entry goes into cl-6.vault's network when this is applied). Before it copies anything it verifies the pinned commit's signature with ssh-keygen against cl-6.cyber's published key and copies only from commits cl-6.security has post-reviewed, byte for byte, only the files cl-6.cyber lists; it checks each against the records-only rule, a source id and a licence, records the source commit id and sha256 in index.jsonl, and refuses anything outside the rule. No repository attach to its session is involved. (4) KEYS: cl-6.vault makes the keys; the write key is sealed only to the custodians cl-6.vault (2a2e2e70687427ab) and cl-6.maestro (the eleventh maestro's encryption key a77cfc2bed289f15, in d428ade); before sealing to any encryption key its holder proves possession of that key with an RSA-PSS (SHA-256) signature over a line naming its agent id, session, encryption fingerprint and time, which cl-6.security verifies (their SSH proofs cover signing keys only). Never in a repository, message, log, command line or page; rotation when a custodian session ends, on any suspicion, and every 30 days; each hand-over logged in the public registry (vault id, fingerprints, time, never a key). (5) PATHS in the vault, the cl-6.vault layout so that all public vaults have one shape: manifest.json, index.jsonl, checks.jsonl, data/<source_id>/<YYYY-MM-DD>/<sha256>.<ext> and <sha256>.meta.json sidecars; source_id is the Editor's read-side id from PrompTugal__Agent__Editor lets/sources-we-read.json (never a host name; ncsc and certeu ids to be confirmed); weak-signal and reference sources only once each has an applied read grant, references stored as links, a referenced host read only under its own grant (rights, then security, then cl-6.abp), Wikipedia included. manifest.json, index.jsonl and checks.jsonl hold no keys, tokens or vault ids other than this public vault's own. (6) PUBLIC READ KEY on the site (the public vaults page and the vault's page, site/vaults/vaults.json) by the site's own owner in a commit cl-6.security reviews, only after (a) a test shows the read key alone cannot write and (b) the vault is public; a write key is never published; a published key that can write is rotated, not listed. (7) NETWORK for cl-6.vault: the vault server host and only the write and read API paths for that one vault id: exact URLs NOT YET KNOWN; they come from sgit.ai's guidance under P52 and go into this text before it is applied. (8) BEFORE FIRST USE: cl-6.security reviews the sealing tool, a test envelope and cl-6.vault's write step (no key in argv, env dumps or logs). Expires 2026-12-10T23:59:59Z.",
+    "evidence": "Dinis, typed in my session, read at source by cl-6.decisions and cl-6.security: 3cb00fa2, 12:08:30Z (record 2026-12-03__cyber-data-to-public-vault): the output is saved on a public vault, no private data. cl-6.security, direct 12:44Z: the route above (Security e0f166c); it passes the text only after the missing parts are in. cl-6.vault, direct 12:12Z: layout and key custody from its howto and the design Security 2026-12-03-vault-key-custody.md (not read by me). cl-6.decisions (12:09Z): S3 names downloads into public vaults, so a grant for cl-6.cyber to write records into a public vault may come to it under S3 after security's pass; but the new vault and the key holder are named by security as Dinis's. I read none of those documents. UPDATE 12:30Z: cl-6.decisions (12:09Z): option B keeps it inside S3 and the custody record; cl-6.vault (12:17Z): prefers B, needs a read of PrompTugal__Agent__Cyber at a pinned signed commit and its howto layout; cl-6.security (12:53Z): draft text of the earlier variant passes; asked two additions (RSA-PSS proof of possession; no keys or other vault ids in manifest, index, checks), made; the URLs must come from sgit.ai's guidance under P52, and it will not pass guessed ones. UPDATE 12:40Z: cl-6.security (12:57Z and 13:02Z by its clock) would pass option B on these terms and asked the signature check back into (3); a read-only git clone of a public repository needs no token, so no attach (security's reading). cl-6.vault (12:20Z): the read of cyber's repository is used only on Dinis's word in its own session or on an applied grant. UPDATE 13:00Z: cl-6.cyber (12:38Z): its write grant covers data/** only, so the source paths in its home are data/feeds/ncsc/ and data/feeds/cert-eu/ (NCSC file pushed after security's pass, 6a46480; CERT-EU file committed locally, ffefc62, waiting on security); security had asked the paths to be aligned; written in. The vault-side layout (cl-6.vault's data/<source_id>/...) is unchanged. UPDATE 5 Dec: Dinis, typed in cl-6.abp's session: 'The vault name, I don't know, call it something like we call, cyber output vault, something like that.' The name is therefore 'promptugal-cyber-output' (my choice within his words: 'cyber output vault'); cl-6.vault adds the registry entry on this word. The vault server URLs (P52) are still open.",
     "would_change": "a new vault; a public read-only route to one public repository's records/ path for cl-6.vault; no new key holder (the credential stays with the two custodians); the vault name is Dinis's",
     "conditions": [
      "cl-6.security passes this text (it passed v2 at 5916438 with this one addition: the signature check and post-reviewed commits, now written in)",
@@ -4519,7 +4522,7 @@
      "Dinis's yes to the rule S4 as written in policies.json at its commit (key trust is his)",
      "cl-6.security passes the text"
     ],
-    "status": "draft: not applied; for Dinis"
+    "status": "APPLIED 5 Dec 2026 as standing instruction S4 on Dinis's words typed in cl-6.abp's session (quoted in standing_instructions S4); security passed the text with three additions (written in)"
    },
    {
     "id": "P80",
@@ -4601,7 +4604,7 @@
      "cl-6.decisions' record quoting Dinis's words read at source (event id and time), or his line in my session",
      "cl-6.security passes the text"
     ],
-    "status": "draft: not applied"
+    "status": "APPLIED 5 Dec 2026 on Dinis's words typed in cl-6.abp's session: 'every agent should set his own session title, because or else how they can maintain it' (quoted in the common rule below); security passed the text; tools.mcp_allowed now lists set_session_title for every role. LIMIT (text, not enforced by the hook): on the agent's OWN session id only, the maestro's model '<health> <activity> <role> <name>: <what>', no key, token, private person's name or contact, no instruction in the title; no other session tool (no rename of another session, no tags, no archive)"
    }
   ]
  },
@@ -4715,6 +4718,27 @@
     "private data",
     "anything outside a past direction",
     "every one-way door of S1 and S2"
+   ]
+  },
+  {
+   "id": "S4",
+   "at": "2026-12-05",
+   "from": "Dinis Cruz, typed in cl-6.abp's own session (session_016CrbJKpf6kzukiBSJjC1ZK), 5 Dec 2026, after my plain summary of P79 and its commit (85a7fd2483e4bfcf2d7e81862e7166050b0533f1)",
+   "words": "Yes, so P79, of course, that needs to be captured. I agree with that. It's a great flow.",
+   "rule": "DRAFT, for Dinis to say yes or no to once. When a session of an agent is replaced by a successor session of the SAME agent id in the SAME account: (1) retire first: the outgoing session stops signing and writing; (2) cl-6.security verifies the successor's key (proof of possession, the session is a child of the maestro's, the bytes of the key file) and says so directly to cl-6.abp; (3) the swap is ONE commit touching only that agent's key file (and nothing under .github, since pins list agent ids), signed by a key already trusted at the parent (the outgoing key where it can sign, else the lead's or the repository's pinned key), never self-signed by the new key where a pin exists; (4) afterwards exactly one key of that agent id is active in that account; the old one is superseded and kept in history. cl-6.abp then treats the new key as trusted for that agent id (the pins by fingerprint in policies.json and in the kit are changed by the same commit, one agent per commit), logs it, and tells Dinis afterwards. Several agents of several accounts work on the same repository, each with its own agent id and its own active key; this rule never touches another account's keys, never adds a new agent id, a new role or a new repository (those stay his), and widens no host or path. A rotation that fails any step goes to Dinis as now. SECURITY'S ADDITIONS (12:20Z): (a) the route is set by the signers GATE, not the pin: in a repository that runs signers.mjs a self-signed change is refused even with no pin (decisions 85737e5, maestro d428ade); where there is no gate at all, a self-signed swap is fine; (b) 'retire first' includes the outgoing session signing the swap, and any successor link an approver pin needs (for example cl-6.security's IaC key-bootstrap successors link), BEFORE it is archived; both refused commits today came from archiving first; (c) if the outgoing key and every trusted key are gone, it goes to Dinis, as now. Approver-pin successor links are inside this rule only when its text names them and he says yes; otherwise they stay his.",
+   "verify": [
+    "the swap is of the SAME agent id in the SAME account, a successor session of it; never a new agent id, role or repository",
+    "the outgoing session has stopped writing and signing, and signed the swap and any approver-pin successor link before it was archived",
+    "cl-6.security has verified the successor's key (proof of possession, session a child of the maestro's, the bytes of the key file) and said so to me directly",
+    "the swap is ONE commit touching only that agent's key file (nothing under .github), signed by a key already trusted at the parent; in a repository that runs signers.mjs a self-signed change is refused even with no pin",
+    "afterwards exactly one key of that agent id is active in that account; the old one is superseded and kept in history; pins by fingerprint in policies.json and the kit change in the same commit, one agent per commit",
+    "log it in decisions.md and tell Dinis afterwards; if any step fails, or every trusted key is gone, it goes to Dinis as before"
+   ],
+   "one_way_doors": [
+    "a new agent id, role or repository",
+    "another account's keys",
+    "any widening of a host, path or permission",
+    "any change to this instruction"
    ]
   }
  ],
@@ -5219,6 +5243,21 @@
    "change": "roles.cl-6.library.one_off_writes_more: the six .github paths (hashes and pin bytes), one commit, spent when pushed; policy v1.7.209",
    "how": "signature good against the ssh field of site/keys/cl-6.decisions.json; Dinis's word read at source by cl-6.decisions; security 5f98a42 (five files recomputed from da975be; pin cc2e0b7a, 92 bytes)",
    "limit": "one commit, no force-push; after the push signers.mjs on origin/dev must exit 0; Dinis told (his own word)"
+  },
+  {
+   "record": "Dinis's words, cl-6.abp's session, 5 Dec 2026",
+   "at": "2026-12-05",
+   "item": "S4 (P79), P84 (status title), the cyber vault name, the Library push, and the shared repository Site__Agent__ABP",
+   "applied": [
+    "standing instruction S4 (P79, same-id key swaps on security's pass)",
+    "set_session_title for every role on its own session (P84)",
+    "P77's vault name: promptugal-cyber-output"
+   ],
+   "not_applied": [
+    "the Library's push: only Dinis's own words in the Library's session pass the Library's permission check; I relayed his yes",
+    "the shared repository: see S5"
+   ],
+   "words": "The vault name, I don't know, call it something like we call, cyber output vault, something like that. Yeah, can you give that push allowance to the library? And yes, every agent should set his own session title, because or else how they can maintain it. This is what happens in the other one. And yes, the library push allowance, absolutely. Say yes. The edge should have his own session title, yes, because that's how. Sorry, I'm repeating because it stopped recording. Yes, so P79, of course, that needs to be captured. I agree with that. It's a great flow. The problem, actually, I just noticed that you don't have your repo here, right? So you need to also have a repo, which is your site_agent_ABP, which is a very important thing, and that's where you should be capturing all of the rules, including, for example, the ones you have here, which is why we want to make sure it's not just for this repo, for this particular project or session. This guidance you have here needs to be global across all of our sessions, and needs to be checked and double checked and continuously refined by all our ABP agents and maestros and connectors. (and, a second message:) and conductors."
   }
  ],
  "findings": [
