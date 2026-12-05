@@ -1,0 +1,94 @@
+{
+ "$schema": "../../run-report.schema.json",
+ "agent": "cl-6.abp@PrompTugal.dinis",
+ "run": "2026-12-04T15-16-36Z",
+ "started": "2026-12-04T15:16:36.519Z",
+ "ended": "2026-12-05T01:31:14.481Z",
+ "line": "",
+ "policy": {
+  "version": "1.7.209",
+  "sha256": "698aa5ad28269469"
+ },
+ "text_included": false,
+ "sessions": 1,
+ "requests": [
+  {
+   "t": "2026-12-04T15:16:56.399Z",
+   "chars": 469,
+   "sha256": "a8bc4c6f313b666f"
+  },
+  {
+   "t": "2026-12-04T15:17:04.845Z",
+   "chars": 470,
+   "sha256": "9f6196fdcba8c21c"
+  },
+  {
+   "t": "2026-12-04T15:19:05.643Z",
+   "chars": 469,
+   "sha256": "a8bc4c6f313b666f"
+  },
+  {
+   "t": "2026-12-05T01:28:26.299Z",
+   "chars": 469,
+   "sha256": "a8bc4c6f313b666f"
+  },
+  {
+   "t": "2026-12-05T01:29:30.322Z",
+   "chars": 469,
+   "sha256": "a8bc4c6f313b666f"
+  },
+  {
+   "t": "2026-12-05T01:30:57.956Z",
+   "chars": 469,
+   "sha256": "a8bc4c6f313b666f"
+  }
+ ],
+ "session_events": [
+  {
+   "t": "2026-12-05T01:28:25.894Z",
+   "source": "resume"
+  }
+ ],
+ "compactions": {
+  "count": 0,
+  "re_anchored": 0
+ },
+ "tool_calls": {
+  "total": 14,
+  "by_kind": {
+   "connector": 5,
+   "read": 6,
+   "shell": 3
+  }
+ },
+ "policies_executed": {},
+ "policies_instrumented": [
+  "R2",
+  "R3",
+  "R4",
+  "R5",
+  "R6",
+  "R7",
+  "R8",
+  "R9"
+ ],
+ "mandate": {
+  "actions": 14,
+  "commits": []
+ },
+ "reach": {
+  "attempts": 0,
+  "blocked": 0,
+  "observed": 0,
+  "denied": []
+ },
+ "breaches": [],
+ "counts": {
+  "requests": 6,
+  "tool_calls": 14,
+  "in_mandate": 14,
+  "out_of_mandate": 0,
+  "attempts": 0,
+  "breaches": 0
+ }
+}
