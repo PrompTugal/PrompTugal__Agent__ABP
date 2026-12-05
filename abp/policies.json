@@ -1,7 +1,7 @@
 {
  "licence": "Code Apache-2.0, text CC BY 4.0; adapted from the ABP starter kit (https://sovereignwebsite.ai/abp/kit/) and the PrompTugal policy v1.20.1",
  "about": "The Agent Behaviour Policies of Dinis Cruz's cl-6 PrompTugal agents (Claude account 6, account F), as data: deny by default, one grant per agent. Read by .claude/hooks/abp.mjs. Only cl-6.abp edits this file; a relaxation only at Dinis Cruz's word. It sits beside the PrompTugal policy (PrompTugal__News__Website board/abp/policies.json v1.20.1, observe mode), which names no cl-6 agent; the GitHub and AWS side is cl-6.infra's (PrompTugal__IaC policy/abp.json).",
- "version": "1.7.210",
+ "version": "1.7.211",
  "operator": "Dinis Cruz",
  "kept_by": "cl-6.abp",
  "identity": {
@@ -4605,6 +4605,21 @@
      "cl-6.security passes the text"
     ],
     "status": "APPLIED 5 Dec 2026 on Dinis's words typed in cl-6.abp's session: 'every agent should set his own session title, because or else how they can maintain it' (quoted in the common rule below); security passed the text; tools.mcp_allowed now lists set_session_title for every role. LIMIT (text, not enforced by the hook): on the agent's OWN session id only, the maestro's model '<health> <activity> <role> <name>: <what>', no key, token, private person's name or contact, no instruction in the title; no other session tool (no rename of another session, no tags, no archive)"
+   },
+   {
+    "id": "P86",
+    "since": "2026-12-05",
+    "role": "cl-6.data",
+    "proposal": "a signers gate on PrompTugal__News__Data dev: the cell seed (.github/ci and workflows) in one commit",
+    "grant_text": "DRAFT, on the pattern of P51 and P61 part 2 (setup commit for a cell). In PrompTugal/PrompTugal__News__Data, after cl-6.data's own key commit has passed cl-6.security's run of signers.mjs, ONE commit on dev adding exactly these paths and no other: .github/ci/signers.mjs (sha256 45f91eae357d989f5b8c096a066f15c23b448c011e637944847797902113873c, 7472 bytes); .github/ci/release-fetch.mjs (9abbac026f81174865710d69994f6b323a5771e4d709c9852447ff3344289b8e, 2273 bytes); .github/workflows/signers.yml (f64e18bbcac05ccb31f58e17e3799411b861e08b5c32180d6dd0e4126628b64b, 878 bytes); .github/ci/signers-pin.json, exactly the agents that push to that repository named by their agent ids (cl-6.data@PrompTugal.dinis, key SHA256:HdXC7yw9..., and every other agent that pushes there today: TO BE LISTED by cl-6.data and checked by cl-6.security, or their pushes will be refused) and taggers as listed, with the sha256 to be given before application. NOT in this commit: .github/workflows/pages.yml and release.yml: the repository already publishes through its own pages.yml, which cl-6.website pins in three files for the live promptugal.news home; it must not be overwritten or changed. The first three files are byte for byte those of PrompTugal__Agent__Infrastructure at da975be under site/factory/dinis-cruz/account-f/seed/cell-template/. No board/keys.json, no other .github file, no force-push; the commit is spent when pushed; after the push signers.mjs on origin/dev must exit 0; cl-6.security reviews it. Any later change to the pin or a workflow is a new proposal. Expires 2026-12-12T23:59:59Z.",
+    "evidence": "cl-6.data (data, 02:04Z 5 Dec) at cl-6.security's request: cl-6.website pins three files of PrompTugal__News__Data for the live promptugal.news home, and today only pages.yml runs there; cl-6.data's release.sh runs check-commits and check-signatures locally from a trusted copy, nothing server-side stops another pusher. I have read neither repository. The six hashes are those security recomputed for P61 part 2 (5f98a42).",
+    "would_change": "a .github write by cl-6.data in PrompTugal__News__Data, once, and a signers pin for that repository: a setup commit for a cell, S3 'setup commits for cells he has named' if the Data cell is named, otherwise his line",
+    "conditions": [
+     "cl-6.data lists every agent that pushes to PrompTugal__News__Data (the pin must name them) and sends me its key commit hash and the exact pin bytes",
+     "cl-6.security passes the text and the exact bytes, and the interplay with pages.yml and the three files cl-6.website pins",
+     "a cl-6.decisions record under S3 (is the Data cell a cell he has named?) or Dinis's line"
+    ],
+    "status": "draft: not applied"
    }
   ]
  },
