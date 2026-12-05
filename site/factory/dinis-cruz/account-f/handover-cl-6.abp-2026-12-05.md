@@ -30,3 +30,7 @@ P72 (sources re-seed, done by cl-6.sources), P78 (newsroom key swap for the vaul
 
 ## Wake
 Twice a day (10:37 and 21:37 UTC): pull, check HOLD, read decisions records since the last wake, apply only what passes the checks, run report. The wake is bound to my session by the maestro (R4): the maestro moves it at a reset.
+
+## Added 5 Dec (later)
+- Shared-repo join: cl-6.security must check my key commit for Site__Agent__ABP (site/keys/cl-6.abp.json only) BEFORE it is pushed.
+- P86 (signers gate seed for PrompTugal__News__Data, without pages.yml) is drafted and unapplied; waiting for cl-6.data (key commit, all pushing agents, pin bytes), security pass, decisions S3 record or Dinis line.
