@@ -1,7 +1,7 @@
 {
  "licence": "Code Apache-2.0, text CC BY 4.0; adapted from the ABP starter kit (https://sovereignwebsite.ai/abp/kit/) and the PrompTugal policy v1.20.1",
  "about": "The Agent Behaviour Policies of Dinis Cruz's cl-6 PrompTugal agents (Claude account 6, account F), as data: deny by default, one grant per agent. Read by .claude/hooks/abp.mjs. Only cl-6.abp edits this file; a relaxation only at Dinis Cruz's word. It sits beside the PrompTugal policy (PrompTugal__News__Website board/abp/policies.json v1.20.1, observe mode), which names no cl-6 agent; the GitHub and AWS side is cl-6.infra's (PrompTugal__IaC policy/abp.json).",
- "version": "1.7.214",
+ "version": "1.7.215",
  "operator": "Dinis Cruz",
  "kept_by": "cl-6.abp",
  "identity": {
@@ -4649,9 +4649,10 @@
      "cl-6.website lists the agents with repo, visibility, commit and sha256",
      "cl-6.security passes the gate rules and the list, and says which home repos can be read without an attach",
      "cl-6.rights: public keys are not personal data of a private person (they name agents only)",
-     "a cl-6.decisions record under S3, or Dinis's line typed in a session (if his words reached me only by relay)"
+     "a cl-6.decisions record under S3, or Dinis's line typed in a session (if his words reached me only by relay)",
+     "cl-6.security (16:40Z 5 Dec, direct): the builder e4e7f01 may go to dev switched off; P88 must NOT pin homes into it or turn it on until S-2026-12-05-b is fixed and passed (Security 66bcb04: history between pins is not authenticated, so an unsigned commit can swap a key and a later commit signed by the swapped key passes); until the finding 4 cut-off is in the signers gate, the list is DISPLAY ONLY and no gate may trust it"
     ],
-    "status": "draft: not applied"
+    "status": "draft: not applied; security's blocker S-2026-12-05-b is open"
    },
    {
     "id": "P89",
