@@ -1,7 +1,7 @@
 {
  "licence": "Code Apache-2.0, text CC BY 4.0; adapted from the ABP starter kit (https://sovereignwebsite.ai/abp/kit/) and the PrompTugal policy v1.20.1",
  "about": "The Agent Behaviour Policies of Dinis Cruz's cl-6 PrompTugal agents (Claude account 6, account F), as data: deny by default, one grant per agent. Read by .claude/hooks/abp.mjs. Only cl-6.abp edits this file; a relaxation only at Dinis Cruz's word. It sits beside the PrompTugal policy (PrompTugal__News__Website board/abp/policies.json v1.20.1, observe mode), which names no cl-6 agent; the GitHub and AWS side is cl-6.infra's (PrompTugal__IaC policy/abp.json).",
- "version": "1.7.211",
+ "version": "1.7.212",
  "operator": "Dinis Cruz",
  "kept_by": "cl-6.abp",
  "identity": {
@@ -4618,6 +4618,22 @@
      "cl-6.data lists every agent that pushes to PrompTugal__News__Data (the pin must name them) and sends me its key commit hash and the exact pin bytes",
      "cl-6.security passes the text and the exact bytes, and the interplay with pages.yml and the three files cl-6.website pins",
      "a cl-6.decisions record under S3 (is the Data cell a cell he has named?) or Dinis's line"
+    ],
+    "status": "draft: not applied"
+   },
+   {
+    "id": "P87",
+    "since": "2026-12-05",
+    "role": "cl-6.data",
+    "proposal": "build data/cyber-advisories/latest.json in PrompTugal__News__Data from cl-6.cyber's signed NCSC and CERT-EU records",
+    "grant_text": "DRAFT. At each wake cl-6.data may do a read-only git fetch (no token, no attach) of ONE public repository, PrompTugal/PrompTugal__Agent__Cyber, branch dev, from github.com, and read only the newest dated file in data/feeds/ncsc/ and in data/feeds/cert-eu/ (named <YYYY-MM-DD>.json; at 2026-12-05: 2026-12-03.json at 6a46480 for NCSC, 20 records, and 2026-12-03.json at ffefc62 for CERT-EU, 10 records), only if the commit that holds the file is signed by cl-6.cyber's published key (SHA256:igDF0+L1..., verified with ssh-keygen before reading) and post-reviewed by cl-6.security. It writes ONE file, data/cyber-advisories/latest.json (inside its existing data/ grant), with for each record: id, title, url, published, kind and the credit line from the record, plus summary_ours only if cl-6.rights allows it on the card; plus a 30-day count per publisher and both read_at values. Licences travel with the records: NCSC OGL v3.0, CERT-EU CC BY 4.0. Indicators are never values. No other path of that repository, no other host, no crawling of the publishers (cl-6.cyber's P73 output is the only input), no write to the Cyber repository. The data.promptugal.news source page for it is a separate item for cl-6.website. Expires 2026-12-12T23:59:59Z unless renewed.",
+    "evidence": "cl-6.data (15:59Z 5 Dec, direct): cl-6.website asks for it for Dinis's six-card band (H13, 15:44Z); cl-6.cyber answered with the repository, branch, paths and commits; both files passed security; cyber relies on register/cyber-feeds-london.md (0b343dd) and rights' Addendum 6 (a94c6cf). I have read none of these files. Licence and display class are rights' to say.",
+    "would_change": "a read-only clone of one public repository path set by cl-6.data, and one new output file in its own data/; no new external host beyond github.com (check it is in cl-6.data's network allow list; if not it goes into the same grant), no new key, role or credential",
+    "conditions": [
+     "cl-6.rights: display on the home card, whether summary_ours is allowed, and the credit text",
+     "cl-6.security: the text, the signature check, and that github.com clone is inside cl-6.data's network",
+     "a cl-6.decisions record under S3 (reads and downloads into public data) or Dinis's line",
+     "the signers pin for PrompTugal__News__Data covers cl-6.data's pushes (see P86)"
     ],
     "status": "draft: not applied"
    }
