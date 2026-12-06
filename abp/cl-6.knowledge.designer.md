@@ -1,6 +1,6 @@
 ---
 title: "ABP: cl-6.knowledge.designer@PrompTugal.dinis"
-policy: abp/policies.json v1.7.215 (sha256:cb11b03630c44cb1)
+policy: abp/policies.json v1.7.216 (sha256:c9c7953ceac7ca1f)
 generated: by node abp/tools.mjs build; never edited by hand
 ---
 # ABP: cl-6.knowledge.designer@PrompTugal.dinis
