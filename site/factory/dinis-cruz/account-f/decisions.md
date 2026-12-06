@@ -341,3 +341,4 @@
 - 2026-12-05T16:37:21Z: security (16:40Z): P88 may not pin homes or turn the list on until S-2026-12-05-b (Security 66bcb04) is fixed; display only. Added to P88 conditions. Policy v1.7.215 (sha256:cb11b03630c44cb1).
 - 2026-12-06T10:56:18Z: P89 amended to cover a key-file reshape in the same signed commit (observability first; roster from the maestro). Policy v1.7.216 (sha256:c9c7953ceac7ca1f), unapplied.
 - 2026-12-06T10:58:01Z: P89 narrowed (5 inline-superseded agents and 12 unknown-shape files; security accepted dropping unknown fields, c4929c6). Policy v1.7.217 (sha256:16bfc3089497acc4), unapplied.
+- 2026-12-06T10:58:44Z: P89 now names the 5 + 12 agents (from the maestro). Policy v1.7.218 (sha256:cdf4cce526fc2507), unapplied.
