@@ -340,3 +340,4 @@
 - 2026-12-05T16:24:52Z: cl-6.maestro sent the P88 roster (Site__Agent__Maestro__Claude__6 dev 446ef5b, keys-roster-2026-12-05.json): 106 agents, 96 key files with repo, visibility, commit, sha256; 10 missing with notes. Data to verify, not read by me. P88 still a draft.
 - 2026-12-05T16:37:21Z: security (16:40Z): P88 may not pin homes or turn the list on until S-2026-12-05-b (Security 66bcb04) is fixed; display only. Added to P88 conditions. Policy v1.7.215 (sha256:cb11b03630c44cb1).
 - 2026-12-06T10:56:18Z: P89 amended to cover a key-file reshape in the same signed commit (observability first; roster from the maestro). Policy v1.7.216 (sha256:c9c7953ceac7ca1f), unapplied.
+- 2026-12-06T10:58:01Z: P89 narrowed (5 inline-superseded agents and 12 unknown-shape files; security accepted dropping unknown fields, c4929c6). Policy v1.7.217 (sha256:16bfc3089497acc4), unapplied.

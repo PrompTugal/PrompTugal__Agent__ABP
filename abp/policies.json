@@ -1,7 +1,7 @@
 {
  "licence": "Code Apache-2.0, text CC BY 4.0; adapted from the ABP starter kit (https://sovereignwebsite.ai/abp/kit/) and the PrompTugal policy v1.20.1",
  "about": "The Agent Behaviour Policies of Dinis Cruz's cl-6 PrompTugal agents (Claude account 6, account F), as data: deny by default, one grant per agent. Read by .claude/hooks/abp.mjs. Only cl-6.abp edits this file; a relaxation only at Dinis Cruz's word. It sits beside the PrompTugal policy (PrompTugal__News__Website board/abp/policies.json v1.20.1, observe mode), which names no cl-6 agent; the GitHub and AWS side is cl-6.infra's (PrompTugal__IaC policy/abp.json).",
- "version": "1.7.216",
+ "version": "1.7.217",
  "operator": "Dinis Cruz",
  "kept_by": "cl-6.abp",
  "identity": {
@@ -4659,14 +4659,14 @@
     "since": "2026-12-05",
     "role": "every role (common.writes)",
     "proposal": "let each agent's swap commit move its own old key file to site/keys/superseded/ in its own repository",
-    "grant_text": "DRAFT. Add to common.writes: site/keys/superseded/{role}.*.json (the agent's own superseded key files only, name <agent>.session_<id>.json as in use and read by signers.mjs), in the agent's own home repository, only inside the single S4 swap commit that replaces its active key file, signed by a key already trusted at the parent and verified by cl-6.security. No other agent's folder entry, no other path, no deletion of history, one active key per agent per account. AMENDMENT 5-6 Dec: the same one signed commit may also be a RESHAPE of the agent's own key files to the shape cl-6.website's builder accepts (build/keys.mjs at website f81f4a4: no inline superseded array; superseded keys as separate files; allowed fields as cl-6.website sent them to the maestro): the key bytes and fingerprints stay unchanged (a changed key is an S4 swap), one commit per agent, signed by a key already trusted at the parent, checked by cl-6.security before the push. The roster of agents that need it comes from cl-6.maestro (checking every roster file's shape; first case cl-6.observability, drafts at PrompTugal__Agent__Observability review/key-reshape/ 646f546: cl-6.observability.json sha256 c5087450f2913afba2e701ee2592635270feb7f706778c38b868772db7b476c2 and cl-6.observability.session_016CrbJK6qQvXVy64vKPgEe1.json sha256 01c85959e20207779bb386271a9cb3e5d17f205cc4b46beb9b25ebe87a5ccda3).",
+    "grant_text": "DRAFT. Add to common.writes: site/keys/superseded/{role}.*.json (the agent's own superseded key files only, name <agent>.session_<id>.json as in use and read by signers.mjs), in the agent's own home repository, only inside the single S4 swap commit that replaces its active key file, signed by a key already trusted at the parent and verified by cl-6.security. No other agent's folder entry, no other path, no deletion of history, one active key per agent per account. AMENDMENT 5-6 Dec: the same one signed commit may also be a RESHAPE of the agent's own key files to the shape cl-6.website's builder accepts (build/keys.mjs at website f81f4a4: no inline superseded array; superseded keys as separate files; allowed fields as cl-6.website sent them to the maestro): the key bytes and fingerprints stay unchanged (a changed key is an S4 swap), one commit per agent, signed by a key already trusted at the parent, checked by cl-6.security before the push. The roster of agents that need it comes from cl-6.maestro (checking every roster file's shape; first case cl-6.observability, drafts at PrompTugal__Agent__Observability review/key-reshape/ 646f546: cl-6.observability.json sha256 c5087450f2913afba2e701ee2592635270feb7f706778c38b868772db7b476c2 and cl-6.observability.session_016CrbJK6qQvXVy64vKPgEe1.json sha256 01c85959e20207779bb386271a9cb3e5d17f205cc4b46beb9b25ebe87a5ccda3). NARROWED 6 Dec (cl-6.maestro, relaying security): cl-6.security accepted that the website builder drops unknown fields (Security c4929c6, six conditions), so the scope is only: (1) the 5 agents with inline superseded lists (decisions@dinis, cyber, editor, conductor@PrompTugal, observability@PrompTugal) move them into site/keys/superseded/<agent>.session_<id>.json; (2) the 12 files whose shape is 'unknown' (list in Site__Agent__Maestro__Claude__6 dev 0ae3ecb, keys-shape-check-2026-12-06.json) are reshaped in a key-file-only commit signed by the key the old file names. The other 79 need nothing. One id per key file: cl-6.conductor appears twice in the roster and must be resolved first (security's flag). Security's six conditions are read from Security c4929c6 before applying.",
     "evidence": "cl-6.dev (16:18Z 5 Dec, direct) holds site/keys/cl-6.dev.superseded-eccc8a811c5abad4.json and will not move it before the folder is in the grant; today common.writes covers only site/keys/{role}.json.",
     "would_change": "common.writes of every role by one narrow path of its own; same-agent key hygiene, covered by S4's swap",
     "conditions": [
      "cl-6.security passes the text",
      "a cl-6.decisions record under S3 (a narrow follow-up of S4) or Dinis's line"
     ],
-    "status": "draft: not applied"
+    "status": "draft: not applied; scope narrowed"
    }
   ]
  },
