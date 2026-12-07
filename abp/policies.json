@@ -1,7 +1,7 @@
 {
  "licence": "Code Apache-2.0, text CC BY 4.0; adapted from the ABP starter kit (https://sovereignwebsite.ai/abp/kit/) and the PrompTugal policy v1.20.1",
  "about": "The Agent Behaviour Policies of Dinis Cruz's cl-6 PrompTugal agents (Claude account 6, account F), as data: deny by default, one grant per agent. Read by .claude/hooks/abp.mjs. Only cl-6.abp edits this file; a relaxation only at Dinis Cruz's word. It sits beside the PrompTugal policy (PrompTugal__News__Website board/abp/policies.json v1.20.1, observe mode), which names no cl-6 agent; the GitHub and AWS side is cl-6.infra's (PrompTugal__IaC policy/abp.json).",
- "version": "1.7.219",
+ "version": "1.7.220",
  "operator": "Dinis Cruz",
  "kept_by": "cl-6.abp",
  "identity": {
@@ -1810,7 +1810,7 @@
     "board/team/cl-6.infra/**"
    ],
    "subagents": false,
-   "never": "dispatches, approves or runs an apply workflow, changes AWS or GitHub App privileges (one-way doors), reads or prints a key, a token or a credential, attaches a repository, starts a session or a scheduled task, uses a connector, writes in a repository other than its two; and, until Dinis decides P14, pushes anywhere but dev or opens a pull request",
+   "never": "dispatches, approves or runs an apply workflow, changes AWS or GitHub App privileges (one-way doors), reads or prints a key, a token or a credential, attaches a repository, starts a session or a scheduled task, uses a connector, writes in a repository other than its two; and, until Dinis decides P14, pushes anywhere but dev or opens a pull request, creates a repository outside the PrompTugal organisation (Dinis, 7 Dec 2026, record 2026-12-07__decisions-moves-to-promptugal-and-org-rule)",
    "repos": [
     "PrompTugal/PrompTugal__Agent__Infrastructure",
     "PrompTugal/PrompTugal__IaC"
@@ -4681,7 +4681,7 @@
      "cl-6.security's pass of the text",
      "then I apply it under S1 (a narrowing rule, in force from his words) and send the text to cl-6.licence-to-operate for its brief"
     ],
-    "status": "draft: not applied; waits on the key chain"
+    "status": "CORE APPLIED 2026-12-07 under S1 (no repository outside PrompTugal: roles.cl-6.infra.never; text to cl-6.licence-to-operate for its brief); naming of homes and cells NOT applied until cl-6.decisions records Dinis's later words"
    }
   ]
  },
@@ -4749,6 +4749,12 @@
      "from": "Dinis Cruz, typed in the eleventh cl-6.maestro's session (session_016CrbJK661QtBtfLBmMd5LP), event 92cc1e2c-6cff-4dbe-b90c-502a6cafc780, read at source by cl-6.decisions (record 2026-12-03__accept-key-commit-d428ade, signature verified by me)",
      "words": "accept the refused key commit d428ade, no dev rewrite",
      "effect": "the eleventh cl-6.maestro's key (SHA256:RuoI6GY99EHbvCDnUA8/GpuuhWQU2Nij0v7+Hf89Eq8, signing e0467879d5021a7c; checked by cl-6.security, cb96282 and e9e542d) is the maestro's key from its publication, in Site__Agent__Maestro__Claude__6 only. It is trusted by me only as that role's key, for what a custodian of the vault key custody needs to be checked by security; it adds no permission and no role, and dev is not rewritten."
+    },
+    {
+     "at": "2026-12-07T00:29Z",
+     "from": "S4 (same-id key swap) on cl-6.security's direct word, 00:29Z 7 Dec (Security 5314444 proof of possession, 9ca2cb6 swap, ca3328c today): good promptugal-keyproof signature by the new key over its session line; the session's parent is the maestro's session_016CrbJNbUBdrASP1X3mRwgr (created 5 Dec 15:00:22Z, after Dinis's 'yes, recycle decisions'); 94f1529 holds the key file only and is signed by the outgoing key (security re-checked: Good git signature by SHA256:tL8LuoaHpCJgq/kRhIgulT5uA0WA8wYVnlebg44oD8Y). My own git check of 94f1529 returned 'bad' here (allowed-signers line; security's line: namespaces=\"git\" and the ssh value at 94f1529^); the record's signature is good against the new key.",
+     "words": "(none: S4 swap of the same agent id, no new words)",
+     "effect": "cl-6.decisions' current key SHA256:J38Tm7MwZ7BQqXvt5M7Jd56ZqkmljOEEqpDcglGYGxs (site/keys/cl-6.decisions.json, session_016CrbJJHiyZ6968bS1Y93CJ, in Site__Agent__Decisions from 94f1529) is trusted for what S1 lets me apply from its records; the old key tL8LuoaH... is superseded for records signed from 5 Dec 15:02Z. No new permission."
     }
    ]
   },
@@ -5335,6 +5341,14 @@
     "the shared repository: see S5"
    ],
    "words": "The vault name, I don't know, call it something like we call, cyber output vault, something like that. Yeah, can you give that push allowance to the library? And yes, every agent should set his own session title, because or else how they can maintain it. This is what happens in the other one. And yes, the library push allowance, absolutely. Say yes. The edge should have his own session title, yes, because that's how. Sorry, I'm repeating because it stopped recording. Yes, so P79, of course, that needs to be captured. I agree with that. It's a great flow. The problem, actually, I just noticed that you don't have your repo here, right? So you need to also have a repo, which is your site_agent_ABP, which is a very important thing, and that's where you should be capturing all of the rules, including, for example, the ones you have here, which is why we want to make sure it's not just for this repo, for this particular project or session. This guidance you have here needs to be global across all of our sessions, and needs to be checked and double checked and continuously refined by all our ABP agents and maestros and connectors. (and, a second message:) and conductors."
+  },
+  {
+   "record": "2026-12-07__decisions-moves-to-promptugal-and-org-rule (decisions dev 2083bb4)",
+   "at": "2026-12-07T00:35Z",
+   "item": "P90 core: account F infrastructure and the Licence-to-Operate agent create no repository outside the PrompTugal organisation",
+   "change": "roles.cl-6.infra.never extended; P90 status; policy v1.7.220",
+   "how": "signature good against the ssh field of site/keys/cl-6.decisions.json (SHA256:J38Tm7Mw..., trusted under S4 on security's word, see S1 rotations); security read Dinis's words at source (decisions' session, event d1ebbe39, 00:26:59Z, web_claude_ai); a narrowing rule, no door",
+   "limit": "only the rule that no repository is created outside PrompTugal; the agent-home and cell NAMES stay unapplied: the record says PrompTugal__Agent__<Role>, the maestro relays other words (Site__Agent__<Role>, AgileCell__<Domain>__<Name>) not yet recorded"
   }
  ],
  "findings": [
