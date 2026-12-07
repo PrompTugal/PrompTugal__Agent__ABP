@@ -1,7 +1,7 @@
 {
  "licence": "Code Apache-2.0, text CC BY 4.0; adapted from the ABP starter kit (https://sovereignwebsite.ai/abp/kit/) and the PrompTugal policy v1.20.1",
  "about": "The Agent Behaviour Policies of Dinis Cruz's cl-6 PrompTugal agents (Claude account 6, account F), as data: deny by default, one grant per agent. Read by .claude/hooks/abp.mjs. Only cl-6.abp edits this file; a relaxation only at Dinis Cruz's word. It sits beside the PrompTugal policy (PrompTugal__News__Website board/abp/policies.json v1.20.1, observe mode), which names no cl-6 agent; the GitHub and AWS side is cl-6.infra's (PrompTugal__IaC policy/abp.json).",
- "version": "1.7.220",
+ "version": "1.7.221",
  "operator": "Dinis Cruz",
  "kept_by": "cl-6.abp",
  "identity": {
@@ -4673,7 +4673,7 @@
     "since": "2026-12-07",
     "role": "cl-6.infra (IaC) and cl-6.licence-to-operate; every account F agent",
     "proposal": "rule: account F's infrastructure and the Licence-to-Operate agent create no repository outside the PrompTugal organisation; every account F agent's home is PrompTugal/PrompTugal__Agent__<Role>; every repository has its own site agent",
-    "grant_text": "DRAFT RULE (narrowing, no new power), from cl-6.decisions' record 2026-12-07__decisions-moves-to-promptugal-and-org-rule (decisions dev 2083bb4): (1) account F infrastructure (cl-6.infra's IaC) and the Licence-to-Operate agent create no repository outside the PrompTugal organisation; (2) the home of each account F agent moves into PrompTugal as PrompTugal__Agent__<Role> (cl-6.decisions first: PrompTugal/PrompTugal__Agent__Decisions, with a copy; the old repository stays as it is until Dinis says what happens to it, archiving or deleting it is his); the move order: the repository exists (IaC PR, security's pass, decisions' approval of the exact head, unless it already exists), the agent's key and seed pass the signers check before any work, then history is copied; (3) every repository has its own site agent. Not covered: any change to an old repository, other organisations' repositories, connectors, keys or spend. Creating a repository stays a door of its own under S1/S2 (add_repo, new repository).",
+    "grant_text": "DRAFT RULE (narrowing, no new power), from cl-6.decisions' record 2026-12-07__decisions-moves-to-promptugal-and-org-rule (decisions dev 2083bb4): (1) account F infrastructure (cl-6.infra's IaC) and the Licence-to-Operate agent create no repository outside the PrompTugal organisation; (2) the home of each account F agent moves into PrompTugal as PrompTugal__Agent__<Role> (cl-6.decisions first: PrompTugal/PrompTugal__Agent__Decisions, with a copy; the old repository stays as it is until Dinis says what happens to it, archiving or deleting it is his); the move order: the repository exists (IaC PR, security's pass, decisions' approval of the exact head, unless it already exists), the agent's key and seed pass the signers check before any work, then history is copied; (3) every repository has its own site agent. Not covered: any change to an old repository, other organisations' repositories, connectors, keys or spend. Creating a repository stays a door of its own under S1/S2 (add_repo, new repository). NAMING (record 2026-12-07__names-inside-promptugal-org-and-read-only-maestro, decisions, Dinis in the maestro's session, event 1e111ebf, 00:29:02Z; signature good against J38Tm7Mw): all account F repositories exist only inside the PrompTugal organisation, so new names drop the PrompTugal word: agent homes PrompTugal/Site__Agent__<Role> (so cl-6.decisions' new home is PrompTugal/Site__Agent__Decisions, NOT PrompTugal__Agent__Decisions; this supersedes the naming line above), cells PrompTugal/AgileCell__<Domain>__<Name>; already created repositories keep their names (a rename is his); the exact new names are listed by cl-6.maestro and cl-6.infra in the registry; cl-6.decisions approves a head only by name against that list, and an earlier approval does not carry to a renamed head. SovereignWebsite/Site__Agent__Maestro is a read-only repository to keep an eye on, not the maestro's main repository from now on.",
     "evidence": "Dinis, typed in cl-6.decisions' session ~00:27Z 7 Dec (event id not shown; recorded in 2026-12-07__decisions-moves-to-promptugal-and-org-rule, signature good only against cl-6.decisions' newest key SHA256:J38Tm7Mw..., swap 94f1529 of 5 Dec whose S4 pass I have not yet received); relayed by cl-6.maestro (00:28Z).",
     "would_change": "a rule limiting where account F creates repositories; no new right",
     "conditions": [
@@ -4681,7 +4681,7 @@
      "cl-6.security's pass of the text",
      "then I apply it under S1 (a narrowing rule, in force from his words) and send the text to cl-6.licence-to-operate for its brief"
     ],
-    "status": "CORE APPLIED 2026-12-07 under S1 (no repository outside PrompTugal: roles.cl-6.infra.never; text to cl-6.licence-to-operate for its brief); naming of homes and cells NOT applied until cl-6.decisions records Dinis's later words"
+    "status": "APPLIED 2026-12-07 under S1: core (no repository outside PrompTugal, roles.cl-6.infra.never) and naming (record 2026-12-07__names-inside-promptugal-org-and-read-only-maestro)"
    }
   ]
  },
@@ -5349,6 +5349,14 @@
    "change": "roles.cl-6.infra.never extended; P90 status; policy v1.7.220",
    "how": "signature good against the ssh field of site/keys/cl-6.decisions.json (SHA256:J38Tm7Mw..., trusted under S4 on security's word, see S1 rotations); security read Dinis's words at source (decisions' session, event d1ebbe39, 00:26:59Z, web_claude_ai); a narrowing rule, no door",
    "limit": "only the rule that no repository is created outside PrompTugal; the agent-home and cell NAMES stay unapplied: the record says PrompTugal__Agent__<Role>, the maestro relays other words (Site__Agent__<Role>, AgileCell__<Domain>__<Name>) not yet recorded"
+  },
+  {
+   "record": "2026-12-07__names-inside-promptugal-org-and-read-only-maestro (decisions)",
+   "at": "2026-12-07T00:40Z",
+   "item": "P90 naming: new homes PrompTugal/Site__Agent__<Role>, cells PrompTugal/AgileCell__<Domain>__<Name>, existing names stay; SovereignWebsite/Site__Agent__Maestro read-only",
+   "change": "P90 grant_text and status; policy v1.7.221 (no new grant: the names are the registry's, listed by the maestro and cl-6.infra)",
+   "how": "signature good against J38Tm7Mw (trusted under S4, see S1 rotations); Dinis's words (event 1e111ebf, 00:29:02Z) read at source by cl-6.decisions",
+   "limit": "a naming direction for NEW repositories only; no rename of an existing one; creating a repository stays a door of its own"
   }
  ],
  "findings": [
