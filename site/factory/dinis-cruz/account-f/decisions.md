@@ -345,3 +345,4 @@
 - 2026-12-07T00:29:36Z: maestro relays Dinis rule (no repository outside PrompTugal; decisions dev 2083bb4). Record signature good only against decisions key J38Tm7Mw (swap 94f1529, no S4 pass received; old-key check of 94f1529 returned bad here). Drafted P90, unapplied; asked security. Policy v1.7.219 (sha256:83b5e97ff979b3e2).
 - 2026-12-07T00:31:04Z: decisions key J38Tm7Mw trusted under S4 (security 00:29Z); applied the core of P90 (no repository outside PrompTugal) on record 2083bb4. Naming not applied. Policy v1.7.220 (sha256:ff947b47e65c0fa7).
 - 2026-12-07T00:32:02Z: applied P90 naming on decisions record names-inside-promptugal-org (event 1e111ebf): homes Site__Agent__<Role>, cells AgileCell__<Domain>__<Name>. Policy v1.7.221 (sha256:1dd2e4e225aeb806).
+- 2026-12-07T00:32:21Z: security (cf7c89b) passed fa57d97; corrected two applied_decisions stamps to date -u times. Policy v1.7.222 (sha256:803a77285ef8c07f).
