@@ -1,7 +1,7 @@
 {
  "licence": "Code Apache-2.0, text CC BY 4.0; adapted from the ABP starter kit (https://sovereignwebsite.ai/abp/kit/) and the PrompTugal policy v1.20.1",
  "about": "The Agent Behaviour Policies of Dinis Cruz's cl-6 PrompTugal agents (Claude account 6, account F), as data: deny by default, one grant per agent. Read by .claude/hooks/abp.mjs. Only cl-6.abp edits this file; a relaxation only at Dinis Cruz's word. It sits beside the PrompTugal policy (PrompTugal__News__Website board/abp/policies.json v1.20.1, observe mode), which names no cl-6 agent; the GitHub and AWS side is cl-6.infra's (PrompTugal__IaC policy/abp.json).",
- "version": "1.7.218",
+ "version": "1.7.219",
  "operator": "Dinis Cruz",
  "kept_by": "cl-6.abp",
  "identity": {
@@ -4667,6 +4667,21 @@
      "a cl-6.decisions record under S3 (a narrow follow-up of S4) or Dinis's line"
     ],
     "status": "draft: not applied; scope narrowed"
+   },
+   {
+    "id": "P90",
+    "since": "2026-12-07",
+    "role": "cl-6.infra (IaC) and cl-6.licence-to-operate; every account F agent",
+    "proposal": "rule: account F's infrastructure and the Licence-to-Operate agent create no repository outside the PrompTugal organisation; every account F agent's home is PrompTugal/PrompTugal__Agent__<Role>; every repository has its own site agent",
+    "grant_text": "DRAFT RULE (narrowing, no new power), from cl-6.decisions' record 2026-12-07__decisions-moves-to-promptugal-and-org-rule (decisions dev 2083bb4): (1) account F infrastructure (cl-6.infra's IaC) and the Licence-to-Operate agent create no repository outside the PrompTugal organisation; (2) the home of each account F agent moves into PrompTugal as PrompTugal__Agent__<Role> (cl-6.decisions first: PrompTugal/PrompTugal__Agent__Decisions, with a copy; the old repository stays as it is until Dinis says what happens to it, archiving or deleting it is his); the move order: the repository exists (IaC PR, security's pass, decisions' approval of the exact head, unless it already exists), the agent's key and seed pass the signers check before any work, then history is copied; (3) every repository has its own site agent. Not covered: any change to an old repository, other organisations' repositories, connectors, keys or spend. Creating a repository stays a door of its own under S1/S2 (add_repo, new repository).",
+    "evidence": "Dinis, typed in cl-6.decisions' session ~00:27Z 7 Dec (event id not shown; recorded in 2026-12-07__decisions-moves-to-promptugal-and-org-rule, signature good only against cl-6.decisions' newest key SHA256:J38Tm7Mw..., swap 94f1529 of 5 Dec whose S4 pass I have not yet received); relayed by cl-6.maestro (00:28Z).",
+    "would_change": "a rule limiting where account F creates repositories; no new right",
+    "conditions": [
+     "cl-6.security's S4 word on cl-6.decisions' key swap 94f1529 (outgoing signature, proof of possession)",
+     "cl-6.security's pass of the text",
+     "then I apply it under S1 (a narrowing rule, in force from his words) and send the text to cl-6.licence-to-operate for its brief"
+    ],
+    "status": "draft: not applied; waits on the key chain"
    }
   ]
  },

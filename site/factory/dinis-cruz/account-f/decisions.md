@@ -342,3 +342,4 @@
 - 2026-12-06T10:56:18Z: P89 amended to cover a key-file reshape in the same signed commit (observability first; roster from the maestro). Policy v1.7.216 (sha256:c9c7953ceac7ca1f), unapplied.
 - 2026-12-06T10:58:01Z: P89 narrowed (5 inline-superseded agents and 12 unknown-shape files; security accepted dropping unknown fields, c4929c6). Policy v1.7.217 (sha256:16bfc3089497acc4), unapplied.
 - 2026-12-06T10:58:44Z: P89 now names the 5 + 12 agents (from the maestro). Policy v1.7.218 (sha256:cdf4cce526fc2507), unapplied.
+- 2026-12-07T00:29:36Z: maestro relays Dinis rule (no repository outside PrompTugal; decisions dev 2083bb4). Record signature good only against decisions key J38Tm7Mw (swap 94f1529, no S4 pass received; old-key check of 94f1529 returned bad here). Drafted P90, unapplied; asked security. Policy v1.7.219 (sha256:83b5e97ff979b3e2).
