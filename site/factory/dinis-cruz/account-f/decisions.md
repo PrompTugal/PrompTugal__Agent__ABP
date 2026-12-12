@@ -363,3 +363,4 @@
 - 2026-12-12T00:47:53Z: security (788ea28) asked for roles for cl-6.images and cl-6.images.genai with Artifact denied: drafted both in draft_roles (not active: a role is Dinis's). Policy v1.7.234 (sha256:69fa54d36c3ad068).
 - 2026-12-12T00:49:37Z: security checked the three images Artifacts (253adc5): private, unshared, clean except the Higgsfield balance line in records.md; vault must be non-public and take the raws only. Added to P97. Policy v1.7.235 (sha256:c49d96af7f499c61).
 - 2026-12-12T00:52:30Z: security (00:51Z) agreed the draft images roles; added no credit or balance figure from a paid provider in any committed or published file. Policy v1.7.236 (sha256:b336a809da508406). Activation is Dinis's.
+- 2026-12-12T01:41:10Z: cl-6.data asks about the KEV route: no grant of mine for cisa.gov or raw.githubusercontent.com as a data source; drafted P98 (GitHub copy); said the cisa.gov runs should stop. Policy v1.7.237 (sha256:ef73fdf9748993de).
