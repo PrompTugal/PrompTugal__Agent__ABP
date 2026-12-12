@@ -353,3 +353,4 @@
 - 2026-12-12T00:30:55Z: P93 drafted (cl-6.data reads portugal.gov.pt, adene.pt, adp.pt for T-0001); P91 updated with decisions record 8c2ee23 (verified good, approves no grant). Policy v1.7.225 (sha256:242e68b9815ba8c0).
 - 2026-12-12T00:31:38Z: cl-6.editor asks to read vault 50p8i3gk (dev.send.sgraph.ai) with sgit: drafted P94, unapplied. Policy v1.7.226 (sha256:35926b6b0386d05f).
 - 2026-12-12T00:33:03Z: rights' per-host text for P93 (0cdf5f3) written into P93; P94 note on rights. Policy v1.7.227 (sha256:b4a7081a5cea74ce). P93 still waits on security and decisions.
+- 2026-12-12T00:36:52Z: security passed P93 text with three additions (8a3b4db). Policy v1.7.228 (sha256:9bb956c66d45bd62). Waits on the collector patch and decisions S3.
