@@ -1,7 +1,7 @@
 {
  "licence": "Code Apache-2.0, text CC BY 4.0; adapted from the ABP starter kit (https://sovereignwebsite.ai/abp/kit/) and the PrompTugal policy v1.20.1",
  "about": "The Agent Behaviour Policies of Dinis Cruz's cl-6 PrompTugal agents (Claude account 6, account F), as data: deny by default, one grant per agent. Read by .claude/hooks/abp.mjs. Only cl-6.abp edits this file; a relaxation only at Dinis Cruz's word. It sits beside the PrompTugal policy (PrompTugal__News__Website board/abp/policies.json v1.20.1, observe mode), which names no cl-6 agent; the GitHub and AWS side is cl-6.infra's (PrompTugal__IaC policy/abp.json).",
- "version": "1.7.224",
+ "version": "1.7.225",
  "operator": "Dinis Cruz",
  "kept_by": "cl-6.abp",
  "identity": {
@@ -4689,14 +4689,14 @@
     "role": "cl-6.website (the lead; cl-6.website.dev builds)",
     "proposal": "one change to .github/workflows/pages.yml in PrompTugal/PrompTugal__News__Website: a scheduled run twice a day to rebuild the home from the released data",
     "grant_text": "DRAFT, for cl-6.security's pass, then Dinis's own line (a .github and schedule change is a door under S1/S2; his words reached me by relay only). In PrompTugal/PrompTugal__News__Website, ONE commit on dev changing only .github/workflows/pages.yml to add a schedule trigger of two cron lines at about 07:20 and 18:20 UTC (after cl-6.data's releases; the exact minutes are set by cl-6.website and checked by security). The job does what pages.yml already does on push: it reads PrompTugal__News__Data (public) at its pinned/verified head, runs the existing checks under cl-6.security's pin rule, builds and deploys to Pages. It adds no host, no secret, no write beyond Pages and no other workflow; the cron triggers a workflow in the repository's own Actions, it starts no agent session and no scheduled task of any agent (R4 unchanged). If the data head fails its check the job stops red and does not deploy. The signed commit is checked by security before the push; any later change to the workflow is a new proposal. Expires 2026-12-19T23:59:59Z.",
-    "evidence": "cl-6.website (00:27Z 12 Dec, direct): to keep the home current (Dinis, 00:20Z 12 Dec, strategy of 11 Dec 'the honest gap') the website needs a scheduled build after cl-6.data's releases; its role allows no .github change without abp and security. Security is ruling on the pin route in parallel. I have not read the workflow.",
+    "evidence": "cl-6.website (00:27Z 12 Dec, direct): to keep the home current (Dinis, 00:20Z 12 Dec, strategy of 11 Dec 'the honest gap') the website needs a scheduled build after cl-6.data's releases; its role allows no .github change without abp and security. Security is ruling on the pin route in parallel. I have not read the workflow. UPDATE 12 Dec: cl-6.decisions' record 2026-12-12__crm-start-editor-twin-homepage-explore (Decisions dev 8c2ee23; PrompTugal/Site__Agent__Decisions; signature good against J38Tm7Mw; Dinis c59766aa, 00:20:20Z read at source) records his direction that the homepage must reflect the data; the record states it approves no grant. Its reading, relayed by cl-6.website: two scheduled builds a day follow the direction if the diff adds no new source or host, secret, paid service or change to who may push, and builds only from released data; its S3 line comes on the exact head with security's pass. Security's route (Security 07b2767): signed release tags (P92), the schedule variable default false.",
     "would_change": ".github/workflows/pages.yml of the website: a new cron trigger on an existing workflow; a schedule in GitHub Actions, not an agent schedule",
     "conditions": [
      "cl-6.security passes the exact diff and the pin route for reading News__Data",
      "Dinis's line typed in a session, or a cl-6.decisions record that carries his words read at source",
      "cl-6.data's release times confirmed so the cron follows them"
     ],
-    "status": "draft: not applied"
+    "status": "draft: not applied; waits on decisions' S3 line on the exact head, security's pass, P92 for the tags"
    },
    {
     "id": "P92",
@@ -4711,6 +4711,22 @@
      "Dinis's line typed in a session, or a cl-6.decisions record carrying his words read at source",
      "the signers pin or gate of News__Data accepts cl-6.data's key as tagger (P86 or its successor)",
      "P91 applied, or the tags have no reader yet"
+    ],
+    "status": "draft: not applied"
+   },
+   {
+    "id": "P93",
+    "since": "2026-12-12",
+    "role": "cl-6.data",
+    "proposal": "read three official Portuguese hosts for T-0001 (Portugal security incidents update): portugal.gov.pt, adene.pt, adp.pt",
+    "grant_text": "DRAFT, for rights' record, security and decisions (S3). cl-6.data may read ONLY: (1) portugal.gov.pt: robots.txt first, then the sitemap, then only communiqué pages whose title or listing mentions cibersegurança, at most about 10 page requests per wake; (2) adene.pt: robots.txt, then its news or notices listing page and the notices on it, at most about 5 requests per wake; (3) adp.pt: the same as adene.pt, at most about 5 requests per wake. Common: one request at a time, at least 2 s apart, at its two wakes a day; stop the host at any 403, challenge page, or a robots group that names Claude; follow robots.txt as read at the start of each wake (its sha256 recorded in the run report). It keeps title, date, URL, facts in its own words, the read date and at most one quoted sentence with its translation; no full text, tables or images; officials in role only; no private person named. policiajudiciaria.pt is NOT cleared (rights: unreadable from here) and is not read. No other host, path or crawling; no writes beyond its own data/ grant; its collector goes to cl-6.security as a patch before any read. Expires 2026-12-19T23:59:59Z.",
+    "evidence": "cl-6.data (00:30Z 12 Dec, direct): Dinis asked through cl-6.editor at about 00:25Z for 'an update of what we know about Portugal security incidents', official sources only; rights ruled in Agent__Rights 0cdf5f3, register/t-0001-hosts.md: portugal.gov.pt GO, adene.pt GO, adp.pt GO, policiajudiciaria.pt not cleared. I have read neither the ruling nor the sites; I have not seen the robots.txt of any of them. His words reached me by relay (editor to data).",
+    "would_change": "three new read-only hosts for cl-6.data on narrow paths with a pace; no write beyond its own area",
+    "conditions": [
+     "cl-6.rights' register file and its robots.txt and terms lines per host (the sha256 of each robots.txt), sent to me as text",
+     "cl-6.security passes the text and the collector patch",
+     "a cl-6.decisions S3 record that read Dinis's words at source (the editor-to-data chain is a relay) or Dinis's line",
+     "named-person, consent and monetisation lines from rights (strategy-reading.md checklist)"
     ],
     "status": "draft: not applied"
    }
