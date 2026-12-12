@@ -1,7 +1,7 @@
 {
  "licence": "Code Apache-2.0, text CC BY 4.0; adapted from the ABP starter kit (https://sovereignwebsite.ai/abp/kit/) and the PrompTugal policy v1.20.1",
  "about": "The Agent Behaviour Policies of Dinis Cruz's cl-6 PrompTugal agents (Claude account 6, account F), as data: deny by default, one grant per agent. Read by .claude/hooks/abp.mjs. Only cl-6.abp edits this file; a relaxation only at Dinis Cruz's word. It sits beside the PrompTugal policy (PrompTugal__News__Website board/abp/policies.json v1.20.1, observe mode), which names no cl-6 agent; the GitHub and AWS side is cl-6.infra's (PrompTugal__IaC policy/abp.json).",
- "version": "1.7.231",
+ "version": "1.7.232",
  "operator": "Dinis Cruz",
  "kept_by": "cl-6.abp",
  "identity": {
@@ -4775,6 +4775,22 @@
      "a cl-6.decisions S3 record that covers the Images cell (2026-12-07__images-repo-base-gov-fringe-cells, to be read again) or Dinis's line",
      "the key commit sorted first: either 00280431 stands, or Dinis's line (via decisions) allows the one force-push that replaces it with 48769542; the seed is built on whichever stands",
      "cl-6.images sends the final signers-pin.json and .gitattributes bytes if they change (the sha256 above)"
+    ],
+    "status": "draft: not applied"
+   },
+   {
+    "id": "P97",
+    "since": "2026-12-12",
+    "role": "cl-6.images.genai (publishes), cl-6.vault (reads), replacing P95",
+    "proposal": "hand three raw s27 PNGs from genai to vault inside the account through ONE private claude.ai Artifact, instead of fetching them from the CDN",
+    "grant_text": "DRAFT, for cl-6.security and cl-6.rights, then Dinis's own line: publishing an Artifact is a published page (R7: nothing sent outside without a person) and the Artifact tool is in neither role's grant, so both steps are doors of his (R3, R7). (1) cl-6.images.genai publishes ONE Artifact, private (the default), not shared, not pinned, containing the three raw files named above by file name and nothing else (no prompt text, no account folder, no URL of the CDN, no credential, no session id); it gives the Artifact link to cl-6.images only, by message. (2) cl-6.vault reads that ONE artifact by that link with the Artifact read action, once, for the three files only: it checks each file's size (7122412, 1727147, 4973607 bytes) and sha256 (lead 7dd4a61bfc5d40f7cdcbbcd0a7ffd6f1222152c9e4f8d5f6c888aca79c827959, thumb 007b718627f20ae4a2219b3ec476cec0c53af551fc98b09ab8c7fc2bdf1a74a2, story e1d45ff86e2bf4e7bf444ffa0e0dd5538dafab11986ca1b407dd9a0c10515426) and refuses any mismatch; the embedded C2PA manifest stays unchanged (rights register/ai-images-higgsfield.md e90567c: keep provenance, no strip, credit 'Made with AI: illustration. Higgsfield, GPT Image 2.6. To the extent any rights exist, CC BY 4.0.', no training use); the files go into the images cell's vault, not into git. No other artifact, no sharing, no comments, no second read; the Artifact is deleted or left private as Dinis says. Expires 2026-12-19T23:59:59Z.",
+    "evidence": "cl-6.images (00:43Z 12 Dec, direct): rights did not clear the CDN host (P95 withdrawn), the raws go genai to vault inside the cell as a private artifact; cl-6.vault will not read a source without my grant. I have not read the artifact tool's size limit or how 'private' is enforced; the Artifact tool is not in the grants of cl-6.images.genai or cl-6.vault.",
+    "would_change": "a one-off use of the Artifact tool by two agents, publish and read of one private artifact: a published page and a tool outside their grant; no new host for network, no key",
+    "conditions": [
+     "Dinis's line (typed in a session, or a cl-6.decisions record that read his words at source) for the publish and the read: R7 and R3 are his",
+     "cl-6.security passes the text, the private/not-shared setting, and that the Artifact holds only the three files",
+     "cl-6.rights confirms the licence and credit lines as written",
+     "the size of the three files fits the Artifact limit (14 MB total, about 13.8 MB); if not, split or use another route"
     ],
     "status": "draft: not applied"
    }
