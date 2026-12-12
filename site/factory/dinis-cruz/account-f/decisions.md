@@ -367,3 +367,4 @@
 - 2026-12-12T01:42:56Z: cl-6.data stopped the cisa.gov runs; 24 other collected sources run in the capture phase (hosts recorded, not blocked, mode observe) without a grant of mine each; P98 updated (D31, patch passed). Asked data for the inventory. Policy v1.7.238 (sha256:138377cca87c2f39).
 - 2026-12-12T01:46:35Z: cl-6.data sent its source inventory (24 sources, capture phase): wrote data-sources-inventory-2026-12-12.md and the umbrella P99 (no row applied). Policy v1.7.239 (sha256:cc2ab56bb9912881).
 - 2026-12-12T01:48:04Z: rights ruled the data sources one by one (Eurostat, cm-lagos, KEV ruled; open-meteo, social, cams skylinewebcams stop; the rest pause). Inventory and P99 updated. Policy v1.7.240 (sha256:aaafe061cef3f619).
+- 2026-12-12T01:51:38Z: rights cleared ea-flood, ea-thames-tide, carbon-intensity-london, contracts-finder (eb7135b); nvd-cve and tfl stay paused. Inventory and P99 updated. Policy v1.7.241 (sha256:662778c213051604).
