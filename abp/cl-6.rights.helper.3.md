@@ -1,6 +1,6 @@
 ---
 title: "ABP: cl-6.rights.helper.3@PrompTugal.dinis"
-policy: abp/policies.json v1.7.239 (sha256:cc2ab56bb9912881)
+policy: abp/policies.json v1.7.240 (sha256:aaafe061cef3f619)
 generated: by node abp/tools.mjs build; never edited by hand
 ---
 # ABP: cl-6.rights.helper.3@PrompTugal.dinis
