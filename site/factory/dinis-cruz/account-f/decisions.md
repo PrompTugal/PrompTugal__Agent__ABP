@@ -370,3 +370,4 @@
 - 2026-12-12T01:51:38Z: rights cleared ea-flood, ea-thames-tide, carbon-intensity-london, contracts-finder (eb7135b); nvd-cve and tfl stay paused. Inventory and P99 updated. Policy v1.7.241 (sha256:662778c213051604).
 - 2026-12-12T01:56:29Z: cl-6.data sent per-source details (539f123); recorded in the inventory; cm-tavira conflict flagged; IPMA is Dinis's.
 - 2026-12-12T01:57:58Z: rights confirmed 90240c9 stands: cm-tavira.pt ruled (pointers only); teatrodasfiguras.pt still off. Inventory updated; row ready once a decisions S3 record exists.
+- 2026-12-12T02:50:19Z: verified record answers-to-open-cards (1fb8be0): P97 in force with gates, P96 key commit option B (no force-push), P99 notes. P98 waits on his plain confirm. Policy v1.7.242 (sha256:1dc4e608663061c5).
