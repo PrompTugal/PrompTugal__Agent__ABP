@@ -347,3 +347,4 @@
 - 2026-12-07T00:32:02Z: applied P90 naming on decisions record names-inside-promptugal-org (event 1e111ebf): homes Site__Agent__<Role>, cells AgileCell__<Domain>__<Name>. Policy v1.7.221 (sha256:1dd2e4e225aeb806).
 - 2026-12-07T00:32:21Z: security (cf7c89b) passed fa57d97; corrected two applied_decisions stamps to date -u times. Policy v1.7.222 (sha256:803a77285ef8c07f).
 - 2026-12-12T00:25:57Z: wrote strategy-reading.md and a role.md section from the public strategy article (maestro relay); no policy change.
+- 2026-12-12T00:27:53Z: cl-6.website asks for a twice-daily cron in pages.yml: drafted P91, unapplied. Policy v1.7.223 (sha256:6d1d39ac522270e3).

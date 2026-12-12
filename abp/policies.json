@@ -1,7 +1,7 @@
 {
  "licence": "Code Apache-2.0, text CC BY 4.0; adapted from the ABP starter kit (https://sovereignwebsite.ai/abp/kit/) and the PrompTugal policy v1.20.1",
  "about": "The Agent Behaviour Policies of Dinis Cruz's cl-6 PrompTugal agents (Claude account 6, account F), as data: deny by default, one grant per agent. Read by .claude/hooks/abp.mjs. Only cl-6.abp edits this file; a relaxation only at Dinis Cruz's word. It sits beside the PrompTugal policy (PrompTugal__News__Website board/abp/policies.json v1.20.1, observe mode), which names no cl-6 agent; the GitHub and AWS side is cl-6.infra's (PrompTugal__IaC policy/abp.json).",
- "version": "1.7.222",
+ "version": "1.7.223",
  "operator": "Dinis Cruz",
  "kept_by": "cl-6.abp",
  "identity": {
@@ -4682,6 +4682,21 @@
      "then I apply it under S1 (a narrowing rule, in force from his words) and send the text to cl-6.licence-to-operate for its brief"
     ],
     "status": "APPLIED 2026-12-07 under S1: core (no repository outside PrompTugal, roles.cl-6.infra.never) and naming (record 2026-12-07__names-inside-promptugal-org-and-read-only-maestro)"
+   },
+   {
+    "id": "P91",
+    "since": "2026-12-12",
+    "role": "cl-6.website (the lead; cl-6.website.dev builds)",
+    "proposal": "one change to .github/workflows/pages.yml in PrompTugal/PrompTugal__News__Website: a scheduled run twice a day to rebuild the home from the released data",
+    "grant_text": "DRAFT, for cl-6.security's pass, then Dinis's own line (a .github and schedule change is a door under S1/S2; his words reached me by relay only). In PrompTugal/PrompTugal__News__Website, ONE commit on dev changing only .github/workflows/pages.yml to add a schedule trigger of two cron lines at about 07:20 and 18:20 UTC (after cl-6.data's releases; the exact minutes are set by cl-6.website and checked by security). The job does what pages.yml already does on push: it reads PrompTugal__News__Data (public) at its pinned/verified head, runs the existing checks under cl-6.security's pin rule, builds and deploys to Pages. It adds no host, no secret, no write beyond Pages and no other workflow; the cron triggers a workflow in the repository's own Actions, it starts no agent session and no scheduled task of any agent (R4 unchanged). If the data head fails its check the job stops red and does not deploy. The signed commit is checked by security before the push; any later change to the workflow is a new proposal. Expires 2026-12-19T23:59:59Z.",
+    "evidence": "cl-6.website (00:27Z 12 Dec, direct): to keep the home current (Dinis, 00:20Z 12 Dec, strategy of 11 Dec 'the honest gap') the website needs a scheduled build after cl-6.data's releases; its role allows no .github change without abp and security. Security is ruling on the pin route in parallel. I have not read the workflow.",
+    "would_change": ".github/workflows/pages.yml of the website: a new cron trigger on an existing workflow; a schedule in GitHub Actions, not an agent schedule",
+    "conditions": [
+     "cl-6.security passes the exact diff and the pin route for reading News__Data",
+     "Dinis's line typed in a session, or a cl-6.decisions record that carries his words read at source",
+     "cl-6.data's release times confirmed so the cron follows them"
+    ],
+    "status": "draft: not applied"
    }
   ]
  },
