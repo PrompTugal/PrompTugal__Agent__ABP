@@ -1,7 +1,7 @@
 {
  "licence": "Code Apache-2.0, text CC BY 4.0; adapted from the ABP starter kit (https://sovereignwebsite.ai/abp/kit/) and the PrompTugal policy v1.20.1",
  "about": "The Agent Behaviour Policies of Dinis Cruz's cl-6 PrompTugal agents (Claude account 6, account F), as data: deny by default, one grant per agent. Read by .claude/hooks/abp.mjs. Only cl-6.abp edits this file; a relaxation only at Dinis Cruz's word. It sits beside the PrompTugal policy (PrompTugal__News__Website board/abp/policies.json v1.20.1, observe mode), which names no cl-6 agent; the GitHub and AWS side is cl-6.infra's (PrompTugal__IaC policy/abp.json).",
- "version": "1.7.238",
+ "version": "1.7.239",
  "operator": "Dinis Cruz",
  "kept_by": "cl-6.abp",
  "identity": {
@@ -4809,6 +4809,20 @@
      "the cisa.gov runs are stopped until then"
     ],
     "status": "draft: not applied"
+   },
+   {
+    "id": "P99",
+    "since": "2026-12-12",
+    "role": "cl-6.data",
+    "proposal": "grants, source by source, for the collectors cl-6.data runs in the capture phase (inventory in site/factory/dinis-cruz/account-f/data-sources-inventory-2026-12-12.md)",
+    "grant_text": "DRAFT, an umbrella with no rows applied. A row is added to roles.cl-6.data.network only when, for that source, I hold as text: the host and exact paths, pace and cap, the robots.txt sha256 or 'none', the rights register file and commit with the licence, credit and monetisation lines, security's pass of the collector, and a cl-6.decisions S3 record (reads into public data) or Dinis's line. Order of work: (1) IPMA (needs Dinis's word on the rights ruling), (2) Eurostat, Meteoalarm, adsb.lol, TfL, EA, carbon intensity, Contracts Finder, NVD, events-pt, cams, Open-Meteo (the non-commercial tier needs a decision), one group at a time. social (403 each wake) and youtube-replays (403, parked) pause. enforcement of the network list comes last, at Dinis's word.",
+    "evidence": "cl-6.data (01:47Z 12 Dec): 24 collected sources run under data.b@'s inherited practice and no grant of mine (capture phase, observe mode); only base-gov-pt has one (P83) and a rights ruling (6a3a19b, Addenda 8/9); for almost every other source it knows no ruling.",
+    "would_change": "nothing yet; it lists what each grant will need, and what stops",
+    "conditions": [
+     "cl-6.rights says, per source, whether it has a ruling and gives it",
+     "per row: security's pass and a decisions S3 record or Dinis's line"
+    ],
+    "status": "draft: umbrella; no source granted yet"
    }
   ]
  },
