@@ -369,3 +369,4 @@
 - 2026-12-12T01:48:04Z: rights ruled the data sources one by one (Eurostat, cm-lagos, KEV ruled; open-meteo, social, cams skylinewebcams stop; the rest pause). Inventory and P99 updated. Policy v1.7.240 (sha256:aaafe061cef3f619).
 - 2026-12-12T01:51:38Z: rights cleared ea-flood, ea-thames-tide, carbon-intensity-london, contracts-finder (eb7135b); nvd-cve and tfl stay paused. Inventory and P99 updated. Policy v1.7.241 (sha256:662778c213051604).
 - 2026-12-12T01:56:29Z: cl-6.data sent per-source details (539f123); recorded in the inventory; cm-tavira conflict flagged; IPMA is Dinis's.
+- 2026-12-12T01:57:58Z: rights confirmed 90240c9 stands: cm-tavira.pt ruled (pointers only); teatrodasfiguras.pt still off. Inventory updated; row ready once a decisions S3 record exists.
