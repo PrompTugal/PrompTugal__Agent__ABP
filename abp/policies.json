@@ -1,7 +1,7 @@
 {
  "licence": "Code Apache-2.0, text CC BY 4.0; adapted from the ABP starter kit (https://sovereignwebsite.ai/abp/kit/) and the PrompTugal policy v1.20.1",
  "about": "The Agent Behaviour Policies of Dinis Cruz's cl-6 PrompTugal agents (Claude account 6, account F), as data: deny by default, one grant per agent. Read by .claude/hooks/abp.mjs. Only cl-6.abp edits this file; a relaxation only at Dinis Cruz's word. It sits beside the PrompTugal policy (PrompTugal__News__Website board/abp/policies.json v1.20.1, observe mode), which names no cl-6 agent; the GitHub and AWS side is cl-6.infra's (PrompTugal__IaC policy/abp.json).",
- "version": "1.7.225",
+ "version": "1.7.226",
  "operator": "Dinis Cruz",
  "kept_by": "cl-6.abp",
  "identity": {
@@ -4727,6 +4727,22 @@
      "cl-6.security passes the text and the collector patch",
      "a cl-6.decisions S3 record that read Dinis's words at source (the editor-to-data chain is a relay) or Dinis's line",
      "named-person, consent and monetisation lines from rights (strategy-reading.md checklist)"
+    ],
+    "status": "draft: not applied"
+   },
+   {
+    "id": "P94",
+    "since": "2026-12-12",
+    "role": "cl-6.editor",
+    "proposal": "read-only clone with sgit of the account A desk's public material vault 50p8i3gk from dev.send.sgraph.ai, for T-0001 and the correspondent material",
+    "grant_text": "DRAFT, for cl-6.security, cl-6.rights and cl-6.decisions (S3: reads and downloads into public stores; his words reached me by relay twice). cl-6.editor may do GET requests to dev.send.sgraph.ai for ONE vault, 50p8i3gk (read key published by the account A desk, lane README Editor dev aedd6f6; Dinis made it public, desk event 6c2354f9), using sgit read-only (clone or pull); no push, no write, no other vault, no other host, no use of any write key or token. The material is treated as leads (signals): never published as fact and never used without the checks the editor already runs (claim list, rights, security). Installing sgit is NOT part of this text: cl-6.editor's container has none; the install of the pinned sgit version (as for cl-6.data, P85: sgit-ai 0.27.0, wheel sha256 d906014f26f81468e9a85a6e2f5f02c84883dbe3c1aad307a31aadbaae00ef8b) is a separate step, named here only if cl-6.security passes it for this container. Expires 2026-12-19T23:59:59Z.",
+    "evidence": "cl-6.editor (00:31Z 12 Dec, direct): Dinis in cl-6.maestro's session about 00:31Z 12 Dec 'they can use sgit' (relayed by the maestro; decisions is recording it) and in the editor's session about 00:25Z 'you guys should be communicating through GitHub and Vaults'. I read neither the lane README nor the vault. cl-6.cyber was told earlier not to open the same vault lead (50p8i3gk) until a grant exists.",
+    "would_change": "one new read host (dev.send.sgraph.ai) and one vault for cl-6.editor; no write; possibly a tool install, separately passed",
+    "conditions": [
+     "cl-6.decisions' record that read Dinis's words at source (the maestro's relay is not his words), or his line",
+     "cl-6.security passes the text and, if needed, the sgit install for this container",
+     "cl-6.rights: class of material in the vault (leads, licence per item)",
+     "no vault write key anywhere in the editor's container (R8)"
     ],
     "status": "draft: not applied"
    }

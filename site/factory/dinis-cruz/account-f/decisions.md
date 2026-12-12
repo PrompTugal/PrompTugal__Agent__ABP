@@ -351,3 +351,4 @@
 - 2026-12-12T00:29:16Z: wrote and signed per-agent ABP lines for the licence round (licence-lines-2026-12-12.md, sha256 f0b40ba4e226...); 3 of 8 agents have no role in policies.json; no policy change.
 - 2026-12-12T00:29:58Z: cl-6.website asks for signed release tags by cl-6.data (Security 07b2767): drafted P92, unapplied (R5 forbids tags; Dinis). Policy v1.7.224 (sha256:abd32e1180f9a5af).
 - 2026-12-12T00:30:55Z: P93 drafted (cl-6.data reads portugal.gov.pt, adene.pt, adp.pt for T-0001); P91 updated with decisions record 8c2ee23 (verified good, approves no grant). Policy v1.7.225 (sha256:242e68b9815ba8c0).
+- 2026-12-12T00:31:38Z: cl-6.editor asks to read vault 50p8i3gk (dev.send.sgraph.ai) with sgit: drafted P94, unapplied. Policy v1.7.226 (sha256:35926b6b0386d05f).
