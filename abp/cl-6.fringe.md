@@ -1,6 +1,6 @@
 ---
 title: "ABP: cl-6.fringe@PrompTugal.dinis"
-policy: abp/policies.json v1.7.233 (sha256:3b80cdaa11515a16)
+policy: abp/policies.json v1.7.234 (sha256:69fa54d36c3ad068)
 generated: by node abp/tools.mjs build; never edited by hand
 ---
 # ABP: cl-6.fringe@PrompTugal.dinis
