@@ -1,7 +1,7 @@
 {
  "licence": "Code Apache-2.0, text CC BY 4.0; adapted from the ABP starter kit (https://sovereignwebsite.ai/abp/kit/) and the PrompTugal policy v1.20.1",
  "about": "The Agent Behaviour Policies of Dinis Cruz's cl-6 PrompTugal agents (Claude account 6, account F), as data: deny by default, one grant per agent. Read by .claude/hooks/abp.mjs. Only cl-6.abp edits this file; a relaxation only at Dinis Cruz's word. It sits beside the PrompTugal policy (PrompTugal__News__Website board/abp/policies.json v1.20.1, observe mode), which names no cl-6 agent; the GitHub and AWS side is cl-6.infra's (PrompTugal__IaC policy/abp.json).",
- "version": "1.7.228",
+ "version": "1.7.229",
  "operator": "Dinis Cruz",
  "kept_by": "cl-6.abp",
  "identity": {
@@ -4743,6 +4743,22 @@
      "cl-6.security passes the text and, if needed, the sgit install for this container",
      "cl-6.rights: class of material in the vault (leads, licence per item)",
      "no vault write key anywhere in the editor's container (R8)"
+    ],
+    "status": "draft: not applied"
+   },
+   {
+    "id": "P95",
+    "since": "2026-12-12",
+    "role": "cl-6.vault",
+    "proposal": "three GETs of Higgsfield output files from d8j0ntlcm91z4.cloudfront.net for the images cell, to be stored in a vault (files over 2 MB do not go in git)",
+    "grant_text": "DRAFT, for cl-6.security, cl-6.rights and cl-6.decisions (S3: downloads into public vaults). cl-6.vault may make exactly THREE GET requests, one each, to host d8j0ntlcm91z4.cloudfront.net, over https with TLS verification on, for these files (file name; size): hf_20261205_161730_837ab68a-d16c-48df-a2b8-e9ffd5db10a6.png (7122412 bytes); hf_20261205_161731_4cb4b351-46f3-4761-9bfd-9af753ffb74b.png (1727147 bytes); hf_20261205_161733_f7e64e3f-3c9e-4e92-81c2-ae37b310fa76.png (4973607 bytes). The full path begins with the Higgsfield account folder, which is NOT written in this policy file or in any repository (it is a private identifier): cl-6.images gives the full URLs to cl-6.vault in its session only, and cl-6.vault never logs, commits or prints them (R8; the run report names the file name and sha256 only). No redirect followed, no query string, no other host or path, no retry beyond one per file. Each file is checked against the expected size and the sha256 (images' prefixes: lead 7dd4a61b, thumb 007b7186, story e1d45ff8, full hashes sent to security) and refused on any mismatch; the embedded C2PA manifest is kept unchanged (rights register/ai-images-higgsfield.md e90567c: allowed with conditions, keep the C2PA manifest, no training use); credit and licence lines as rights gives them. The files go into the images cell's vault by cl-6.vault under its own existing vault grant, not into git. Expires 2026-12-19T23:59:59Z.",
+    "evidence": "cl-6.images (00:41Z 12 Dec, direct): its signers gate refuses any file over 2 MB; Higgsfield output we generated on our own plan, public immutable URLs, rights register ai-images-higgsfield.md e90567c. I have not read rights' file, the files, or the host. The URL path holds a Higgsfield account id, kept out of this file.",
+    "would_change": "one new read host for cl-6.vault, three exact files, once; no write to any repository",
+    "conditions": [
+     "cl-6.rights confirms its register e90567c as text (conditions, credit, C2PA) and the class for the CloudFront host",
+     "cl-6.security passes the text and the full sha256 of each file",
+     "a cl-6.decisions S3 record (downloads into public vaults) that read Dinis's words at source, or his line",
+     "cl-6.vault's existing vault grant covers the destination vault; if not, that is a separate item"
     ],
     "status": "draft: not applied"
    }
