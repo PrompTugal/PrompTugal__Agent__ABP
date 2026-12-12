@@ -349,3 +349,4 @@
 - 2026-12-12T00:25:57Z: wrote strategy-reading.md and a role.md section from the public strategy article (maestro relay); no policy change.
 - 2026-12-12T00:27:53Z: cl-6.website asks for a twice-daily cron in pages.yml: drafted P91, unapplied. Policy v1.7.223 (sha256:6d1d39ac522270e3).
 - 2026-12-12T00:29:16Z: wrote and signed per-agent ABP lines for the licence round (licence-lines-2026-12-12.md, sha256 f0b40ba4e226...); 3 of 8 agents have no role in policies.json; no policy change.
+- 2026-12-12T00:29:58Z: cl-6.website asks for signed release tags by cl-6.data (Security 07b2767): drafted P92, unapplied (R5 forbids tags; Dinis). Policy v1.7.224 (sha256:abd32e1180f9a5af).

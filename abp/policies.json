@@ -1,7 +1,7 @@
 {
  "licence": "Code Apache-2.0, text CC BY 4.0; adapted from the ABP starter kit (https://sovereignwebsite.ai/abp/kit/) and the PrompTugal policy v1.20.1",
  "about": "The Agent Behaviour Policies of Dinis Cruz's cl-6 PrompTugal agents (Claude account 6, account F), as data: deny by default, one grant per agent. Read by .claude/hooks/abp.mjs. Only cl-6.abp edits this file; a relaxation only at Dinis Cruz's word. It sits beside the PrompTugal policy (PrompTugal__News__Website board/abp/policies.json v1.20.1, observe mode), which names no cl-6 agent; the GitHub and AWS side is cl-6.infra's (PrompTugal__IaC policy/abp.json).",
- "version": "1.7.223",
+ "version": "1.7.224",
  "operator": "Dinis Cruz",
  "kept_by": "cl-6.abp",
  "identity": {
@@ -4695,6 +4695,22 @@
      "cl-6.security passes the exact diff and the pin route for reading News__Data",
      "Dinis's line typed in a session, or a cl-6.decisions record that carries his words read at source",
      "cl-6.data's release times confirmed so the cron follows them"
+    ],
+    "status": "draft: not applied"
+   },
+   {
+    "id": "P92",
+    "since": "2026-12-12",
+    "role": "cl-6.data (tags), cl-6.website (reads them); companion to P91",
+    "proposal": "cl-6.data pushes one annotated, SSH-signed release tag at each release in PrompTugal__News__Data",
+    "grant_text": "DRAFT, for cl-6.security's pass, then Dinis's own line (R5 says: never push tags; allowing it is a relaxation of a core rule, his to give; the words reached me by relay). In PrompTugal/PrompTugal__News__Data, cl-6.data may push ONE annotated tag per release, named release/YYYY-MM-DDTHHMMZ (UTC time of the release), on the release commit on dev, signed with its own published key (SSH fingerprint SHA256:HdXC7yw9SgeWYlNVMn8+sLe+1Zykpnd7TB3nZwoudI0). Nothing else about tags: no tag of another name, no deletion or move of a tag (a tag is never rewritten), no tag push in any other repository, no change to its releases. Purpose: cl-6.website's scheduled build (P91) follows these signed tags (Security 07b2767), not the newest commit of News__Data. Expires 2026-12-19T23:59:59Z.",
+    "evidence": "cl-6.website (00:29Z 12 Dec, direct), citing Security 07b2767. I have not read that ruling or the repository. R5 forbids tags today. P86's pin lists taggers separately: the tagger list of News__Data's signers pin must name cl-6.data's key before the first tag (so P86, now lapsing today, needs a successor or its signers gate will refuse the tag).",
+    "would_change": "R5 for one agent in one repository: pushing release tags of one name pattern, signed",
+    "conditions": [
+     "cl-6.security passes the text and checks the first tag after the push",
+     "Dinis's line typed in a session, or a cl-6.decisions record carrying his words read at source",
+     "the signers pin or gate of News__Data accepts cl-6.data's key as tagger (P86 or its successor)",
+     "P91 applied, or the tags have no reader yet"
     ],
     "status": "draft: not applied"
    }
