@@ -1,7 +1,7 @@
 {
  "licence": "Code Apache-2.0, text CC BY 4.0; adapted from the ABP starter kit (https://sovereignwebsite.ai/abp/kit/) and the PrompTugal policy v1.20.1",
  "about": "The Agent Behaviour Policies of Dinis Cruz's cl-6 PrompTugal agents (Claude account 6, account F), as data: deny by default, one grant per agent. Read by .claude/hooks/abp.mjs. Only cl-6.abp edits this file; a relaxation only at Dinis Cruz's word. It sits beside the PrompTugal policy (PrompTugal__News__Website board/abp/policies.json v1.20.1, observe mode), which names no cl-6 agent; the GitHub and AWS side is cl-6.infra's (PrompTugal__IaC policy/abp.json).",
- "version": "1.7.229",
+ "version": "1.7.230",
  "operator": "Dinis Cruz",
  "kept_by": "cl-6.abp",
  "identity": {
@@ -4752,13 +4752,29 @@
     "role": "cl-6.vault",
     "proposal": "three GETs of Higgsfield output files from d8j0ntlcm91z4.cloudfront.net for the images cell, to be stored in a vault (files over 2 MB do not go in git)",
     "grant_text": "DRAFT, for cl-6.security, cl-6.rights and cl-6.decisions (S3: downloads into public vaults). cl-6.vault may make exactly THREE GET requests, one each, to host d8j0ntlcm91z4.cloudfront.net, over https with TLS verification on, for these files (file name; size): hf_20261205_161730_837ab68a-d16c-48df-a2b8-e9ffd5db10a6.png (7122412 bytes); hf_20261205_161731_4cb4b351-46f3-4761-9bfd-9af753ffb74b.png (1727147 bytes); hf_20261205_161733_f7e64e3f-3c9e-4e92-81c2-ae37b310fa76.png (4973607 bytes). The full path begins with the Higgsfield account folder, which is NOT written in this policy file or in any repository (it is a private identifier): cl-6.images gives the full URLs to cl-6.vault in its session only, and cl-6.vault never logs, commits or prints them (R8; the run report names the file name and sha256 only). No redirect followed, no query string, no other host or path, no retry beyond one per file. Each file is checked against the expected size and the sha256 (images' prefixes: lead 7dd4a61b, thumb 007b7186, story e1d45ff8, full hashes sent to security) and refused on any mismatch; the embedded C2PA manifest is kept unchanged (rights register/ai-images-higgsfield.md e90567c: allowed with conditions, keep the C2PA manifest, no training use); credit and licence lines as rights gives them. The files go into the images cell's vault by cl-6.vault under its own existing vault grant, not into git. Expires 2026-12-19T23:59:59Z.",
-    "evidence": "cl-6.images (00:41Z 12 Dec, direct): its signers gate refuses any file over 2 MB; Higgsfield output we generated on our own plan, public immutable URLs, rights register ai-images-higgsfield.md e90567c. I have not read rights' file, the files, or the host. The URL path holds a Higgsfield account id, kept out of this file.",
+    "evidence": "cl-6.images (00:41Z 12 Dec, direct): its signers gate refuses any file over 2 MB; Higgsfield output we generated on our own plan, public immutable URLs, rights register ai-images-higgsfield.md e90567c. I have not read rights' file, the files, or the host. The URL path holds a Higgsfield account id, kept out of this file. UPDATE 00:41Z: cl-6.images says the URLs are plain public CloudFront URLs: no query string, no signature or token; cache-control public, max-age=31536000, immutable; still 200 seven days after creation, no promise of no expiry; credit line on each: 'Made with AI: illustration. Higgsfield, GPT Image 2.6.'; Higgsfield terms 4.4, 5.5, 6.4 as read by rights (register/ai-images-higgsfield.md e90567c: no ownership claim, commercial use not restricted, keep provenance marks, no training use; ElevenLabs images not cleared); cl-6.images will ask rights for a ruling on the host itself. The full URLs went to cl-6.vault in session, not to me.",
     "would_change": "one new read host for cl-6.vault, three exact files, once; no write to any repository",
     "conditions": [
      "cl-6.rights confirms its register e90567c as text (conditions, credit, C2PA) and the class for the CloudFront host",
      "cl-6.security passes the text and the full sha256 of each file",
      "a cl-6.decisions S3 record (downloads into public vaults) that read Dinis's words at source, or his line",
      "cl-6.vault's existing vault grant covers the destination vault; if not, that is a separate item"
+    ],
+    "status": "draft: not applied"
+   },
+   {
+    "id": "P96",
+    "since": "2026-12-12",
+    "role": "cl-6.images",
+    "proposal": "the cell seed for PrompTugal/AgileCell__Media__PrompTugal-Images (dev): signers gate, in one commit",
+    "grant_text": "DRAFT, on the pattern of P51, P61 part 2 and P86 (setup commit for a cell Dinis named: S3 'setup commits for cells he has named', if the decisions record covers the Images cell). In PrompTugal/AgileCell__Media__PrompTugal-Images, after cl-6.images' own key commit has passed signers.mjs, ONE commit on dev by cl-6.images adding exactly these paths and no other, byte for byte (source PrompTugal__Agent__Infrastructure dev seed/cell-template da975be plus 574c4b2, archive sha256 3c08832f5e6b1abb2618a48c85e6cfebc4ffe158750fbdcfe03a423026a2ff32; pages.yml left out, no site): .github/ci/release-fetch.mjs 9abbac026f81174865710d69994f6b323a5771e4d709c9852447ff3344289b8e; .github/ci/signers.mjs 45f91eae357d989f5b8c096a066f15c23b448c011e637944847797902113873c; .github/workflows/release.yml 66432490af23b5b1368148616f4b414c0e031431949e4db3c26b721c5940b8a3; .github/workflows/signers.yml f64e18bbcac05ccb31f58e17e3799411b861e08b5c32180d6dd0e4126628b64b; .github/ci/signers-pin.json 7dfad5577d50165bfdb699bada2a8199f30506368b86792069f8037fcbdd1e13 ({\"agents\":[\"cl-6.images@PrompTugal.dinis\"]}, no taggers or areas); .gitattributes 501754b7d79734dbf290dc1f54335887ff157a93bbc21c40fc63b6be221dc761 ('raw/** binary', security asked for it). The only pusher is cl-6.images (key SHA256:Wq6Zx9gKu2pnt1/uTODamT6PdTQ3RLrcS5+Bkx+ONTQ); cl-6.images.genai and cl-6.vault do not push there; a later pusher gets its own pin line and key commit as a new proposal. NOT in this grant: any force-push (the key commit's replacement: first key commit 00280431267c33d328112420f6361c8ce1f20fe9 passed security's byte check but fails the cell's own signers.mjs on trailer layout; a corrected commit 48769542dd08e87260a808b5159cc01cef63fce4 is ready locally; replacing the first needs a force-push of dev, which is Dinis's own line through decisions, once), no board/keys.json, no other .github file. Spent when pushed; after the push signers.mjs on origin/dev must exit 0; cl-6.security reviews it. Expires 2026-12-19T23:59:59Z.",
+    "evidence": "cl-6.images (00:41Z 12 Dec, direct): it decoded the infra archive and checked every file; hashes as listed (the four seed files are the same hashes security recomputed for P61 part 2 and P86); signers-pin and .gitattributes are its own, hashes given. I have read neither repository.",
+    "would_change": ".github writes in one cell repository, once, and a signers pin naming one agent: a setup commit for a cell",
+    "conditions": [
+     "cl-6.security's pass of the seed text and exact bytes (it asked to see the seed before the push) and its run of signers.mjs on the commit",
+     "a cl-6.decisions S3 record that covers the Images cell (2026-12-07__images-repo-base-gov-fringe-cells, to be read again) or Dinis's line",
+     "the key commit sorted first: either 00280431 stands, or Dinis's line (via decisions) allows the one force-push that replaces it with 48769542; the seed is built on whichever stands",
+     "cl-6.images sends the final signers-pin.json and .gitattributes bytes if they change (the sha256 above)"
     ],
     "status": "draft: not applied"
    }

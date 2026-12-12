@@ -355,3 +355,4 @@
 - 2026-12-12T00:33:03Z: rights' per-host text for P93 (0cdf5f3) written into P93; P94 note on rights. Policy v1.7.227 (sha256:b4a7081a5cea74ce). P93 still waits on security and decisions.
 - 2026-12-12T00:36:52Z: security passed P93 text with three additions (8a3b4db). Policy v1.7.228 (sha256:9bb956c66d45bd62). Waits on the collector patch and decisions S3.
 - 2026-12-12T00:41:36Z: cl-6.images asks 3 GETs for cl-6.vault (CloudFront, Higgsfield outputs): drafted P95, unapplied; Higgsfield account folder kept out of the repository. Policy v1.7.229 (sha256:26e44a7cdd393273).
+- 2026-12-12T00:42:30Z: cl-6.images sent the seed data: drafted P96 (cell seed for AgileCell__Media__PrompTugal-Images), P95 updated with the URL terms. Policy v1.7.230 (sha256:aa165e9681babd59), both unapplied.
