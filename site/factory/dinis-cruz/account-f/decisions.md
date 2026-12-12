@@ -372,3 +372,4 @@
 - 2026-12-12T01:57:58Z: rights confirmed 90240c9 stands: cm-tavira.pt ruled (pointers only); teatrodasfiguras.pt still off. Inventory updated; row ready once a decisions S3 record exists.
 - 2026-12-12T02:50:19Z: verified record answers-to-open-cards (1fb8be0): P97 in force with gates, P96 key commit option B (no force-push), P99 notes. P98 waits on his plain confirm. Policy v1.7.242 (sha256:1dc4e608663061c5).
 - 2026-12-12T02:51:52Z: P97 gate (a) done by genai (artifact republished in place with only index.html and the three raws), with two caveats (job id in tEXt; version history may keep v1); security to check. Policy v1.7.243 (sha256:c68a41b485e0a547).
+- 2026-12-12T02:54:09Z: P96 amended to the option B seed list (new signers.mjs ba973781, known-exceptions.json, EXCEPTIONS.md); hard condition: security passes the new signers.mjs by bytes and diff. Policy v1.7.244 (sha256:2dcd130983f89f00).
