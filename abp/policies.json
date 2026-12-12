@@ -1,7 +1,7 @@
 {
  "licence": "Code Apache-2.0, text CC BY 4.0; adapted from the ABP starter kit (https://sovereignwebsite.ai/abp/kit/) and the PrompTugal policy v1.20.1",
  "about": "The Agent Behaviour Policies of Dinis Cruz's cl-6 PrompTugal agents (Claude account 6, account F), as data: deny by default, one grant per agent. Read by .claude/hooks/abp.mjs. Only cl-6.abp edits this file; a relaxation only at Dinis Cruz's word. It sits beside the PrompTugal policy (PrompTugal__News__Website board/abp/policies.json v1.20.1, observe mode), which names no cl-6 agent; the GitHub and AWS side is cl-6.infra's (PrompTugal__IaC policy/abp.json).",
- "version": "1.7.230",
+ "version": "1.7.231",
  "operator": "Dinis Cruz",
  "kept_by": "cl-6.abp",
  "identity": {
@@ -4760,7 +4760,7 @@
      "a cl-6.decisions S3 record (downloads into public vaults) that read Dinis's words at source, or his line",
      "cl-6.vault's existing vault grant covers the destination vault; if not, that is a separate item"
     ],
-    "status": "draft: not applied"
+    "status": "WITHDRAWN 2026-12-12 (not applied): cl-6.rights did NOT clear host d8j0ntlcm91z4.cloudfront.net: its robots.txt (200, 60 bytes) says 'User-agent: Claude-User / Allow: /' and 'User-agent: * / Disallow: /', so cl-6.vault (its own agent name) falls under * and is refused; no terms page on a CDN host. Route 1 (rights' lean, taken by cl-6.images): no fetch; genai holds the three raw files and hands them to cl-6.vault in the cell, sha256 and size checked, C2PA manifest intact. Route 2 (an exception for this one host, our three files, one GET each, honest agent name) only if Dinis says so in writing, then rights writes the conditions: not taken. Rights' text of register/ai-images-higgsfield.md e90567c (credit line 'Made with AI: illustration, Higgsfield, GPT Image 2.6'; no training use; keep C2PA/provenance metadata, no strip step; label as illustration, never as photograph; ElevenLabs images NOT cleared) stays the licence basis for the files themselves."
    },
    {
     "id": "P96",
