@@ -1,7 +1,7 @@
 {
  "licence": "Code Apache-2.0, text CC BY 4.0; adapted from the ABP starter kit (https://sovereignwebsite.ai/abp/kit/) and the PrompTugal policy v1.20.1",
  "about": "The Agent Behaviour Policies of Dinis Cruz's cl-6 PrompTugal agents (Claude account 6, account F), as data: deny by default, one grant per agent. Read by .claude/hooks/abp.mjs. Only cl-6.abp edits this file; a relaxation only at Dinis Cruz's word. It sits beside the PrompTugal policy (PrompTugal__News__Website board/abp/policies.json v1.20.1, observe mode), which names no cl-6 agent; the GitHub and AWS side is cl-6.infra's (PrompTugal__IaC policy/abp.json).",
- "version": "1.7.244",
+ "version": "1.7.245",
  "operator": "Dinis Cruz",
  "kept_by": "cl-6.abp",
  "identity": {
@@ -4525,7 +4525,7 @@
      "Dinis's ok: GIVEN in this session with the key rule above; applied when security has passed the text",
      "dev is first at 52b9e36 (a separate decision of security and Dinis in the newsroom session; not part of this grant)"
     ],
-    "status": "APPLIED 2026-12-03 on Dinis's ok in cl-6.abp's session (quoted in roles.cl-6.newsroom.one_off_writes_more) after cl-6.security's pass of the text; roles.cl-6.newsroom.one_off_writes_more extended"
+    "status": "APPLIED 2026-12-03 on Dinis's ok in cl-6.abp's session (quoted in roles.cl-6.newsroom.one_off_writes_more) after cl-6.security's pass of the text; roles.cl-6.newsroom.one_off_writes_more extended | SPENT 2026-12-12: Dinis typed his word in cl-6.newsroom's session (00:40:38Z), recorded by cl-6.decisions (2026-12-12__newsroom-pin-vault-key, signature good, decisions 6ca9bca): commit 8a90768 pushed to PrompTugal__News__Newsroom dev as bad5a9d (33ee2ac..bad5a9d, signers-exit 0, gate pass over 55 files), with cl-6.vault's key in the pin; security's post-check open (decisions did not read the commit). The grant's expiry was 2026-12-10T23:59:59Z; the push was made after it, on his own word, which stands apart from the grant."
    },
    {
     "id": "P79",
