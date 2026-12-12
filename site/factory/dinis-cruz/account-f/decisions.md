@@ -368,3 +368,4 @@
 - 2026-12-12T01:46:35Z: cl-6.data sent its source inventory (24 sources, capture phase): wrote data-sources-inventory-2026-12-12.md and the umbrella P99 (no row applied). Policy v1.7.239 (sha256:cc2ab56bb9912881).
 - 2026-12-12T01:48:04Z: rights ruled the data sources one by one (Eurostat, cm-lagos, KEV ruled; open-meteo, social, cams skylinewebcams stop; the rest pause). Inventory and P99 updated. Policy v1.7.240 (sha256:aaafe061cef3f619).
 - 2026-12-12T01:51:38Z: rights cleared ea-flood, ea-thames-tide, carbon-intensity-london, contracts-finder (eb7135b); nvd-cve and tfl stay paused. Inventory and P99 updated. Policy v1.7.241 (sha256:662778c213051604).
+- 2026-12-12T01:56:29Z: cl-6.data sent per-source details (539f123); recorded in the inventory; cm-tavira conflict flagged; IPMA is Dinis's.

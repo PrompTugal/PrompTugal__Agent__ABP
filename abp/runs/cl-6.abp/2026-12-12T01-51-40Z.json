@@ -1,0 +1,69 @@
+{
+ "$schema": "../../run-report.schema.json",
+ "agent": "cl-6.abp@PrompTugal.dinis",
+ "run": "2026-12-12T01-51-40Z",
+ "started": "2026-12-12T01:51:40.638Z",
+ "ended": "2026-12-12T01:56:29.978Z",
+ "line": "",
+ "policy": {
+  "version": "1.7.241",
+  "sha256": "662778c213051604"
+ },
+ "text_included": false,
+ "sessions": 1,
+ "requests": [
+  {
+   "t": "2026-12-12T01:56:14.589Z",
+   "chars": 469,
+   "sha256": "a8bc4c6f313b666f"
+  }
+ ],
+ "session_events": [
+  {
+   "t": "2026-12-12T01:56:14.220Z",
+   "source": "resume"
+  }
+ ],
+ "compactions": {
+  "count": 0,
+  "re_anchored": 0
+ },
+ "tool_calls": {
+  "total": 3,
+  "by_kind": {
+   "connector": 1,
+   "read": 1,
+   "shell": 1
+  }
+ },
+ "policies_executed": {},
+ "policies_instrumented": [
+  "R2",
+  "R3",
+  "R4",
+  "R5",
+  "R6",
+  "R7",
+  "R8",
+  "R9"
+ ],
+ "mandate": {
+  "actions": 3,
+  "commits": []
+ },
+ "reach": {
+  "attempts": 0,
+  "blocked": 0,
+  "observed": 0,
+  "denied": []
+ },
+ "breaches": [],
+ "counts": {
+  "requests": 1,
+  "tool_calls": 3,
+  "in_mandate": 3,
+  "out_of_mandate": 0,
+  "attempts": 0,
+  "breaches": 0
+ }
+}

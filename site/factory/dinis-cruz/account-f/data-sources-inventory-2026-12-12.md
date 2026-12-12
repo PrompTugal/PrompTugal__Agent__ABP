@@ -33,3 +33,15 @@ My reading: only #1 has a grant of mine (P83). The rest run with no grant; cl-6.
 ## Rights, later on 12 Dec (cl-6.rights, Agent__Rights eb7135b, register/data-sources-inventory-12dec.md)
 - NOW CLEAR: ea-flood and ea-thames-tide (environment.data.gov.uk): Open Government Licence; credit 'this uses Environment Agency flood and river level data from the real-time data API (Beta)'; robots star group disallows /pubutil/, /doc/, /data/ at the root only, /flood-monitoring/... is not disallowed; pace: ONE call to /flood-monitoring/data/readings?latest every 15 minutes (their advice), not station by station (so cl-6.data's ~20 and 7 GETs per wake do NOT fit: the collector must change); carbon-intensity-london (api.carbonintensity.org.uk): CC BY 4.0, credit National Energy System Operator (NESO), CC BY 4.0, changes noted; contracts-finder: OGL v3.0, robots 404, credit 'Contains public sector information licensed under the Open Government Licence v3.0', polite pace, no sole trader named.
 - STILL PAUSED: nvd-cve (terms page is a JavaScript app; a person reads it in a browser); tfl x4 (terms page 403 to rights; D5 with Dinis). Any 403 or challenge returns a source to pause.
+
+## Per-source details from cl-6.data (News__Data 539f123, 01:58Z 12 Dec; not read by me)
+Security passes: only collectors cl-6.data changed since 1 Dec carry a pass by hash; the older ones (from data.b@, before cl-6.security existed) have none.
+- base-gov-pt: dados.gov.pt/robots.txt, dataset API, IMPIC zip; up to 3 data requests, API 2 s, file 10 s, under 100 MB; collector sources/base-gov-pt/collect.mjs blob 6e1fdf7 (134f6f7), security passed (pace patch rev 2). Granted (P83).
+- eurostat-tourism: ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/<tour_occ_nin2|tour_occ_ninraw|tour_occ_nim>; 3 GETs, 2.5 s; blob cc406d8 (ae8fe2f), security passed (iso fix). Rights: ruled. Row ready (S3 record still needed).
+- events-pt cm-lagos.pt: /robots.txt then /municipio/eventos; 2 GETs; blob f3476a0 (pause patch, security sha256 f15f78b7). Rights: ruled. Row ready.
+- events-pt cm-tavira.pt: data lists it 'ready to run' (wp-json tribe events, up to 5 pages; resume patch sha256 2747058b with security); rights says PAUSE (R19 open with Dinis). CONFLICT: paused until rights rules; data to confirm.
+- ea-flood, ea-thames-tide: cleared by rights, but the collectors (blobs 90a981e, 0d76678) make ~20 and 7 calls and have no security pass: to be rewritten as ONE readings?latest call, passed, then granted.
+- carbon-intensity-london: api.carbonintensity.org.uk/regional/regionid/13 and the 48 h forecast; 2 GETs, once a day; blob 8c7467d, no security pass. Cleared by rights; needs security's pass.
+- contracts-finder: robots.txt, then /Published/Notices/OCDS/Search, 6 windows of 4 h, about 7 GETs a wake; blob 8c8c6d9, no security pass. Cleared by rights; needs security's pass.
+- KEV (P98): waits on a decisions record.
+- IPMA x6: data says 'abp's call'. It is not mine: Dinis decides (rights' view: free pages only, no licence chip, no charge; a person writes to IPMA).
