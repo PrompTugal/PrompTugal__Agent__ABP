@@ -358,3 +358,4 @@
 - 2026-12-12T00:42:30Z: cl-6.images sent the seed data: drafted P96 (cell seed for AgileCell__Media__PrompTugal-Images), P95 updated with the URL terms. Policy v1.7.230 (sha256:aa165e9681babd59), both unapplied.
 - 2026-12-12T00:43:17Z: P95 withdrawn: rights did not clear the CloudFront host (robots.txt allows only Claude-User); route 1 (no fetch, genai hands the raws to vault in the cell). Policy v1.7.231 (sha256:0a0fc6e0b0f69d1f).
 - 2026-12-12T00:44:07Z: drafted P97 (private Artifact hand-over genai to vault, replaces P95): needs Dinis (R7, R3). Policy v1.7.232 (sha256:fd74bd7dfa715dbe).
+- 2026-12-12T00:44:59Z: P97 amended: the private Artifact already exists (published by genai); my policy denies Artifact publish for all roles and has no role for images or genai; flagged for security. Policy v1.7.233 (sha256:3b80cdaa11515a16).
