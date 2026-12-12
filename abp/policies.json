@@ -1,7 +1,7 @@
 {
  "licence": "Code Apache-2.0, text CC BY 4.0; adapted from the ABP starter kit (https://sovereignwebsite.ai/abp/kit/) and the PrompTugal policy v1.20.1",
  "about": "The Agent Behaviour Policies of Dinis Cruz's cl-6 PrompTugal agents (Claude account 6, account F), as data: deny by default, one grant per agent. Read by .claude/hooks/abp.mjs. Only cl-6.abp edits this file; a relaxation only at Dinis Cruz's word. It sits beside the PrompTugal policy (PrompTugal__News__Website board/abp/policies.json v1.20.1, observe mode), which names no cl-6 agent; the GitHub and AWS side is cl-6.infra's (PrompTugal__IaC policy/abp.json).",
- "version": "1.7.242",
+ "version": "1.7.243",
  "operator": "Dinis Cruz",
  "kept_by": "cl-6.abp",
  "identity": {
@@ -4809,7 +4809,7 @@
      "cl-6.rights confirms the licence and credit lines as written",
      "the size of the three files fits the Artifact limit (14 MB total, about 13.8 MB); if not, split or use another route"
     ],
-    "status": "IN FORCE 2026-12-12 on 2026-12-12__answers-to-open-cards (decisions 1fb8be0; Dinis 12 Dec 02:48:16Z, event 9fbbdd76, in cl-6.decisions' session; signature good against J38Tm7Mw): his words 'Images, publish, vault reads. Again, we should have very little private artifacts, right? Because everything we do is public.' read as yes to the publish and the vault read, one private artifact at most, only if needed, via P97. Gates still open before the first read: (1) cl-6.images.genai republishes an artifact with ONLY the three raw PNGs (the existing one with records.md, sidecars and the balance line is not read) and cl-6.security checks it; (2) rights confirms the credit line; (3) cl-6.vault takes the files into a NON-PUBLIC vault named promptugal-images-review (name yes, same record), balance line absent. Spent when the three files are in."
+    "status": "IN FORCE 2026-12-12 on 2026-12-12__answers-to-open-cards (decisions 1fb8be0; Dinis 12 Dec 02:48:16Z, event 9fbbdd76, in cl-6.decisions' session; signature good against J38Tm7Mw): his words 'Images, publish, vault reads. Again, we should have very little private artifacts, right? Because everything we do is public.' read as yes to the publish and the vault read, one private artifact at most, only if needed, via P97. Gates still open before the first read: (1) cl-6.images.genai republishes an artifact with ONLY the three raw PNGs (the existing one with records.md, sidecars and the balance line is not read) and cl-6.security checks it; (2) rights confirms the credit line; (3) cl-6.vault takes the files into a NON-PUBLIC vault named promptugal-images-review (name yes, same record), balance line absent. Spent when the three files are in. UPDATE 02:51Z (cl-6.images): gate (a) done by genai and sent to security, not yet passed: the existing hand-over artifact was updated in place (same URL, a new version): live files exactly index.html plus the three raw PNGs; records.md and the sidecars removed; the page lists only file names, byte sizes and sha256; raws re-checked identical (IHDR, tEXt, caBX, IDAT, IEND). Caveats: (1) each raw still carries the Higgsfield job id in its tEXt chunk (removing it would break the C2PA binding); (2) the artifact's version history may still hold version 1 with the old files and the balance line: only Dinis can remove it by deleting the artifact. Gates (b) rights' credit line and (c) the non-public vault are open."
    },
    {
     "id": "P98",

@@ -371,3 +371,4 @@
 - 2026-12-12T01:56:29Z: cl-6.data sent per-source details (539f123); recorded in the inventory; cm-tavira conflict flagged; IPMA is Dinis's.
 - 2026-12-12T01:57:58Z: rights confirmed 90240c9 stands: cm-tavira.pt ruled (pointers only); teatrodasfiguras.pt still off. Inventory updated; row ready once a decisions S3 record exists.
 - 2026-12-12T02:50:19Z: verified record answers-to-open-cards (1fb8be0): P97 in force with gates, P96 key commit option B (no force-push), P99 notes. P98 waits on his plain confirm. Policy v1.7.242 (sha256:1dc4e608663061c5).
+- 2026-12-12T02:51:52Z: P97 gate (a) done by genai (artifact republished in place with only index.html and the three raws), with two caveats (job id in tEXt; version history may keep v1); security to check. Policy v1.7.243 (sha256:c68a41b485e0a547).
