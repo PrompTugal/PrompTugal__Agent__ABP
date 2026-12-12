@@ -1,7 +1,7 @@
 {
  "licence": "Code Apache-2.0, text CC BY 4.0; adapted from the ABP starter kit (https://sovereignwebsite.ai/abp/kit/) and the PrompTugal policy v1.20.1",
  "about": "The Agent Behaviour Policies of Dinis Cruz's cl-6 PrompTugal agents (Claude account 6, account F), as data: deny by default, one grant per agent. Read by .claude/hooks/abp.mjs. Only cl-6.abp edits this file; a relaxation only at Dinis Cruz's word. It sits beside the PrompTugal policy (PrompTugal__News__Website board/abp/policies.json v1.20.1, observe mode), which names no cl-6 agent; the GitHub and AWS side is cl-6.infra's (PrompTugal__IaC policy/abp.json).",
- "version": "1.7.235",
+ "version": "1.7.236",
  "operator": "Dinis Cruz",
  "kept_by": "cl-6.abp",
  "identity": {
@@ -6245,14 +6245,14 @@
     "writes": [],
     "subagents": false,
     "repos": [],
-    "never": "uses the Artifact tool or any publishing tool (denied for every role in tools.denied_note) except as ONE private, unshared artifact under an applied record that names it (P97 is a draft); shares an artifact or posts its link; puts a Higgsfield account folder, a job id, an approval event id or a session id in a published or committed file; strips provenance (C2PA) from an image; uses an image output to train or fine-tune a model; fetches from a host whose robots.txt does not allow its agent name (d8j0ntlcm91z4.cloudfront.net is not cleared)"
+    "never": "uses the Artifact tool or any publishing tool (denied for every role in tools.denied_note) except as ONE private, unshared artifact under an applied record that names it (P97 is a draft); shares an artifact or posts its link; puts a Higgsfield account folder, a job id, an approval event id or a session id in a published or committed file; strips provenance (C2PA) from an image; uses an image output to train or fine-tune a model; fetches from a host whose robots.txt does not allow its agent name (d8j0ntlcm91z4.cloudfront.net is not cleared); puts a credit or balance figure from a paid provider (an account balance, a plan or spend amount) in any committed or published file"
    },
    "cl-6.images.genai": {
     "focus": "DRAFT, NOT ACTIVE (a role is a new grant and Dinis's root; security's request 00:47Z 12 Dec, Security 788ea28): the generation worker of the images cell (Higgsfield and similar output; hands raws to cl-6.vault inside the cell). Common home-area writes only until its start prompt, repositories and writes are listed by cl-6.maestro and passed by cl-6.security. It has published three private artifacts on 5 and 12 Dec before this entry existed (logged in decisions.md); further publishing waits on Dinis's line.",
     "writes": [],
     "subagents": false,
     "repos": [],
-    "never": "uses the Artifact tool or any publishing tool (denied for every role in tools.denied_note) except as ONE private, unshared artifact under an applied record that names it (P97 is a draft); shares an artifact or posts its link; puts a Higgsfield account folder, a job id, an approval event id or a session id in a published or committed file; strips provenance (C2PA) from an image; uses an image output to train or fine-tune a model; fetches from a host whose robots.txt does not allow its agent name (d8j0ntlcm91z4.cloudfront.net is not cleared)"
+    "never": "uses the Artifact tool or any publishing tool (denied for every role in tools.denied_note) except as ONE private, unshared artifact under an applied record that names it (P97 is a draft); shares an artifact or posts its link; puts a Higgsfield account folder, a job id, an approval event id or a session id in a published or committed file; strips provenance (C2PA) from an image; uses an image output to train or fine-tune a model; fetches from a host whose robots.txt does not allow its agent name (d8j0ntlcm91z4.cloudfront.net is not cleared); puts a credit or balance figure from a paid provider (an account balance, a plan or spend amount) in any committed or published file"
    }
   },
   "review": "cl-6.security@PrompTugal.dinis, 26 Nov 16:40 UTC: tight on access; agree once four changes are made: (1) no website file at all; (2) drafts/** as its explicit place; (3) no synthetic likeness, no capture of a real interface with another person's data, no downloaded and reused media, every draft labelled AI-drafted; (4) nothing from another account's lanes, no prompt or message text from any session. All four made in v1.6.9; the root remains Dinis's"
