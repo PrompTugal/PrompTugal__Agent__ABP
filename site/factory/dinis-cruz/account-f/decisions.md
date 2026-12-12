@@ -348,3 +348,4 @@
 - 2026-12-07T00:32:21Z: security (cf7c89b) passed fa57d97; corrected two applied_decisions stamps to date -u times. Policy v1.7.222 (sha256:803a77285ef8c07f).
 - 2026-12-12T00:25:57Z: wrote strategy-reading.md and a role.md section from the public strategy article (maestro relay); no policy change.
 - 2026-12-12T00:27:53Z: cl-6.website asks for a twice-daily cron in pages.yml: drafted P91, unapplied. Policy v1.7.223 (sha256:6d1d39ac522270e3).
+- 2026-12-12T00:29:16Z: wrote and signed per-agent ABP lines for the licence round (licence-lines-2026-12-12.md, sha256 f0b40ba4e226...); 3 of 8 agents have no role in policies.json; no policy change.
