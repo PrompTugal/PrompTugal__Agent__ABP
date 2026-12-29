@@ -1,7 +1,7 @@
 {
  "licence": "Code Apache-2.0, text CC BY 4.0; adapted from the ABP starter kit (https://sovereignwebsite.ai/abp/kit/) and the PrompTugal policy v1.20.1",
  "about": "The Agent Behaviour Policies of Dinis Cruz's cl-6 PrompTugal agents (Claude account 6, account F), as data: deny by default, one grant per agent. Read by .claude/hooks/abp.mjs. Only cl-6.abp edits this file; a relaxation only at Dinis Cruz's word. It sits beside the PrompTugal policy (PrompTugal__News__Website board/abp/policies.json v1.20.1, observe mode), which names no cl-6 agent; the GitHub and AWS side is cl-6.infra's (PrompTugal__IaC policy/abp.json).",
- "version": "1.7.246",
+ "version": "1.7.247",
  "operator": "Dinis Cruz",
  "kept_by": "cl-6.abp",
  "identity": {
@@ -4721,13 +4721,14 @@
     "role": "cl-6.data (tags), cl-6.website (reads them); companion to P91",
     "proposal": "cl-6.data pushes one annotated, SSH-signed release tag at each release in PrompTugal__News__Data",
     "grant_text": "DRAFT, for cl-6.security's pass, then Dinis's own line (R5 says: never push tags; allowing it is a relaxation of a core rule, his to give; the words reached me by relay). In PrompTugal/PrompTugal__News__Data, cl-6.data may push ONE annotated tag per release, named release/YYYY-MM-DDTHHMMZ (UTC time of the release), on the release commit on dev, signed with its own published key (SSH fingerprint SHA256:HdXC7yw9SgeWYlNVMn8+sLe+1Zykpnd7TB3nZwoudI0). Nothing else about tags: no tag of another name, no deletion or move of a tag (a tag is never rewritten), no tag push in any other repository, no change to its releases. Purpose: cl-6.website's scheduled build (P91) follows these signed tags (Security 07b2767), not the newest commit of News__Data. Expires 2026-12-19T23:59:59Z.",
-    "evidence": "cl-6.website (00:29Z 12 Dec, direct), citing Security 07b2767. I have not read that ruling or the repository. R5 forbids tags today. P86's pin lists taggers separately: the tagger list of News__Data's signers pin must name cl-6.data's key before the first tag (so P86, now lapsing today, needs a successor or its signers gate will refuse the tag).",
+    "evidence": "cl-6.website (00:29Z 12 Dec, direct), citing Security 07b2767. I have not read that ruling or the repository. R5 forbids tags today. P86's pin lists taggers separately: the tagger list of News__Data's signers pin must name cl-6.data's key before the first tag (so P86, now lapsing today, needs a successor or its signers gate will refuse the tag). UPDATE 29 Dec: cl-6.data's signing key CHANGED: record 2026-12-28__merge-key-change (Dinis 'Merge key change', 28 Dec 14:43:15Z, event 4faa7edd; signature good) merged News__Data team/keys.json (branch cl-6-data/key-rotation-2026-12-26, dev 0cbe7ffe). I have no S4 word from cl-6.security for the new key and have not read it, so the fingerprint HdXC7yw9 in this text is superseded and must NOT be used; P92 cannot be applied until security gives the new key's fingerprint to me directly. The record also says the SIG_BOOTSTRAP_ANCHOR override is not covered by his words.",
     "would_change": "R5 for one agent in one repository: pushing release tags of one name pattern, signed",
     "conditions": [
      "cl-6.security passes the text and checks the first tag after the push",
      "Dinis's line typed in a session, or a cl-6.decisions record carrying his words read at source",
      "the signers pin or gate of News__Data accepts cl-6.data's key as tagger (P86 or its successor)",
-     "P91 applied, or the tags have no reader yet"
+     "P91 applied, or the tags have no reader yet",
+     "cl-6.security's S4 word on cl-6.data's new key (fingerprint), directly to me; HdXC7yw9 is superseded"
     ],
     "status": "draft: not applied"
    },

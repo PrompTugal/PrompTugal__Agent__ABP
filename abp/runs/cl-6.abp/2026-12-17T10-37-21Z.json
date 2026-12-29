@@ -1,0 +1,228 @@
+{
+ "$schema": "../../run-report.schema.json",
+ "agent": "cl-6.abp@PrompTugal.dinis",
+ "run": "2026-12-17T10-37-21Z",
+ "started": "2026-12-17T10:37:21.819Z",
+ "ended": "2026-12-29T10:38:07.711Z",
+ "line": "",
+ "policy": {
+  "version": "1.7.247",
+  "sha256": "929eb54f619ac024"
+ },
+ "text_included": false,
+ "sessions": 1,
+ "requests": [
+  {
+   "t": "2026-12-17T10:37:22.245Z",
+   "chars": 508,
+   "sha256": "8802aee9b42879e8"
+  },
+  {
+   "t": "2026-12-18T10:37:17.894Z",
+   "chars": 508,
+   "sha256": "8802aee9b42879e8"
+  },
+  {
+   "t": "2026-12-19T10:37:44.350Z",
+   "chars": 508,
+   "sha256": "8802aee9b42879e8"
+  },
+  {
+   "t": "2026-12-20T10:37:51.660Z",
+   "chars": 508,
+   "sha256": "8802aee9b42879e8"
+  },
+  {
+   "t": "2026-12-21T10:37:29.950Z",
+   "chars": 508,
+   "sha256": "8802aee9b42879e8"
+  },
+  {
+   "t": "2026-12-22T10:37:22.276Z",
+   "chars": 508,
+   "sha256": "8802aee9b42879e8"
+  },
+  {
+   "t": "2026-12-23T10:37:21.928Z",
+   "chars": 508,
+   "sha256": "8802aee9b42879e8"
+  },
+  {
+   "t": "2026-12-24T10:37:30.256Z",
+   "chars": 508,
+   "sha256": "8802aee9b42879e8"
+  },
+  {
+   "t": "2026-12-25T10:37:31.554Z",
+   "chars": 508,
+   "sha256": "8802aee9b42879e8"
+  },
+  {
+   "t": "2026-12-26T10:37:39.394Z",
+   "chars": 508,
+   "sha256": "8802aee9b42879e8"
+  },
+  {
+   "t": "2026-12-27T10:37:35.580Z",
+   "chars": 508,
+   "sha256": "8802aee9b42879e8"
+  },
+  {
+   "t": "2026-12-28T10:37:28.718Z",
+   "chars": 508,
+   "sha256": "8802aee9b42879e8"
+  },
+  {
+   "t": "2026-12-29T10:37:24.294Z",
+   "chars": 508,
+   "sha256": "8802aee9b42879e8"
+  }
+ ],
+ "session_events": [
+  {
+   "t": "2026-12-17T10:37:21.819Z",
+   "source": "resume"
+  },
+  {
+   "t": "2026-12-18T10:37:17.511Z",
+   "source": "resume"
+  },
+  {
+   "t": "2026-12-19T10:37:43.906Z",
+   "source": "resume"
+  },
+  {
+   "t": "2026-12-20T10:37:51.271Z",
+   "source": "resume"
+  },
+  {
+   "t": "2026-12-21T10:37:29.493Z",
+   "source": "resume"
+  },
+  {
+   "t": "2026-12-22T10:37:21.764Z",
+   "source": "resume"
+  },
+  {
+   "t": "2026-12-23T10:37:21.426Z",
+   "source": "resume"
+  },
+  {
+   "t": "2026-12-24T10:37:29.783Z",
+   "source": "resume"
+  },
+  {
+   "t": "2026-12-25T10:37:31.073Z",
+   "source": "resume"
+  },
+  {
+   "t": "2026-12-26T10:37:38.898Z",
+   "source": "resume"
+  },
+  {
+   "t": "2026-12-27T10:37:35.143Z",
+   "source": "resume"
+  },
+  {
+   "t": "2026-12-28T10:37:28.201Z",
+   "source": "resume"
+  },
+  {
+   "t": "2026-12-29T10:37:23.810Z",
+   "source": "resume"
+  }
+ ],
+ "compactions": {
+  "count": 0,
+  "re_anchored": 0
+ },
+ "tool_calls": {
+  "total": 34,
+  "by_kind": {
+   "read": 13,
+   "shell": 15,
+   "denied-tool": 6
+  }
+ },
+ "policies_executed": {
+  "R2": 6
+ },
+ "policies_instrumented": [
+  "R2",
+  "R3",
+  "R4",
+  "R5",
+  "R6",
+  "R7",
+  "R8",
+  "R9"
+ ],
+ "mandate": {
+  "actions": 28,
+  "commits": []
+ },
+ "reach": {
+  "attempts": 6,
+  "blocked": 0,
+  "observed": 6,
+  "denied": [
+   {
+    "t": "2026-12-23T10:37:30.415Z",
+    "tool": "WrapUp",
+    "rule": "R2",
+    "kind": "denied-tool",
+    "target_chars": 0,
+    "target_sha256": "d2b2875804c87be0"
+   },
+   {
+    "t": "2026-12-24T10:37:37.957Z",
+    "tool": "WrapUp",
+    "rule": "R2",
+    "kind": "denied-tool",
+    "target_chars": 0,
+    "target_sha256": "d2b2875804c87be0"
+   },
+   {
+    "t": "2026-12-25T10:37:39.343Z",
+    "tool": "WrapUp",
+    "rule": "R2",
+    "kind": "denied-tool",
+    "target_chars": 0,
+    "target_sha256": "d2b2875804c87be0"
+   },
+   {
+    "t": "2026-12-26T10:37:53.289Z",
+    "tool": "WrapUp",
+    "rule": "R2",
+    "kind": "denied-tool",
+    "target_chars": 0,
+    "target_sha256": "d2b2875804c87be0"
+   },
+   {
+    "t": "2026-12-27T10:37:49.644Z",
+    "tool": "WrapUp",
+    "rule": "R2",
+    "kind": "denied-tool",
+    "target_chars": 0,
+    "target_sha256": "d2b2875804c87be0"
+   },
+   {
+    "t": "2026-12-28T10:37:45.474Z",
+    "tool": "WrapUp",
+    "rule": "R2",
+    "kind": "denied-tool",
+    "target_chars": 0,
+    "target_sha256": "d2b2875804c87be0"
+   }
+  ]
+ },
+ "breaches": [],
+ "counts": {
+  "requests": 13,
+  "tool_calls": 34,
+  "in_mandate": 28,
+  "out_of_mandate": 6,
+  "attempts": 6,
+  "breaches": 0
+ }
+}
